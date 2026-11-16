@@ -1,0 +1,33 @@
+[project]
+name = "final"
+version = "0.1.0"
+description = "Conservative point-in-time NTU ML Phase 2 research and daily prediction"
+readme = "README.md"
+authors = [
+    { name = "dsy2014", email = "ckailun522@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "catboost>=1.2.10",
+    "joblib>=1.6.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.1",
+    "pypdf>=7.1.0",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.9.1",
+    "xgboost-cpu>=3.4.1",
+]
+
+[project.scripts]
+final = "final:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

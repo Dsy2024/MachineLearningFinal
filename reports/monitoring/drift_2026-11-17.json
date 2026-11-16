@@ -1,0 +1,5 @@
+{
+  "model_version": "20261116T234910660234",
+  "psi_over_025": 88,
+  "note": "PSI is descriptive; no automatic tuning or retraining from monitored test labels."
+}

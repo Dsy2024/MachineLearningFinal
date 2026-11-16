@@ -1,0 +1,39 @@
+{
+  "removed": [
+    "baseline.py",
+    "experiment_models.py",
+    "evaluate_new_data.py",
+    "predict_daily.py",
+    "search_both_periods.py",
+    "stock_features.py",
+    "baseline_daily_result.csv",
+    "baseline_summary.csv",
+    "baseline_validation_predictions.csv",
+    "both_best_historical_daily.csv",
+    "both_best_historical_predictions.csv",
+    "both_best_later_daily.csv",
+    "both_best_later_predictions.csv",
+    "both_period_best.json",
+    "both_period_search.csv",
+    "experiment_development.csv",
+    "experiment_exploratory_best.json",
+    "experiment_exploratory_validation.csv",
+    "experiment_selected.json",
+    "model_comparison_daily.csv",
+    "new_data_evaluation.json",
+    "submission_2026-11-17.csv",
+    "submission_2026-11-17.json",
+    "__pycache__/"
+  ],
+  "dataset_files_preserved": 203,
+  "dataset_sha256_unchanged": true,
+  "preserved_support": [
+    "final.pdf",
+    "sample_submission.csv",
+    "pyproject.toml",
+    "uv.lock",
+    ".python-version",
+    ".venv",
+    ".git"
+  ]
+}

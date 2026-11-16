@@ -1,0 +1,8 @@
+{
+  "model_series": 19,
+  "model_folds": 45,
+  "evaluation_days": 683,
+  "rows_per_model": 34150,
+  "official_score_recomputed": true,
+  "label_cutoffs_valid": true
+}

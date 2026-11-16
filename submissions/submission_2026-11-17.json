@@ -1,0 +1,1119 @@
+{
+  "rows": 50,
+  "up": 0,
+  "down": 50,
+  "file": "/home/dsy2014/Code/Machine_Learning/final/submissions/submission_2026-11-17.csv",
+  "sha256": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+  "created_at": "2026-11-16T23:50:50.969426+08:00",
+  "git_commit": null,
+  "config": {
+    "seed": 42,
+    "sources": [
+      "fin_pred_data/data",
+      "data/data"
+    ],
+    "incoming": "data/incoming",
+    "info": "fin_pred_data/data/info.json",
+    "template": "sample_submission.csv",
+    "artifacts": "artifacts",
+    "reports": "reports",
+    "submission_dir": "submissions",
+    "availability": {
+      "price_days": 2,
+      "volume_days": 2,
+      "institutional_days": 4,
+      "technical_days": 2,
+      "global_days": 3,
+      "label_days": 4,
+      "max_staleness_days": 14
+    },
+    "windows": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      40,
+      60
+    ],
+    "folds": [
+      {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-11-16"
+      }
+    ],
+    "holdout_start": "2026-09-01",
+    "training_days": 504,
+    "inner_days": 60,
+    "trials": 2,
+    "n_jobs": 8,
+    "models": [
+      "logistic",
+      "weighted_logistic",
+      "rf_classifier",
+      "extra_classifier",
+      "xgb_classifier",
+      "lgb_classifier",
+      "ridge",
+      "elastic",
+      "huber",
+      "rf_regressor",
+      "extra_regressor",
+      "xgb_regressor",
+      "lgb_regressor",
+      "cat_classifier",
+      "cat_regressor"
+    ],
+    "feature_set": "F",
+    "research_models": [
+      "ridge",
+      "weighted_logistic",
+      "extra_regressor",
+      "lgb_regressor"
+    ],
+    "bootstrap_samples": 2000,
+    "_config_path": "/home/dsy2014/Code/Machine_Learning/final/configs/default.json"
+  },
+  "lock_sha256": "9a6d0646f07c2a5b4deb0d5ad29511dc4f71ed333cf331a7c9281ad38d1f52c2",
+  "prediction_date": "2026-11-17",
+  "model_version": "20261116T234910660234",
+  "model_file": "/home/dsy2014/Code/Machine_Learning/final/artifacts/models/20261116T234910660234.joblib",
+  "model_sha256": "eba149b778ccca352a34e16a6743fb27bb291a4515543b5554b65f4981887879",
+  "model_choice": "extra_classifier",
+  "training_start": "2024-10-17",
+  "training_end": "2026-11-13",
+  "label_cutoff": "2026-11-17",
+  "template_sha256": "56a5e57e6dbea50846f2b02c4cfcbd859cfc647d6928bff85e14e50fb9e7836d",
+  "dataset_fingerprint": "752440984a4291c50d71cb4da4100b2d6ecdba64214597b28759adac325f6ce9",
+  "source_files": [
+    {
+      "path": "fin_pred_data/data/global/global_data.csv",
+      "sha256": "15343671c82ab8f0cc5905fe5e0778478d6e627e55089e5b9dc9a65ff1bb1e40",
+      "bytes": 152284
+    },
+    {
+      "path": "fin_pred_data/data/market/1101.csv",
+      "sha256": "1f4c222be3028ee4d3df10f416d340867ac0d36fd54b667415ed0551d4fb4ede",
+      "bytes": 473260
+    },
+    {
+      "path": "fin_pred_data/data/market/1102.csv",
+      "sha256": "4c746778a4f3398b2ac7428b70bf5885b2a76abfb92150a552aa78cbb312ed44",
+      "bytes": 471408
+    },
+    {
+      "path": "fin_pred_data/data/market/1216.csv",
+      "sha256": "e03c710ddce0ae093790aff40b58264ca307146352dc422e4415d1a95edcfdae",
+      "bytes": 469685
+    },
+    {
+      "path": "fin_pred_data/data/market/1301.csv",
+      "sha256": "15a4ed2bd83a2dcd9ab3b7c70f03ffe41855b205f4d3823674d40e7b6d4819a9",
+      "bytes": 470620
+    },
+    {
+      "path": "fin_pred_data/data/market/1303.csv",
+      "sha256": "90e341100d83d7fc645859743c1470dd30a7892baff63244adee0512220b7571",
+      "bytes": 470526
+    },
+    {
+      "path": "fin_pred_data/data/market/1326.csv",
+      "sha256": "9ee57e03f92fb1883bdb7d006db35b3bfe83bfe323d6be9cc2449f6b5c3d2054",
+      "bytes": 466104
+    },
+    {
+      "path": "fin_pred_data/data/market/1402.csv",
+      "sha256": "235b4ae2a842e5a753cc3e61ab3c42ddef047486fea2f8f25f9850e05adee086",
+      "bytes": 461977
+    },
+    {
+      "path": "fin_pred_data/data/market/1476.csv",
+      "sha256": "349dd47e79f210ac98d943301c96626a04484f09dcf916d0e06367439984772a",
+      "bytes": 459341
+    },
+    {
+      "path": "fin_pred_data/data/market/1504.csv",
+      "sha256": "5fe39eb0c3abd29fba6c47952dae136f4d2fb989180cb3672cf046f5154cd8c4",
+      "bytes": 463448
+    },
+    {
+      "path": "fin_pred_data/data/market/1519.csv",
+      "sha256": "ad4e3bb045fb2a3dc0a2b463bc905f4689c2458d05efb5b3f51b4b0ff4a61a77",
+      "bytes": 456022
+    },
+    {
+      "path": "fin_pred_data/data/market/1590.csv",
+      "sha256": "63513a49a219a8673aff33837c70e3e392334c541dfeb18015318db490979d99",
+      "bytes": 456653
+    },
+    {
+      "path": "fin_pred_data/data/market/2002.csv",
+      "sha256": "964b677bfb3ad8502460fbab9f2150c3ba04b615523a106bd2dd6b068a3adc15",
+      "bytes": 467686
+    },
+    {
+      "path": "fin_pred_data/data/market/2059.csv",
+      "sha256": "6f132bf7b3eecd31ef61a90c7326070f7827ed793b464caa5edd71ecd848f36f",
+      "bytes": 450293
+    },
+    {
+      "path": "fin_pred_data/data/market/2105.csv",
+      "sha256": "0f6e51555a65737dde72cc8dac450d31802616db83d54e4c9376246bfe4b6944",
+      "bytes": 466538
+    },
+    {
+      "path": "fin_pred_data/data/market/2207.csv",
+      "sha256": "746f58efe1685774709450732678e1a181d2f1d32c911fb0dc684dceb709d99e",
+      "bytes": 452785
+    },
+    {
+      "path": "fin_pred_data/data/market/2301.csv",
+      "sha256": "ac72a4c9ff219d385c5cae39e707feeeb9f9fe751acad1293619ec7b3b5f620f",
+      "bytes": 469999
+    },
+    {
+      "path": "fin_pred_data/data/market/2303.csv",
+      "sha256": "b84d6b1663611d9d1f0416dd227791d0e013f0c2a147d8bad804adb9c73cb73b",
+      "bytes": 475405
+    },
+    {
+      "path": "fin_pred_data/data/market/2308.csv",
+      "sha256": "acd63ac61aa410abae4571165f0ff281d029b93c52ac1e44811d562b8444cc05",
+      "bytes": 463249
+    },
+    {
+      "path": "fin_pred_data/data/market/2317.csv",
+      "sha256": "964a90187d08957c1cbf4baa5e4d939b4b63f3114046401255d2f01578332036",
+      "bytes": 471889
+    },
+    {
+      "path": "fin_pred_data/data/market/2324.csv",
+      "sha256": "952f701b4287332847cd2a8dbcc5da9daa7d34043a3694f7d8e5c97fa37edac6",
+      "bytes": 470574
+    },
+    {
+      "path": "fin_pred_data/data/market/2327.csv",
+      "sha256": "e6144b2b65c778255754b6c277e7118518b4b61e338934576a96dcb58b715c40",
+      "bytes": 463151
+    },
+    {
+      "path": "fin_pred_data/data/market/2330.csv",
+      "sha256": "ce42fb82ae40af789072490a81f3b545b051d875a4678545e10f3a95abce0fb1",
+      "bytes": 476160
+    },
+    {
+      "path": "fin_pred_data/data/market/2344.csv",
+      "sha256": "829cb00e0fe6aa3ca4e962b3bf50b1b1ba7012c39f3ed351468c6a7fe6dd4039",
+      "bytes": 475039
+    },
+    {
+      "path": "fin_pred_data/data/market/2345.csv",
+      "sha256": "f7e930d994e6114ecb27828d1a73f43a1ac67d91dc7ed95a8a22a4eeab5aa581",
+      "bytes": 461449
+    },
+    {
+      "path": "fin_pred_data/data/market/2356.csv",
+      "sha256": "83e6192f05d0bcca16f7f6fc01dd9d236759227e31d3712d64072ed77195bdae",
+      "bytes": 468510
+    },
+    {
+      "path": "fin_pred_data/data/market/2357.csv",
+      "sha256": "95a58f6512c72b34cba18dadacd7fdbacef4dc53077039ef3e804a26a860b314",
+      "bytes": 466299
+    },
+    {
+      "path": "fin_pred_data/data/market/2360.csv",
+      "sha256": "d81ece1b1b4421f7c64ebd4d98195c2c057d5dad81291fe24538ee55e8408402",
+      "bytes": 457123
+    },
+    {
+      "path": "fin_pred_data/data/market/2368.csv",
+      "sha256": "0380dd72c4d219e3bceaba34a19b33dba96828f84699fc8e6eb1a49ca504f084",
+      "bytes": 466857
+    },
+    {
+      "path": "fin_pred_data/data/market/2376.csv",
+      "sha256": "e14276cf93dac4d127fbdb9da779406dccbe4baffa3b9860f5bad43eed52a23a",
+      "bytes": 465926
+    },
+    {
+      "path": "fin_pred_data/data/market/2377.csv",
+      "sha256": "ede2e621a42bf40b1559e744b7b890926a4ecc4a22f79d14404ca10f093b5341",
+      "bytes": 463549
+    },
+    {
+      "path": "fin_pred_data/data/market/2379.csv",
+      "sha256": "ec320858631ab480912ec241d1c24d52852994832e1ef3ed500a53e58be5b9db",
+      "bytes": 459003
+    },
+    {
+      "path": "fin_pred_data/data/market/2382.csv",
+      "sha256": "a224004ae4451e8efa6194cffe2cd477a37b8a7e31d6a07e21f8fb25281e2123",
+      "bytes": 470218
+    },
+    {
+      "path": "fin_pred_data/data/market/2383.csv",
+      "sha256": "a1d99fcc08905083bf91a428985660bf6ae28459db56c026cb78142c8f06279c",
+      "bytes": 464238
+    },
+    {
+      "path": "fin_pred_data/data/market/2395.csv",
+      "sha256": "8b1b864ac2cd375df925ccc67e95762add2c67f69a2b97e85d8a49831c28bedc",
+      "bytes": 456781
+    },
+    {
+      "path": "fin_pred_data/data/market/2404.csv",
+      "sha256": "858b83d870fbfc800566381041d00ebfdfef7f99d86c9f0c90db1bcceb95f30d",
+      "bytes": 455335
+    },
+    {
+      "path": "fin_pred_data/data/market/2408.csv",
+      "sha256": "41ddc4c789252da9b0082e77a2a04ec9cdc9d0950824052043afe9c1d0d4439a",
+      "bytes": 474799
+    },
+    {
+      "path": "fin_pred_data/data/market/2412.csv",
+      "sha256": "47907a552bb85a95f1f5de0a88c88ebab35a12ef42cde6a31055fb6dacecfc79",
+      "bytes": 466934
+    },
+    {
+      "path": "fin_pred_data/data/market/2449.csv",
+      "sha256": "231d8f30193e1bab73220e95493c40d80873c73685cd67cbc803705d1639a21d",
+      "bytes": 468951
+    },
+    {
+      "path": "fin_pred_data/data/market/2454.csv",
+      "sha256": "1572cb942603b2d7841325aa82c55c8f5fd9e47f6440e22d924154d4301a24dc",
+      "bytes": 467985
+    },
+    {
+      "path": "fin_pred_data/data/market/2474.csv",
+      "sha256": "fe601f370e5760b75ebce6331034ecb4a383d4af3fc576f9e5bd5379b8af8765",
+      "bytes": 456550
+    },
+    {
+      "path": "fin_pred_data/data/market/2603.csv",
+      "sha256": "69adae47ccea05d213b21997d175def22ea9d2baebe5c6a152688e4996e0860f",
+      "bytes": 473285
+    },
+    {
+      "path": "fin_pred_data/data/market/2609.csv",
+      "sha256": "eb110cd9978222d46c1357ff541fc337fa480817f70a42fcf2f27645431b83e4",
+      "bytes": 465275
+    },
+    {
+      "path": "fin_pred_data/data/market/2610.csv",
+      "sha256": "d6c16093a5a542852db9290067f9ce3efe43fee4c7efcfd4e79ffcfbc9fb9b4e",
+      "bytes": 473742
+    },
+    {
+      "path": "fin_pred_data/data/market/2615.csv",
+      "sha256": "c3d0ca2c344396c9607f1ddc97eab574de7a798482772a18d8b3b0656e1407fe",
+      "bytes": 466966
+    },
+    {
+      "path": "fin_pred_data/data/market/2618.csv",
+      "sha256": "cdc8d2ecea82e1a26ab0bd0d642e1d51bec807d5cad4ed178bdffaceecc29f25",
+      "bytes": 475934
+    },
+    {
+      "path": "fin_pred_data/data/market/2633.csv",
+      "sha256": "fdeb354a2d0e9fc5903e9ca234bef6c7ddc5d528c3838ec601696f97020c2ab2",
+      "bytes": 460246
+    },
+    {
+      "path": "fin_pred_data/data/market/2801.csv",
+      "sha256": "b9d1866dc3ce3a50d893d580657bf3d3a27ea3363089f3dc2763dd356be4f93c",
+      "bytes": 462835
+    },
+    {
+      "path": "fin_pred_data/data/market/2812.csv",
+      "sha256": "01d5b5945d959f21ed02bcc327ac46de899acc718d82348d0d21a0e5ba038a69",
+      "bytes": 457325
+    },
+    {
+      "path": "fin_pred_data/data/market/2834.csv",
+      "sha256": "e2dec5079c2122a66bbcad6ae3173e4550c2ee2acd12e086f3dd88848fe78cf1",
+      "bytes": 467341
+    },
+    {
+      "path": "fin_pred_data/data/market/2880.csv",
+      "sha256": "8c9bea38ef4969a2cf491ce34a3922b9872fd877bfee4f9fd91ee66004f901ff",
+      "bytes": 464799
+    },
+    {
+      "path": "fin_pred_data/data/market/2881.csv",
+      "sha256": "67af73bf29fcbf99cec58283286aaaf5051260090eda64721db35dfc02b52ebc",
+      "bytes": 471968
+    },
+    {
+      "path": "fin_pred_data/data/market/2882.csv",
+      "sha256": "2bcac67a8ef2ff3410ef522eadbd61ff14b852292968de15a6182efa1e35fe5e",
+      "bytes": 473942
+    },
+    {
+      "path": "fin_pred_data/data/market/2883.csv",
+      "sha256": "cdac10edb942174de71ee95b1d6262eeef09964b4ce67c334d75342ee3a45d76",
+      "bytes": 474847
+    },
+    {
+      "path": "fin_pred_data/data/market/2884.csv",
+      "sha256": "6f74e031468f5ba5a744ad56597dfac79e3c2bd5521d02227747b9bda47b895a",
+      "bytes": 470095
+    },
+    {
+      "path": "fin_pred_data/data/market/2885.csv",
+      "sha256": "102681277220acb3ee498dbedf111198a7de0cec532f04128fcb6a94c20f41f7",
+      "bytes": 467998
+    },
+    {
+      "path": "fin_pred_data/data/market/2886.csv",
+      "sha256": "a9790ab9409ac4786bbfb9960d25010304fe4305117dbb2379214f0ad7f77f26",
+      "bytes": 470322
+    },
+    {
+      "path": "fin_pred_data/data/market/2887.csv",
+      "sha256": "48c2cb22a48d6267227ee5626624a28d61c9f0dc547353fde22fd37d59a7e60f",
+      "bytes": 468648
+    },
+    {
+      "path": "fin_pred_data/data/market/2890.csv",
+      "sha256": "a4d8456601a8e98f4b8f4773534e313b5337d5e391438bf3bf127418bb485359",
+      "bytes": 469251
+    },
+    {
+      "path": "fin_pred_data/data/market/2891.csv",
+      "sha256": "b024d1104b9409486c32635496a51c0b9a5ba6b4bee87474f125d014f8c6430e",
+      "bytes": 472225
+    },
+    {
+      "path": "fin_pred_data/data/market/2892.csv",
+      "sha256": "2ce3d7a85d326fce57bdb4fb8f2da00be0d1dda622de5771398a646de7b919c6",
+      "bytes": 466152
+    },
+    {
+      "path": "fin_pred_data/data/market/2912.csv",
+      "sha256": "d1959ecd02e4cdba703fa6782d183dac510ecc0e7f98ca33f838a9be6cd0fff0",
+      "bytes": 449701
+    },
+    {
+      "path": "fin_pred_data/data/market/3008.csv",
+      "sha256": "38e5f9da528028c3d35bb93a56477c8997f634d9f31c161570777aa38e485f09",
+      "bytes": 455468
+    },
+    {
+      "path": "fin_pred_data/data/market/3017.csv",
+      "sha256": "3b4adfce7fa834b751fe69f64bc0ada17f1bcb4138f85aeefef18c66095f1f28",
+      "bytes": 467416
+    },
+    {
+      "path": "fin_pred_data/data/market/3034.csv",
+      "sha256": "f9620b50f06aceff1b8db7296108e500b685dda14c3e71149705cff556c19199",
+      "bytes": 466734
+    },
+    {
+      "path": "fin_pred_data/data/market/3036.csv",
+      "sha256": "7d45c05ffe5a08315a02330b8a05aed3326b0f181be25c5f8052c2ff7f912b04",
+      "bytes": 459284
+    },
+    {
+      "path": "fin_pred_data/data/market/3037.csv",
+      "sha256": "eb2b1969d46439d019541f7193cc67d4a17f4ca772ece01749846d27ee117911",
+      "bytes": 473210
+    },
+    {
+      "path": "fin_pred_data/data/market/3044.csv",
+      "sha256": "c27760a79a3e8528f434d93a467101ea24d5932dbfcfc01ed415fda0fe4e435d",
+      "bytes": 460750
+    },
+    {
+      "path": "fin_pred_data/data/market/3045.csv",
+      "sha256": "56af8fab4a1825f24a9b457acb032100ddebeb1e8a94d488af74e69b397e3292",
+      "bytes": 468120
+    },
+    {
+      "path": "fin_pred_data/data/market/3231.csv",
+      "sha256": "5e1bb050766e3d2126b5b874760781b5256074fab28bde5fcffcb8dbeb756b5b",
+      "bytes": 471674
+    },
+    {
+      "path": "fin_pred_data/data/market/3293.csv",
+      "sha256": "f8b829f24bc2b607bb125266b1941cfeb1169a8153b988c4c3a79c9f33a0a179",
+      "bytes": 458951
+    },
+    {
+      "path": "fin_pred_data/data/market/3443.csv",
+      "sha256": "eb33bcf1d8f40a4567ef7d93ed60024a7572cd1a9a79351c3d125a92ae2f9593",
+      "bytes": 461536
+    },
+    {
+      "path": "fin_pred_data/data/market/3529.csv",
+      "sha256": "43b7218bc3f3a0a713b267a746d4a18c7d37dfadf3d392eea700caed1ce0ecd9",
+      "bytes": 458293
+    },
+    {
+      "path": "fin_pred_data/data/market/3533.csv",
+      "sha256": "ea3cccb0ed0bdb79efb674d3e7b40f482dd5afd3fb121ae20ddc73a40fcebdd4",
+      "bytes": 459466
+    },
+    {
+      "path": "fin_pred_data/data/market/3653.csv",
+      "sha256": "b62aaca5c9cb807ee6b42b2eb251b9c4442db07e2adfeeef4f9ae2d0b7a1fcd6",
+      "bytes": 458318
+    },
+    {
+      "path": "fin_pred_data/data/market/3661.csv",
+      "sha256": "e3f8bb0c7bcff8366ed712a47c4cace56876bbbff208d162f56bd9b9bb741811",
+      "bytes": 461390
+    },
+    {
+      "path": "fin_pred_data/data/market/3665.csv",
+      "sha256": "21577dbf8d57e7523a5d7b26d7eb67de52dff881fda4fc1600de3b66d999cf2e",
+      "bytes": 458643
+    },
+    {
+      "path": "fin_pred_data/data/market/3702.csv",
+      "sha256": "6e18d5934c931bcb8e88875541694dc8e361b91b7348e9a6eb145ad38c884a17",
+      "bytes": 469220
+    },
+    {
+      "path": "fin_pred_data/data/market/3711.csv",
+      "sha256": "c2a666a34e4cdd988e60f00f45c0d104f5573f908853bae6206b095493b4ab82",
+      "bytes": 471587
+    },
+    {
+      "path": "fin_pred_data/data/market/4904.csv",
+      "sha256": "58b961a45838bab80c6c094a0a3e7e213b3e2c131c68b9f18a3cae9debc8be6b",
+      "bytes": 468742
+    },
+    {
+      "path": "fin_pred_data/data/market/4938.csv",
+      "sha256": "4fb1cae7b7e651a8e0b294a903380b5937f13c8315fee9eda59efed7fb451ad0",
+      "bytes": 471260
+    },
+    {
+      "path": "fin_pred_data/data/market/4958.csv",
+      "sha256": "d776f88af118f360a17dfc7a4a9fc6b260b8cf7b68f35d9b590635bd90c97731",
+      "bytes": 468589
+    },
+    {
+      "path": "fin_pred_data/data/market/5269.csv",
+      "sha256": "a527e866b9e7e1319414906b2b4fbd8093f414d00c2ed539945d267bef370a57",
+      "bytes": 459653
+    },
+    {
+      "path": "fin_pred_data/data/market/5274.csv",
+      "sha256": "208241883fb68ff1523d48e4a40d8e6083a3562bdd58f1e5de1574c957ac03b4",
+      "bytes": 452373
+    },
+    {
+      "path": "fin_pred_data/data/market/5347.csv",
+      "sha256": "cc7dd5be2f439c80fff0597482334ed37995989f170239f5bb8306a454b067dc",
+      "bytes": 469234
+    },
+    {
+      "path": "fin_pred_data/data/market/5871.csv",
+      "sha256": "846dc3a27e2ed995cf25656aba8745963887a66ee0d1b794bde55bb9f653ddc2",
+      "bytes": 461420
+    },
+    {
+      "path": "fin_pred_data/data/market/5876.csv",
+      "sha256": "f120f66ae26d8a83042850231ad7548cd72b86867b5df58212beb051bc1c6c3d",
+      "bytes": 462675
+    },
+    {
+      "path": "fin_pred_data/data/market/5880.csv",
+      "sha256": "f4ca68afacc5b99c5efad020831bb3a7ee5545f0553d2532a07d0f277fefc792",
+      "bytes": 462731
+    },
+    {
+      "path": "fin_pred_data/data/market/6223.csv",
+      "sha256": "bb945f612fa7ed433ef9cdd0d6bbfff5906598803fa223f0c5f08df18fb7b7b4",
+      "bytes": 459802
+    },
+    {
+      "path": "fin_pred_data/data/market/6274.csv",
+      "sha256": "0c7d8b54cab3b3708884d4ca56cd1615fc3516f5a6e22a82c507724b40785129",
+      "bytes": 464970
+    },
+    {
+      "path": "fin_pred_data/data/market/6409.csv",
+      "sha256": "81e12eba0baabb1edf3179569454b538b0479a30aab973c64ace9a66c737e335",
+      "bytes": 447216
+    },
+    {
+      "path": "fin_pred_data/data/market/6415.csv",
+      "sha256": "788e5a0e02abd693191241d61663ad3873bdc69927dbd27596d158b5a394d54a",
+      "bytes": 457560
+    },
+    {
+      "path": "fin_pred_data/data/market/6446.csv",
+      "sha256": "e6588067722f19663c316e4fa584e8be806fc1403401741d34db9b5305b6ca61",
+      "bytes": 372860
+    },
+    {
+      "path": "fin_pred_data/data/market/6488.csv",
+      "sha256": "fb6b2b27d48c060ba587915eb4748e1d762e5a4a2e9502edd6095ddab4a8ca9b",
+      "bytes": 459414
+    },
+    {
+      "path": "fin_pred_data/data/market/6505.csv",
+      "sha256": "a57a4fb4cef94f302999f02e7efe41b1aa72e779716231d0275673d40d85af45",
+      "bytes": 463071
+    },
+    {
+      "path": "fin_pred_data/data/market/6669.csv",
+      "sha256": "b0aa762ba36fe091e73483655dfcfd94727cb6d659c0516baee7bc8ea48af472",
+      "bytes": 458483
+    },
+    {
+      "path": "fin_pred_data/data/market/8046.csv",
+      "sha256": "55a7295886044bbd9b0d1b936632a043cb26b3f6861ce336df16a3f705595215",
+      "bytes": 464349
+    },
+    {
+      "path": "fin_pred_data/data/market/8069.csv",
+      "sha256": "a45f06a9ac2da16fcd606eb23b6cf3b09e785d43d88f3fffd4b5c65cd66c107c",
+      "bytes": 466187
+    },
+    {
+      "path": "fin_pred_data/data/market/8299.csv",
+      "sha256": "c4f2c58c2c45fe9b6f813263d3e4b265621c74c0441ee82331b65939ab1a5483",
+      "bytes": 463016
+    },
+    {
+      "path": "fin_pred_data/data/market/8464.csv",
+      "sha256": "212f7603cbc90c3c9cb0ddaf125e76de015c09cbea6620abdf05e73080aa8403",
+      "bytes": 448979
+    },
+    {
+      "path": "fin_pred_data/data/market/9910.csv",
+      "sha256": "29c05ddd7370baab752013bab0b9182ed1099a63e1eb169debd2ffea06743e40",
+      "bytes": 449630
+    },
+    {
+      "path": "data/data/global/global_data.csv",
+      "sha256": "3a7a14797414e666cd370ca7b2b154247854bf3e96ef36e670252095a6d6311f",
+      "bytes": 5491
+    },
+    {
+      "path": "data/data/market/1101.csv",
+      "sha256": "5f2d18837c3223eace3aa231d18c93fa5dc3de2b08b275298aa8b72754600be9",
+      "bytes": 15480
+    },
+    {
+      "path": "data/data/market/1102.csv",
+      "sha256": "0ad872418cddc26f2e8be5d1247b4d4a7bc25cbc2e895307ac033ff8d7ba76cf",
+      "bytes": 15533
+    },
+    {
+      "path": "data/data/market/1216.csv",
+      "sha256": "a3afce62ce0577d3eb657bdb85e09929b102e5c78bfacdfaea5d55ec1126a707",
+      "bytes": 15544
+    },
+    {
+      "path": "data/data/market/1301.csv",
+      "sha256": "e17e3ea53d65b4bb6271600fc9b313f0f83dcf67ece444831268e38fa1cade8d",
+      "bytes": 15628
+    },
+    {
+      "path": "data/data/market/1303.csv",
+      "sha256": "95094ec9e298899520395c1fc3a7dcab487bd212570c4f78fa6a702d38bc3ec6",
+      "bytes": 15565
+    },
+    {
+      "path": "data/data/market/1326.csv",
+      "sha256": "f7b4e97272cf3b0ef4ca35d46adcb6bd381b39c099fd3f9a7b66c11741170f15",
+      "bytes": 15608
+    },
+    {
+      "path": "data/data/market/1402.csv",
+      "sha256": "b47446a5198df2d10c0c26b43450519a4a0b3958f31d85b78c89a43331753e39",
+      "bytes": 15258
+    },
+    {
+      "path": "data/data/market/1476.csv",
+      "sha256": "8d3969cce1d59f45b68e64d043c38637a881e148ddcd1196e00a03ff5570dc08",
+      "bytes": 15054
+    },
+    {
+      "path": "data/data/market/1504.csv",
+      "sha256": "cd23794562f838ef7214b25495bd93bea4c6ca28f7926d63b6a9bf67bcb9b82d",
+      "bytes": 15453
+    },
+    {
+      "path": "data/data/market/1519.csv",
+      "sha256": "d90429d639128c14ec2b1fefaeb0d5548fee48ea06632cfc872dc33b871064ed",
+      "bytes": 15302
+    },
+    {
+      "path": "data/data/market/1590.csv",
+      "sha256": "67643640c60915d009385689463d3415fac6a3c31d62bc6f12f77d8ee147c4bb",
+      "bytes": 15179
+    },
+    {
+      "path": "data/data/market/2002.csv",
+      "sha256": "6b86cf94869957247736cfd594837258abb097363bdf4f8d1d5c952b55193fcb",
+      "bytes": 15543
+    },
+    {
+      "path": "data/data/market/2059.csv",
+      "sha256": "13575acb6ddfead6a863f2aabc683699781b2f0695468bb75f606df85d8d4958",
+      "bytes": 15329
+    },
+    {
+      "path": "data/data/market/2105.csv",
+      "sha256": "aab836895fa253b429fbfffb314631c39b7c3174e49a43ca6e8e1a22fa3e313e",
+      "bytes": 15479
+    },
+    {
+      "path": "data/data/market/2207.csv",
+      "sha256": "e8ff80b7161d0ba74c8a648c57c1ebc28ed613f9c615fddbc9cdb18ec9686f77",
+      "bytes": 15144
+    },
+    {
+      "path": "data/data/market/2301.csv",
+      "sha256": "863a00c44926720ecdc0a0d5118dc3f548e06259d70229ded38d6d10b4d0d0ab",
+      "bytes": 15432
+    },
+    {
+      "path": "data/data/market/2303.csv",
+      "sha256": "ba5ce78361a5896815f7390547c13616f806715a4df818d653a08b1acdc79b63",
+      "bytes": 15944
+    },
+    {
+      "path": "data/data/market/2308.csv",
+      "sha256": "f31cc0e403f8c0b2af8d49ee43b977ef9c74428cd0c812c4f0ac2f95a9ba1a26",
+      "bytes": 15556
+    },
+    {
+      "path": "data/data/market/2317.csv",
+      "sha256": "0cdf357c3809491eeac95cf92c9e40e1aeaed912c92b6b09ba2571314a15a09a",
+      "bytes": 15856
+    },
+    {
+      "path": "data/data/market/2324.csv",
+      "sha256": "d0f86663d819d2c2eae73d4801b7bdd88e13b78689ba6bc22f8a87a864949b4b",
+      "bytes": 15766
+    },
+    {
+      "path": "data/data/market/2327.csv",
+      "sha256": "4ea578338712092dc85de694ea42cda3295aa0b8bc824ada6c6eb96bc2469786",
+      "bytes": 15800
+    },
+    {
+      "path": "data/data/market/2330.csv",
+      "sha256": "6e51a5804f85b3d063ed524b33a5fdbc9056e2b2e6f6c25e8c79f15ee6b812a0",
+      "bytes": 15593
+    },
+    {
+      "path": "data/data/market/2344.csv",
+      "sha256": "8e016150f8dc95ee6bc316763064cb0a361e352e2858c69402bec9ebb0222e3d",
+      "bytes": 15984
+    },
+    {
+      "path": "data/data/market/2345.csv",
+      "sha256": "43fd4a7df1fe9458ee1072e8c8b156245669e01616cff80def6f5d90c1e7a4e2",
+      "bytes": 15332
+    },
+    {
+      "path": "data/data/market/2356.csv",
+      "sha256": "383f460d64a616aa2e5926227b2fcd3f404531a4abbfaa85898457cf652b412a",
+      "bytes": 15630
+    },
+    {
+      "path": "data/data/market/2357.csv",
+      "sha256": "f97348ce92279ca83adcafb7ef0fae4f4ac9485962b50d8b05fe14b8f6e168ab",
+      "bytes": 15217
+    },
+    {
+      "path": "data/data/market/2360.csv",
+      "sha256": "2c48d978f041bbd93173df046cd60763030af41cd6f06b80f5791f44dc4f738f",
+      "bytes": 15229
+    },
+    {
+      "path": "data/data/market/2368.csv",
+      "sha256": "c5ef8957b2c647f5b90d95b75b7fae256f51e59325d8045459a8e5dfce6e0c86",
+      "bytes": 15749
+    },
+    {
+      "path": "data/data/market/2376.csv",
+      "sha256": "9d20be59796f98df0223f7380d5243606a2549f3935fd0c209b2c68b1669ccbe",
+      "bytes": 15579
+    },
+    {
+      "path": "data/data/market/2377.csv",
+      "sha256": "36afebdf3eb5cda610a100e777fd17f4e0e84452fce2bfa41cfbc8274fa5e374",
+      "bytes": 15254
+    },
+    {
+      "path": "data/data/market/2379.csv",
+      "sha256": "235a670449ba92d6f7ef6ee853c2fea422d8a86b7c702270cd0f0bf243340192",
+      "bytes": 15489
+    },
+    {
+      "path": "data/data/market/2382.csv",
+      "sha256": "c4aa7b7fe1a137ab4dbf6f10a23419b4ec31199a554094f286f38e953342ba6d",
+      "bytes": 15702
+    },
+    {
+      "path": "data/data/market/2383.csv",
+      "sha256": "a4d20b06cc236eef0fcae287c1d52297130aa9c836192835dee3d8ab681fa149",
+      "bytes": 15583
+    },
+    {
+      "path": "data/data/market/2395.csv",
+      "sha256": "d140139935ae69afb787dfc98ccea577416c942aba75fb041e23e71756b665b8",
+      "bytes": 15380
+    },
+    {
+      "path": "data/data/market/2404.csv",
+      "sha256": "57fad2cd254e96b84a9878277666136a90a26ac2c051d5f387364672732fab44",
+      "bytes": 15162
+    },
+    {
+      "path": "data/data/market/2408.csv",
+      "sha256": "532ac54677b0c3f389c8915c105ad386194f380b6e29e3c9f4818fba3577425b",
+      "bytes": 15845
+    },
+    {
+      "path": "data/data/market/2412.csv",
+      "sha256": "d2ff42f120b7ee0fe87bf581fa35d7816fcd2238ee7cda84aec0fc8471974f57",
+      "bytes": 15466
+    },
+    {
+      "path": "data/data/market/2449.csv",
+      "sha256": "39bb006e1ce120cfcf6e71c0ae779ead0ccc6808a4232fb1a33605bb3440be40",
+      "bytes": 15504
+    },
+    {
+      "path": "data/data/market/2454.csv",
+      "sha256": "0a39298f537a93096630108b0ee38e72fd8ff818f40d176c08d00700a51ea2d5",
+      "bytes": 15720
+    },
+    {
+      "path": "data/data/market/2474.csv",
+      "sha256": "401a037d71780a1aaa550c0bb516aa545ffd1f83542ca412c055d8ba8459737d",
+      "bytes": 15084
+    },
+    {
+      "path": "data/data/market/2603.csv",
+      "sha256": "389ef03ffd1dee1941ac7e3c24de1baa679cecd3ed765d73e11c96d39015c189",
+      "bytes": 15508
+    },
+    {
+      "path": "data/data/market/2609.csv",
+      "sha256": "3f1174c71afc0cf44f9aaa0391c7281f6d57ac21fef448da0aa43ac5f8134139",
+      "bytes": 15439
+    },
+    {
+      "path": "data/data/market/2610.csv",
+      "sha256": "3ceb9f0a4228f908a79505dc4de0b7b2adea5db828e47b7b7ddd4b336b021077",
+      "bytes": 15725
+    },
+    {
+      "path": "data/data/market/2615.csv",
+      "sha256": "1e91f12193252c2e2bca99872550593c16d12c833875ca9cac7dd76e75bb6b05",
+      "bytes": 15479
+    },
+    {
+      "path": "data/data/market/2618.csv",
+      "sha256": "a96a4c9530e06d47f655f8a588f4bf5f65a1aaa7c7b1b480b30a21738fa8d37b",
+      "bytes": 15581
+    },
+    {
+      "path": "data/data/market/2633.csv",
+      "sha256": "97e8de808eacf67d0b84a76c190c8f6eb870fe85d937e79d5df65a6063c132f1",
+      "bytes": 15176
+    },
+    {
+      "path": "data/data/market/2801.csv",
+      "sha256": "c292ccda1e8197f319d350d545f8059d562fbdce90f014868e793b2ecb8eb2c3",
+      "bytes": 15335
+    },
+    {
+      "path": "data/data/market/2812.csv",
+      "sha256": "6bc727be278c013c7e3a2b4683845f4ff521caf1d621a4e0632df7427366bb9b",
+      "bytes": 15061
+    },
+    {
+      "path": "data/data/market/2834.csv",
+      "sha256": "9e862eedbd4d9b1739e854aa5aedbc8865789998b0feda8c8125164da072d18a",
+      "bytes": 15362
+    },
+    {
+      "path": "data/data/market/2880.csv",
+      "sha256": "6adaa7f23159c40963ca526df334c0787a2129e01e480b6faa6ab85dd03a46b9",
+      "bytes": 15686
+    },
+    {
+      "path": "data/data/market/2881.csv",
+      "sha256": "64bddd0781ff5b4241169e9aa405eaa23ca22195e2c719bfde1204490ba72edc",
+      "bytes": 15497
+    },
+    {
+      "path": "data/data/market/2882.csv",
+      "sha256": "2b2b3776e8471587773025891a8a7451b86d4115a633b5537ad47e95f89ac8ad",
+      "bytes": 15605
+    },
+    {
+      "path": "data/data/market/2883.csv",
+      "sha256": "b1423ec44da71b8ee20eb16dc787908b1082f76e1d86b123ce5a29f4e66a2f12",
+      "bytes": 15527
+    },
+    {
+      "path": "data/data/market/2884.csv",
+      "sha256": "f4e2e8dbe04fce98a03275d395a493719ef0f828c9680c9bd4376b0b9fd07a15",
+      "bytes": 15744
+    },
+    {
+      "path": "data/data/market/2885.csv",
+      "sha256": "cc6e75b262e561e5d2de171796186a6a2cb7cb6e67c650f91c14ec5fcaeb8034",
+      "bytes": 15751
+    },
+    {
+      "path": "data/data/market/2886.csv",
+      "sha256": "a0c1d441d802f72246c83408cc74f5b6ec5ef96cbf29f925c9796a1f2c0d6b90",
+      "bytes": 15798
+    },
+    {
+      "path": "data/data/market/2887.csv",
+      "sha256": "eaabdbdf7c6121781f931541f07df1aa62748d70b570923044887a651a4ff79e",
+      "bytes": 15841
+    },
+    {
+      "path": "data/data/market/2890.csv",
+      "sha256": "4b139413637f33818104dd3b1b61a8e563aa6f62b4699ddbb5df9e183fc23f8b",
+      "bytes": 15770
+    },
+    {
+      "path": "data/data/market/2891.csv",
+      "sha256": "a29d54f17eeb685ee41f573e7429ecc3c8395b387ca18767d3c8d119d890ea7d",
+      "bytes": 15683
+    },
+    {
+      "path": "data/data/market/2892.csv",
+      "sha256": "86e69f92f0aa77765f6f66c1f7aa42f750995ad57410158a7c4610b0cda905d2",
+      "bytes": 15696
+    },
+    {
+      "path": "data/data/market/2912.csv",
+      "sha256": "8b9bbc2604d9510f6f1da6ef13407ee55d611026fba8e9cbf1e1f8476088a391",
+      "bytes": 14890
+    },
+    {
+      "path": "data/data/market/3008.csv",
+      "sha256": "d30174b1445d75acbc5673aa241118e17bb09c66bdb638950bbb534c818bd975",
+      "bytes": 15547
+    },
+    {
+      "path": "data/data/market/3017.csv",
+      "sha256": "fc0c0e72defc2e874d7e15682cb2df1ff60f34eb2f47c4bafaf0f6c134efddff",
+      "bytes": 15228
+    },
+    {
+      "path": "data/data/market/3034.csv",
+      "sha256": "2288665161e29962c49bc85c2b0e9f329675212cf1aeadd4d6c9a73eef714996",
+      "bytes": 15425
+    },
+    {
+      "path": "data/data/market/3036.csv",
+      "sha256": "c673ad4d93f8640727ba525f185b6f1f82e81067c015fcb50577421d2e2e1385",
+      "bytes": 15464
+    },
+    {
+      "path": "data/data/market/3037.csv",
+      "sha256": "2f19010121df4bdd99422b15595537cf7d0eff2070f11651db7a36d44a7d7d21",
+      "bytes": 15740
+    },
+    {
+      "path": "data/data/market/3044.csv",
+      "sha256": "83bb986f85d2092374422ee7f7a7f78e69e419cc7e32a63ebb5bed715718df3c",
+      "bytes": 15431
+    },
+    {
+      "path": "data/data/market/3045.csv",
+      "sha256": "e4be47dbd9cb84197460128e9c25fa824910f8e3480a7f758d3ab3b88b5df3ba",
+      "bytes": 15501
+    },
+    {
+      "path": "data/data/market/3231.csv",
+      "sha256": "e36e7ddf7da506f79cab8b277e0b5e548732d3c733ab70539b0c6afa6b2b4a14",
+      "bytes": 15644
+    },
+    {
+      "path": "data/data/market/3293.csv",
+      "sha256": "18b86ef3e0886102e468225b112ee7e33adf1d78b438d07b9e79971c346e2f98",
+      "bytes": 15131
+    },
+    {
+      "path": "data/data/market/3443.csv",
+      "sha256": "d393e53acaa61bcc2e83b7ab3c2d3bb99bfcee148a7349ac906a01014ae6d185",
+      "bytes": 15490
+    },
+    {
+      "path": "data/data/market/3529.csv",
+      "sha256": "3202b3bf6ac2f5e9737e6602ca6de505b8551fbe6cad234994fa64fa43050349",
+      "bytes": 15272
+    },
+    {
+      "path": "data/data/market/3533.csv",
+      "sha256": "920b430b9e4bb925efb62fc74b9b87e3d405a8884f0e8af20ec684f88ea27686",
+      "bytes": 15271
+    },
+    {
+      "path": "data/data/market/3653.csv",
+      "sha256": "1b8f683d40764c7280d34345460baf69c878ecc6715c23d8418c5a8a31249171",
+      "bytes": 15474
+    },
+    {
+      "path": "data/data/market/3661.csv",
+      "sha256": "742b6383cd17f20d4ecd095716db982305d6665ce08e31874cce32bb43ce34ad",
+      "bytes": 15291
+    },
+    {
+      "path": "data/data/market/3665.csv",
+      "sha256": "0bc01044232b8d6f6d03d76727f4b3ccb62da0a40f963c60f126c2843f0fc618",
+      "bytes": 15370
+    },
+    {
+      "path": "data/data/market/3702.csv",
+      "sha256": "1d04476ba395442049f05c2c20e4a8e7163291dfaa21036b07195bb22ad2e8bf",
+      "bytes": 15474
+    },
+    {
+      "path": "data/data/market/3711.csv",
+      "sha256": "6dda51933addecd2a018caf736c5ab65401eefcef20d3b0c875827fe8b111b59",
+      "bytes": 15548
+    },
+    {
+      "path": "data/data/market/4904.csv",
+      "sha256": "b1bb984311cb413cba92f442d6c324fc5f6e93ec87b2c8ff30268b4e3fd1c61e",
+      "bytes": 15437
+    },
+    {
+      "path": "data/data/market/4938.csv",
+      "sha256": "7882341a9153418354ae1a9ed85480e9ec8e4c5664c27df078ea724fe2fbefd2",
+      "bytes": 15621
+    },
+    {
+      "path": "data/data/market/4958.csv",
+      "sha256": "ed5d049c676f95be2048397a2f4e5da07da5c6f199cfd7a40a470cb5a18b6f18",
+      "bytes": 15555
+    },
+    {
+      "path": "data/data/market/5269.csv",
+      "sha256": "4b6373c593be7264a8c8f52d47a8279e18160ed977e5719e241418afcea6291b",
+      "bytes": 15204
+    },
+    {
+      "path": "data/data/market/5274.csv",
+      "sha256": "eda7c63ad3227c889235e882648e017c3fa59e7422fab8cf42fc2f5f95b5f854",
+      "bytes": 15101
+    },
+    {
+      "path": "data/data/market/5347.csv",
+      "sha256": "15ba45794f9a3a09f93c3eefbbbd44f86b2f5d9d8db3602be5aba29ed6b81e29",
+      "bytes": 15530
+    },
+    {
+      "path": "data/data/market/5871.csv",
+      "sha256": "7e0de4ebd5cb941f7a9f50f5d97c257771381bb7bb145f63ff034951b9719f68",
+      "bytes": 15350
+    },
+    {
+      "path": "data/data/market/5876.csv",
+      "sha256": "5ef206390ad266b28ad96cde53a1d177e5e17584a849515c7e5a20b704732fb7",
+      "bytes": 15290
+    },
+    {
+      "path": "data/data/market/5880.csv",
+      "sha256": "4a58b6fe049f55d90b3b1d47f0e30c4ff7a06eec4e69b5832eaf16761425853c",
+      "bytes": 15336
+    },
+    {
+      "path": "data/data/market/6223.csv",
+      "sha256": "36a64e28c648eb10fc8178dd206e92e4600aca1a626d2068aab088032b1d5c27",
+      "bytes": 15357
+    },
+    {
+      "path": "data/data/market/6274.csv",
+      "sha256": "5cb7986e4c78cc2e1a505387f0a3d84712dd1d9d5c098bbe9491bac2c3608af1",
+      "bytes": 15633
+    },
+    {
+      "path": "data/data/market/6409.csv",
+      "sha256": "20d94b8448a9946f3545a45f6f17570e273825d05e4c8c40d01f7de41ae15662",
+      "bytes": 15117
+    },
+    {
+      "path": "data/data/market/6415.csv",
+      "sha256": "74c0d62bb79c1a8b5e7483e90501739ba082ea832f5a1230ab607937f7c5486d",
+      "bytes": 15385
+    },
+    {
+      "path": "data/data/market/6446.csv",
+      "sha256": "84fc8c593a27ed2a6471da6fa88bbc81778feb05a71f2b53870c4a4fe5cda503",
+      "bytes": 15398
+    },
+    {
+      "path": "data/data/market/6488.csv",
+      "sha256": "3183f8fa81c3a749c92c9d3e1b422f24d72c6590b1244d060dbaeb8e726c0370",
+      "bytes": 15661
+    },
+    {
+      "path": "data/data/market/6505.csv",
+      "sha256": "181628cffd438fdb9bed48577c185a98d1f0c441e4e8f4ed47cdede635239d98",
+      "bytes": 15670
+    },
+    {
+      "path": "data/data/market/6669.csv",
+      "sha256": "559d24354e69bf1e7cd9346dd87144082e3b5b9c634d32fab89cf6d162a5cbc2",
+      "bytes": 15329
+    },
+    {
+      "path": "data/data/market/8046.csv",
+      "sha256": "30073d9496883458fb4c289f3ecea8bc7fbfafd614d5989c3a5dfcf7ff04863f",
+      "bytes": 15623
+    },
+    {
+      "path": "data/data/market/8069.csv",
+      "sha256": "f157e3da395e844fb7832216b1d11a3ff550f86d386761f2123c00ca971d5d99",
+      "bytes": 15386
+    },
+    {
+      "path": "data/data/market/8299.csv",
+      "sha256": "168d5af23c91a77449c57bfe70e192f869f567f85f3ba8634d7ac57fff2b07f5",
+      "bytes": 15242
+    },
+    {
+      "path": "data/data/market/8464.csv",
+      "sha256": "91dd8e7d22d54fc1f2777b0fb7a8b7860217b299ff2e5178e294249bb3bde104",
+      "bytes": 14750
+    },
+    {
+      "path": "data/data/market/9910.csv",
+      "sha256": "f7fa19af2549227e9f996d410fafea1fdf7725b104be49c90d9f69296b893e53",
+      "bytes": 15040
+    }
+  ],
+  "latest_feature_source": "2026-11-13",
+  "earliest_feature_source": "2026-11-13",
+  "warnings": [
+    "Historical publication timestamps unavailable. All backtests use declared conservative delay assumptions, not proven historical availability.",
+    "Adjusted OHLC vintage / corporate-action revision history unavailable. Stored raw snapshots only prove availability from collection onward.",
+    "Signed -1 values are retained; missing publication status for signed fields is ambiguous.",
+    "Previously inspected historical periods are research data, not an untouched final test."
+  ],
+  "snapshot": "/home/dsy2014/Code/Machine_Learning/final/artifacts/predictions/2026-11-17/20261116T235050952964",
+  "before_deadline": true
+}

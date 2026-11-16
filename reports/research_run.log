@@ -1,0 +1,26 @@
+ablation fold=0 set=A score=0.0001831
+ablation fold=0 set=B score=0.0002131
+ablation fold=0 set=C score=0.0002620
+ablation fold=0 set=D score=0.0002747
+ablation fold=0 set=E score=0.0005585
+ablation fold=0 set=F score=0.0005026
+ablation fold=1 set=A score=0.0007264
+ablation fold=1 set=B score=0.0006536
+ablation fold=1 set=C score=0.0006594
+ablation fold=1 set=D score=0.0007601
+ablation fold=1 set=E score=0.0007343
+ablation fold=1 set=F score=0.0006836
+ablation fold=2 set=A score=0.0011067
+ablation fold=2 set=B score=0.0012761
+ablation fold=2 set=C score=0.0014443
+ablation fold=2 set=D score=0.0012967
+ablation fold=2 set=E score=0.0009237
+ablation fold=2 set=F score=0.0008790
+             mean_score  worst_fold  fold_std   seconds  increment_vs_previous
+feature_set                                                                   
+A              0.000672    0.000183  0.000464  1.336226                    NaN
+B              0.000714    0.000213  0.000534  1.599160               0.000042
+C              0.000789    0.000262  0.000602  3.270498               0.000074
+D              0.000777    0.000275  0.000511  2.710529              -0.000011
+E              0.000739    0.000558  0.000183  4.592690              -0.000038
+F              0.000688    0.000503  0.000188  4.229495              -0.000050

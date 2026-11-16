@@ -1,0 +1,22 @@
+{
+  "flow_0": {
+    "source": "institutional_investors_trading_summary:外陸資買賣超股數(不含外資自營商)",
+    "unit": "shares (股數)",
+    "denominator": "price:成交股數"
+  },
+  "flow_1": {
+    "source": "institutional_investors_trading_summary:投信買賣超股數",
+    "unit": "shares (股數)",
+    "denominator": "price:成交股數"
+  },
+  "flow_2": {
+    "source": "institutional_investors_trading_summary:自營商買賣超股數(自行買賣)",
+    "unit": "shares (股數)",
+    "denominator": "price:成交股數"
+  },
+  "flow_3": {
+    "source": "institutional_investors_trading_summary:自營商買賣超股數(避險)",
+    "unit": "shares (股數)",
+    "denominator": "price:成交股數"
+  }
+}

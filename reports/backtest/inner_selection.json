@@ -1,0 +1,263 @@
+[
+  {
+    "fold": 0,
+    "choice": "extra_regressor",
+    "calibration": {
+      "logistic": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "weighted_logistic": {
+        "offset": -0.009969972320262071,
+        "slope": 0.019939944640524142
+      },
+      "rf_classifier": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "extra_classifier": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "xgb_classifier": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "lgb_classifier": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "huber": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "rf_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "extra_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "xgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "cat_classifier": {
+        "offset": -0.009775100470109328,
+        "slope": 0.019979434090334827
+      },
+      "cat_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "logistic": -0.0003748953641759387,
+      "weighted_logistic": -0.0003796616550415761,
+      "rf_classifier": -0.0005091462264200516,
+      "extra_classifier": -0.000541018736380211,
+      "xgb_classifier": -0.0005659725786954129,
+      "lgb_classifier": -0.0005310441067527134,
+      "ridge": 5.4197119582976804e-05,
+      "elastic": 0.0004507867372653903,
+      "huber": -0.0002558495427714581,
+      "rf_regressor": -3.2478728144279934e-05,
+      "extra_regressor": 0.0007587599787615952,
+      "xgb_regressor": 0.00044641205444373547,
+      "lgb_regressor": 0.00022698768305235396,
+      "cat_classifier": -0.000541018736380211,
+      "cat_regressor": 0.00029359623529371753,
+      "ensemble": -0.0005111033986487326,
+      "always_down": -0.000541018736380211,
+      "always_up": 0.000541018736380211,
+      "ensemble_eligible": false
+    }
+  },
+  {
+    "fold": 1,
+    "choice": "rf_classifier",
+    "calibration": {
+      "logistic": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "weighted_logistic": {
+        "offset": -0.01239211519826146,
+        "slope": 0.02478423039652292
+      },
+      "rf_classifier": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "extra_classifier": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "xgb_classifier": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "lgb_classifier": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "huber": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "rf_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "extra_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "xgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "cat_classifier": {
+        "offset": -0.010827163494910056,
+        "slope": 0.025012592447655746
+      },
+      "cat_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "logistic": -0.0003340587421121985,
+      "weighted_logistic": -1.7754024751868093e-05,
+      "rf_classifier": 0.000587685397588156,
+      "extra_classifier": 0.000587685397588156,
+      "xgb_classifier": 0.0005827653483876639,
+      "lgb_classifier": 0.0005700779434114695,
+      "ridge": 4.352608323883116e-05,
+      "elastic": 0.000587685397588156,
+      "huber": -1.7259376136974457e-05,
+      "rf_regressor": 0.00013289695129750114,
+      "extra_regressor": 5.417466852542537e-05,
+      "xgb_regressor": 0.00024688455657308444,
+      "lgb_regressor": 0.00045157141778932907,
+      "cat_classifier": 0.000587685397588156,
+      "cat_regressor": 0.0002593691852780006,
+      "ensemble": -0.00037308593353785325,
+      "always_down": 0.000587685397588156,
+      "always_up": -0.000587685397588156,
+      "ensemble_eligible": false
+    }
+  },
+  {
+    "fold": 2,
+    "choice": "ridge",
+    "calibration": {
+      "logistic": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "weighted_logistic": {
+        "offset": -0.013001306150815435,
+        "slope": 0.02600261230163087
+      },
+      "rf_classifier": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "extra_classifier": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "xgb_classifier": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "lgb_classifier": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "huber": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "rf_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "extra_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "xgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "cat_classifier": {
+        "offset": -0.01205736719808302,
+        "slope": 0.026415089827194614
+      },
+      "cat_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "logistic": -0.00023884035768456752,
+      "weighted_logistic": 0.00037983208394974286,
+      "rf_classifier": 0.0013483315902859765,
+      "extra_classifier": 0.0013491398658785718,
+      "xgb_classifier": 0.0013491398658785718,
+      "lgb_classifier": 0.0013491398658785718,
+      "ridge": 0.0017862097866283635,
+      "elastic": 0.001366415807781741,
+      "huber": -2.9937252915766795e-05,
+      "rf_regressor": 0.0014920447240866937,
+      "extra_regressor": 0.0013491398658785718,
+      "xgb_regressor": 0.0013685985115811435,
+      "lgb_regressor": 0.0013491398658785718,
+      "cat_classifier": 0.0013491398658785718,
+      "cat_regressor": 0.0014395834553438366,
+      "ensemble": 0.0012767735457329614,
+      "always_down": 0.0013491398658785718,
+      "always_up": -0.0013491398658785718,
+      "ensemble_eligible": false
+    }
+  }
+]

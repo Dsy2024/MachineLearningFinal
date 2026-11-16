@@ -1,0 +1,88 @@
+{
+  "created_at": "2026-11-16T23:44:58.511607+08:00",
+  "git_commit": null,
+  "config": {
+    "seed": 42,
+    "sources": [
+      "fin_pred_data/data",
+      "data/data"
+    ],
+    "incoming": "data/incoming",
+    "info": "fin_pred_data/data/info.json",
+    "template": "sample_submission.csv",
+    "artifacts": "artifacts",
+    "reports": "reports",
+    "submission_dir": "submissions",
+    "availability": {
+      "price_days": 2,
+      "volume_days": 2,
+      "institutional_days": 4,
+      "technical_days": 2,
+      "global_days": 3,
+      "label_days": 4,
+      "max_staleness_days": 14
+    },
+    "windows": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      40,
+      60
+    ],
+    "folds": [
+      {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-11-16"
+      }
+    ],
+    "holdout_start": "2026-09-01",
+    "training_days": 504,
+    "inner_days": 60,
+    "trials": 2,
+    "n_jobs": 2,
+    "models": [
+      "logistic",
+      "weighted_logistic",
+      "rf_classifier",
+      "extra_classifier",
+      "xgb_classifier",
+      "lgb_classifier",
+      "ridge",
+      "elastic",
+      "huber",
+      "rf_regressor",
+      "extra_regressor",
+      "xgb_regressor",
+      "lgb_regressor",
+      "cat_classifier",
+      "cat_regressor"
+    ],
+    "feature_set": "F",
+    "research_models": [
+      "ridge",
+      "weighted_logistic",
+      "extra_regressor",
+      "lgb_regressor"
+    ],
+    "bootstrap_samples": 2000,
+    "_config_path": "/home/dsy2014/Code/Machine_Learning/final/configs/default.json"
+  },
+  "lock_sha256": "9a6d0646f07c2a5b4deb0d5ad29511dc4f71ed333cf331a7c9281ad38d1f52c2",
+  "dataset": "752440984a4291c50d71cb4da4100b2d6ecdba64214597b28759adac325f6ce9",
+  "ablation_model": "Ridge alpha=100 fixed",
+  "diagnostics_model": "LightGBM return, fixed",
+  "retraining_scope": "Ridge fixed params; identical last 20 eligible days of each fold; weekly means every 5 observed trading sessions",
+  "external_data": "Disabled: no verified reproducible external release-time source supplied",
+  "deployment": "No changes from these outer research results are automatically deployed"
+}

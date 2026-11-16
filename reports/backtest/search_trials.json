@@ -1,0 +1,1214 @@
+[
+  {
+    "model": "logistic",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": 0.00023138875390705805
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": 0.00017017087552780515
+      }
+    ]
+  },
+  {
+    "model": "weighted_logistic",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": 8.379871449774504e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": 0.00013128200047813284
+      }
+    ]
+  },
+  {
+    "model": "rf_classifier",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.00011484568842374706
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.00011484568842374706
+      }
+    ]
+  },
+  {
+    "model": "extra_classifier",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 8.17093283585533e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 8.17093283585533e-05
+      }
+    ]
+  },
+  {
+    "model": "xgb_classifier",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 1.6895788119379745e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 6.894509204463392e-05
+      }
+    ]
+  },
+  {
+    "model": "lgb_classifier",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 9.047768436918186e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.0001779329960396578
+      }
+    ]
+  },
+  {
+    "model": "ridge",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 31.489116479568608
+        },
+        "score": 0.0003200059390328609
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 6351.221010640702
+        },
+        "score": 0.000440804440243842
+      }
+    ]
+  },
+  {
+    "model": "elastic",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.0001329291894316216,
+          "l1_ratio": 0.9056428757689245
+        },
+        "score": 0.0007580392891273729
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 0.001570297088405539,
+          "l1_ratio": 0.588792635777333
+        },
+        "score": 6.575188155004268e-05
+      }
+    ]
+  },
+  {
+    "model": "huber",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.31489116479568624,
+          "epsilon": 1.860571445127933
+        },
+        "score": 0.00031761870774862146
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 8.471801418819979,
+          "epsilon": 1.5789267873576294
+        },
+        "score": 0.0003423725873399086
+      }
+    ]
+  },
+  {
+    "model": "rf_regressor",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0009061147898511151
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0009061147898511151
+      }
+    ]
+  },
+  {
+    "model": "extra_regressor",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0007288276794317482
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0007288276794317482
+      }
+    ]
+  },
+  {
+    "model": "xgb_regressor",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.00042678283382786484
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.0009564849881783336
+      }
+    ]
+  },
+  {
+    "model": "lgb_regressor",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.0005796492642273115
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.00010281567975629288
+      }
+    ]
+  },
+  {
+    "model": "cat_classifier",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": -5.6067921087061736e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": 4.2272553736570266e-05
+      }
+    ]
+  },
+  {
+    "model": "cat_regressor",
+    "fold": 0,
+    "inner_train_end": "2023-09-28 00:00:00",
+    "inner_label_cutoff": "2023-10-02 00:00:00",
+    "validation_start": "2023-10-04 00:00:00",
+    "validation_end": "2023-12-28 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": 0.0012328099425564158
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": 0.001090782160191539
+      }
+    ]
+  },
+  {
+    "model": "logistic",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": 0.0008427073535573346
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": 0.00084995438200606
+      }
+    ]
+  },
+  {
+    "model": "weighted_logistic",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": 0.0008639463403103987
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": 0.0008023436190995177
+      }
+    ]
+  },
+  {
+    "model": "rf_classifier",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.00012050959405468243
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.00012050959405468243
+      }
+    ]
+  },
+  {
+    "model": "extra_classifier",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.00012050959405468243
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.00012050959405468243
+      }
+    ]
+  },
+  {
+    "model": "xgb_classifier",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": -0.00016494570317510427
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": -0.00012296961865492848
+      }
+    ]
+  },
+  {
+    "model": "lgb_classifier",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": -0.00011326104953629214
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": -0.00012802133114388423
+      }
+    ]
+  },
+  {
+    "model": "ridge",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 31.489116479568608
+        },
+        "score": 0.0009723568138961903
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 6351.221010640702
+        },
+        "score": -0.00033839394448607934
+      }
+    ]
+  },
+  {
+    "model": "elastic",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.0001329291894316216,
+          "l1_ratio": 0.9056428757689245
+        },
+        "score": -0.0002494448586346905
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 0.001570297088405539,
+          "l1_ratio": 0.588792635777333
+        },
+        "score": -0.00012050959405468243
+      }
+    ]
+  },
+  {
+    "model": "huber",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.31489116479568624,
+          "epsilon": 1.860571445127933
+        },
+        "score": 0.0009039229092750844
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 8.471801418819979,
+          "epsilon": 1.5789267873576294
+        },
+        "score": 0.0007437660017221513
+      }
+    ]
+  },
+  {
+    "model": "rf_regressor",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.0007102883150119846
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.0007102883150119846
+      }
+    ]
+  },
+  {
+    "model": "extra_regressor",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.0004301823874431447
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": -0.0004301823874431447
+      }
+    ]
+  },
+  {
+    "model": "xgb_regressor",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": -0.0007354931783242112
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": -0.00040532557813856144
+      }
+    ]
+  },
+  {
+    "model": "lgb_regressor",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": -0.0008762884898685837
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": -0.00034641571560625474
+      }
+    ]
+  },
+  {
+    "model": "cat_classifier",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": -0.0006659077898675225
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": -0.00023711859345312378
+      }
+    ]
+  },
+  {
+    "model": "cat_regressor",
+    "fold": 1,
+    "inner_train_end": "2024-09-27 00:00:00",
+    "inner_label_cutoff": "2024-10-01 00:00:00",
+    "validation_start": "2024-10-01 00:00:00",
+    "validation_end": "2024-12-27 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": -0.0009279328000311355
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": 4.992958618322432e-05
+      }
+    ]
+  },
+  {
+    "model": "logistic",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": -0.0005445199824088396
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": -0.000510586077693572
+      }
+    ]
+  },
+  {
+    "model": "weighted_logistic",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "C": 0.13292918943162169
+        },
+        "score": 5.269196716214001e-05
+      },
+      {
+        "trial": 1,
+        "params": {
+          "C": 7.114476009343421
+        },
+        "score": 4.340435081427284e-05
+      }
+    ]
+  },
+  {
+    "model": "rf_classifier",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001172105756060241
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001172105756060241
+      }
+    ]
+  },
+  {
+    "model": "extra_classifier",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001283605791573625
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001283605791573625
+      }
+    ]
+  },
+  {
+    "model": "xgb_classifier",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.0012416814974214407
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.0012839856554559262
+      }
+    ]
+  },
+  {
+    "model": "lgb_classifier",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.0012126657495203446
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.0012763373611888128
+      }
+    ]
+  },
+  {
+    "model": "ridge",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 31.489116479568608
+        },
+        "score": -0.0004111494167229238
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 6351.221010640702
+        },
+        "score": 0.0012550804778760848
+      }
+    ]
+  },
+  {
+    "model": "elastic",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.0001329291894316216,
+          "l1_ratio": 0.9056428757689245
+        },
+        "score": 0.0014506699630364465
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 0.001570297088405539,
+          "l1_ratio": 0.588792635777333
+        },
+        "score": 2.9773300316265136e-05
+      }
+    ]
+  },
+  {
+    "model": "huber",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "alpha": 0.31489116479568624,
+          "epsilon": 1.860571445127933
+        },
+        "score": -0.0006924906422615165
+      },
+      {
+        "trial": 1,
+        "params": {
+          "alpha": 8.471801418819979,
+          "epsilon": 1.5789267873576294
+        },
+        "score": -0.0007717556467235703
+      }
+    ]
+  },
+  {
+    "model": "rf_regressor",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001169357612153316
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.001169357612153316
+      }
+    ]
+  },
+  {
+    "model": "extra_regressor",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0012644211058280772
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 50,
+          "max_features": 0.8
+        },
+        "score": 0.0012644211058280772
+      }
+    ]
+  },
+  {
+    "model": "xgb_regressor",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.000972572136721556
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.001291020981677479
+      }
+    ]
+  },
+  {
+    "model": "lgb_regressor",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "max_depth": 3,
+          "learning_rate": 0.09237421878009823,
+          "reg_lambda": 12.057126287443763
+        },
+        "score": 0.0011928085445434163
+      },
+      {
+        "trial": 1,
+        "params": {
+          "max_depth": 4,
+          "learning_rate": 0.02570883195054889,
+          "reg_lambda": 1.6998978382700767
+        },
+        "score": 0.001130726222877567
+      }
+    ]
+  },
+  {
+    "model": "cat_classifier",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": 0.001283605791573625
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": 0.001283605791573625
+      }
+    ]
+  },
+  {
+    "model": "cat_regressor",
+    "fold": 2,
+    "inner_train_end": "2025-09-26 00:00:00",
+    "inner_label_cutoff": "2025-09-30 00:00:00",
+    "validation_start": "2025-09-30 00:00:00",
+    "validation_end": "2025-12-26 00:00:00",
+    "trials": [
+      {
+        "trial": 0,
+        "params": {
+          "depth": 4,
+          "learning_rate": 0.09237421878009823,
+          "l2_leaf_reg": 16.185092900010684
+        },
+        "score": 0.0013343733868053907
+      },
+      {
+        "trial": 1,
+        "params": {
+          "depth": 5,
+          "learning_rate": 0.02570883195054889,
+          "l2_leaf_reg": 4.296509486733456
+        },
+        "score": 0.0012459339868638021
+      }
+    ]
+  }
+]

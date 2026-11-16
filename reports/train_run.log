@@ -1,0 +1,37 @@
+train logistic inner_score=-0.00160132
+train weighted_logistic inner_score=0.00041300
+train rf_classifier inner_score=-0.00053378
+train extra_classifier inner_score=0.00001771
+train xgb_classifier inner_score=-0.00044568
+train lgb_classifier inner_score=-0.00016668
+train ridge inner_score=-0.00044752
+train elastic inner_score=-0.00014302
+/home/dsy2014/Code/Machine_Learning/final/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/home/dsy2014/Code/Machine_Learning/final/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/home/dsy2014/Code/Machine_Learning/final/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+train huber inner_score=-0.00085052
+train rf_regressor inner_score=0.00051582
+train extra_regressor inner_score=-0.00013923
+train xgb_regressor inner_score=0.00019503
+train lgb_regressor inner_score=0.00000155
+train cat_classifier inner_score=0.00001371
+train cat_regressor inner_score=-0.00000638
+Saved model extra_classifier: /home/dsy2014/Code/Machine_Learning/final/artifacts/models/20261116T234910660234.joblib
