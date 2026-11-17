@@ -1,0 +1,29 @@
+{
+  "tests_passed": 61,
+  "stocks": 100,
+  "output_rows": 50,
+  "up": 0,
+  "down": 50,
+  "model_choice": "elastic",
+  "model_version": "20261117T030517766789",
+  "model_sha256": "60a4dc44e17de06f737cc498044e67d333391906f10928c6f4f714113299355b",
+  "input_snapshot_id": "553c5d4b1a656b2700d271183c6e21502c3defb510305c3d5a88b1a0a016f9f3",
+  "input_as_of": "2026-11-16T19:08:15.730139+00:00",
+  "output_sha256": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+  "fixed_snapshot_replay_identical": true,
+  "all_imported_source_paths_preserved": true,
+  "raw_object_hashes_verified": true,
+  "source_archive_hash_verified": true,
+  "version_count": 305,
+  "source_locations": 407,
+  "actual_zip_count": 0,
+  "latest_price_source": "2026-11-16",
+  "feature_freshness": {
+    "historical": 8700
+  },
+  "provided_RSI_age_one_for_all_50": true,
+  "prediction_snapshot": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T030836861543",
+  "replay_snapshot": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031020778875",
+  "source_archive": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789_source.zip",
+  "before_deadline": true
+}

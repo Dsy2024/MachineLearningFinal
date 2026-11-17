@@ -1,0 +1,99 @@
+[
+  {
+    "name": "gam_spline",
+    "stage": "F",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "spline": true
+  },
+  {
+    "name": "lgb_regression",
+    "stage": "F",
+    "kind": "lgb_regressor",
+    "grid": [
+      {
+        "reg_lambda": 0.0
+      },
+      {
+        "reg_lambda": 1.0
+      }
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "lgb_classifier_unweighted",
+    "stage": "F",
+    "kind": "lgb_classifier",
+    "grid": [
+      {
+        "reg_lambda": 0.0,
+        "device": "cpu"
+      },
+      {
+        "reg_lambda": 1.0,
+        "device": "cpu"
+      }
+    ],
+    "profile": "finance",
+    "return_weighted": false
+  },
+  {
+    "name": "lgb_classifier_return_raw",
+    "stage": "F",
+    "kind": "lgb_classifier",
+    "grid": [
+      {
+        "reg_lambda": 0.0,
+        "device": "cpu"
+      },
+      {
+        "reg_lambda": 1.0,
+        "device": "cpu"
+      }
+    ],
+    "profile": "finance",
+    "return_weighted": true
+  },
+  {
+    "name": "xgb_classifier_unweighted",
+    "stage": "F",
+    "kind": "xgb_classifier",
+    "grid": [
+      {
+        "reg_lambda": 0.0,
+        "device": "cpu"
+      },
+      {
+        "reg_lambda": 1.0,
+        "device": "cpu"
+      }
+    ],
+    "profile": "finance",
+    "return_weighted": false
+  },
+  {
+    "name": "xgb_classifier_return_raw",
+    "stage": "F",
+    "kind": "xgb_classifier",
+    "grid": [
+      {
+        "reg_lambda": 0.0,
+        "device": "cpu"
+      },
+      {
+        "reg_lambda": 1.0,
+        "device": "cpu"
+      }
+    ],
+    "profile": "finance",
+    "return_weighted": true
+  }
+]

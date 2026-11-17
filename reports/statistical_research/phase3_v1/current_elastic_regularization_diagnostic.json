@@ -1,0 +1,16 @@
+{
+  "model_version": "20261117T030517766789",
+  "model_sha256": "60a4dc44e17de06f737cc498044e67d333391906f10928c6f4f714113299355b",
+  "training_rows": 50386,
+  "training_end": "2026-11-13 00:00:00",
+  "label_cutoff": "2026-11-17 00:00:00",
+  "alpha": 0.001570297088405539,
+  "l1_ratio": 0.5887926357773329,
+  "alpha_max": 0.0024063294449352627,
+  "alpha_ratio": 0.6525694524956389,
+  "nonzero": 4,
+  "transformed_features": 1193,
+  "intercept": -0.0010413442190771575,
+  "target_std": 0.023841280458780142,
+  "training_cache_sha256": "0baf065c45c06897e0675f92014cd3a0bd9d7bdb6f74b307d752e806fbb4804c"
+}

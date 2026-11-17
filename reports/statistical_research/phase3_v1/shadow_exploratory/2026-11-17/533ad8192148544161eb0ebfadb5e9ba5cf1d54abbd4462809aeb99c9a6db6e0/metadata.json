@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-17",
+  "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+  "input_as_of": "2026-11-17T03:18:30.987832+08:00",
+  "feature_sha256": "c18e4db81224c15e10415a591d594ed501ab0403fbe938b4b182407618ec9bf8",
+  "original_features_file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/features.csv",
+  "historical_feature_cache_sha256": "177c7d7984539ba8c53e7168b8ba16c77969341f4120973dae92e7364279a3d1",
+  "families": [
+    "ridge_statistical",
+    "gam_spline"
+  ],
+  "cohort": "exploratory",
+  "selected_by_inner_only": "ridge_statistical",
+  "deployment_eligible": false,
+  "warning": "Provider-date semantics not verified; these are retrospective same-day shadow checks. No 11/17 labels accessed. No official submission written.",
+  "predictions_sha256": "3014f681b6f9771b30246c57283399d999f3b35922be8ca110a884604ec199e5"
+}

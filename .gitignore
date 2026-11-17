@@ -13,3 +13,28 @@ wheels/
 artifacts/
 reports/**/*.png
 .pytest_cache/
+
+# Private competition inputs and local version stores (existing tracked files
+# remain tracked; do not publish this working tree or its history unreviewed).
+/data/
+/fin_pred_data/
+/submissions/
+*.zip
+*.parquet
+*.pkl
+*.joblib
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+.env
+.env.*
+!.env.example
+credentials*.json
+secrets*.json
+/reports/statistical_research/**/runtime_source/
+# Generated reports can contain private competition data extracts.
+/reports/
+/sample_submission.csv

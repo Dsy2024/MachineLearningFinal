@@ -1,0 +1,22 @@
+{
+  "platform": "macOS-15.8.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "xgboost_distribution": "xgboost",
+  "xgboost_build": {
+    "BUILTIN_PREFETCH_PRESENT": true,
+    "CLANG_VERSION": [
+      15,
+      0,
+      0
+    ],
+    "DEBUG": false,
+    "MM_PREFETCH_PRESENT": false,
+    "USE_CUDA": false,
+    "USE_DLOPEN_NCCL": false,
+    "USE_FEDERATED": false,
+    "USE_NCCL": false,
+    "USE_OPENMP": true,
+    "USE_RMM": false,
+    "libxgboost": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.dylib"
+  }
+}

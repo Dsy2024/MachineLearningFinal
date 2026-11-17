@@ -33,7 +33,7 @@ def bootstrap(values, samples=2000, seed=42, block=5):
 
 def summarize(rows, daily, samples=2000, seed=42, probability=False):
     low, high = bootstrap(daily.score, samples, seed)
-    result = dict(score=float(daily.score.mean()), cumulative_score=float(daily.score.sum()),
+    result = dict(score=float(rows.contribution.mean()), mean_daily_score=float(daily.score.mean()), cumulative_score=float(daily.score.sum()),
                   accuracy=float(rows.correct.mean()), daily_std=float(daily.score.std()),
                   daily_median=float(daily.score.median()), positive_day_ratio=float((daily.score > 0).mean()),
                   worst_day=float(daily.score.min()), days=len(daily), rows=len(rows), ci_low=low, ci_high=high)

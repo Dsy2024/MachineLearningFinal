@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-11-17T19:06:07.098712+08:00",
+  "not_before_date": "2026-11-18",
+  "protocol_sha256": "ad22e3130714fb4744fce43e82c84fa82f6dcbab73a737b54838fb9a6de07254",
+  "control_model": {
+    "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789.joblib",
+    "version": "20261117T030517766789"
+  },
+  "note": "Actual receipt creation time, not retrodated to earlier file creation. Only later real paired snapshots are future evidence."
+}

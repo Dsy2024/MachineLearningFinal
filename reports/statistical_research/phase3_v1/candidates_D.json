@@ -1,0 +1,468 @@
+[
+  {
+    "name": "always_up",
+    "stage": "baseline",
+    "kind": "always_up",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "always_down",
+    "stage": "baseline",
+    "kind": "always_down",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "last_direction",
+    "stage": "baseline",
+    "kind": "last_direction",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "historical_stock_mean",
+    "stage": "baseline",
+    "kind": "historical_stock_mean",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "historical_market_mean",
+    "stage": "baseline",
+    "kind": "historical_market_mean",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "ridge_full",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "full",
+    "stock": true,
+    "pca": null
+  },
+  {
+    "name": "ridge_dedup",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "dedup",
+    "stock": true,
+    "pca": null
+  },
+  {
+    "name": "ridge_statistical",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "statistical",
+    "stock": true,
+    "pca": null
+  },
+  {
+    "name": "ridge_pca",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "pca",
+    "stock": true,
+    "pca": 10
+  },
+  {
+    "name": "ridge_finance",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "pca": null
+  },
+  {
+    "name": "ols_finance",
+    "stage": "D",
+    "kind": "ols",
+    "grid": [
+      {}
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "bayesian_finance",
+    "stage": "D",
+    "kind": "bayesian",
+    "grid": [
+      {}
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "huber_finance",
+    "stage": "D",
+    "kind": "huber",
+    "grid": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 10.0
+      }
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "elastic_finance_l1_0.2_ratio_1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.2,
+    "alpha_ratio": 1.0
+  },
+  {
+    "name": "elastic_finance_l1_0.2_ratio_0.1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.2,
+    "alpha_ratio": 0.1
+  },
+  {
+    "name": "elastic_finance_l1_0.2_ratio_0.01",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.2,
+    "alpha_ratio": 0.01
+  },
+  {
+    "name": "elastic_finance_l1_0.6_ratio_1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 1.0
+  },
+  {
+    "name": "elastic_finance_l1_0.6_ratio_0.1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.1
+  },
+  {
+    "name": "elastic_finance_l1_0.6_ratio_0.01",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.01
+  },
+  {
+    "name": "elastic_finance_l1_1_ratio_1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 1.0,
+    "alpha_ratio": 1.0
+  },
+  {
+    "name": "elastic_finance_l1_1_ratio_0.1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 1.0,
+    "alpha_ratio": 0.1
+  },
+  {
+    "name": "elastic_finance_l1_1_ratio_0.01",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 1.0,
+    "alpha_ratio": 0.01
+  },
+  {
+    "name": "elastic_scaled_ratio_1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 1.0,
+    "target_scaled": true
+  },
+  {
+    "name": "elastic_full_ratio_1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "full",
+    "stock": true,
+    "scale_stock": false,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 1.0
+  },
+  {
+    "name": "elastic_scaled_ratio_0.1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.1,
+    "target_scaled": true
+  },
+  {
+    "name": "elastic_full_ratio_0.1",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "full",
+    "stock": true,
+    "scale_stock": false,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.1
+  },
+  {
+    "name": "elastic_scaled_ratio_0.01",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "finance",
+    "stock": true,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.01,
+    "target_scaled": true
+  },
+  {
+    "name": "elastic_full_ratio_0.01",
+    "stage": "D",
+    "kind": "elastic",
+    "grid": [
+      {}
+    ],
+    "profile": "full",
+    "stock": true,
+    "scale_stock": false,
+    "l1_ratio": 0.6,
+    "alpha_ratio": 0.01
+  },
+  {
+    "name": "logistic_unweighted",
+    "stage": "D",
+    "kind": "logistic",
+    "grid": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 100.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "return_weighted": false
+  },
+  {
+    "name": "logistic_return_raw",
+    "stage": "D",
+    "kind": "logistic",
+    "grid": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 100.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "return_weighted": true
+  },
+  {
+    "name": "ridge_window_126",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "window": 126
+  },
+  {
+    "name": "ridge_window_252",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "window": 252
+  },
+  {
+    "name": "ridge_window_756",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "window": 756
+  },
+  {
+    "name": "ridge_window_expanding",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "window": 0
+  },
+  {
+    "name": "ridge_recency_126",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "recency": 126
+  },
+  {
+    "name": "ridge_top50_only",
+    "stage": "D",
+    "kind": "ridge",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance",
+    "stock": true,
+    "top50": true
+  }
+]

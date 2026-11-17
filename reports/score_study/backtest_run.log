@@ -1,0 +1,149 @@
+fold=0 logistic inner=0.0002314 outer=0.0005656 6.7s
+fold=0 weighted_logistic inner=0.0001265 outer=0.0004704 7.5s
+fold=0 rf_classifier inner=0.0001725 outer=0.0001257 101.0s
+fold=0 extra_classifier inner=0.0000817 outer=0.0004367 65.7s
+fold=0 xgb_classifier inner=0.0000689 outer=0.0002443 12.1s
+fold=0 lgb_classifier inner=0.0001779 outer=0.0001619 12.9s
+fold=0 ridge inner=0.0004408 outer=0.0004737 7.2s
+fold=0 elastic inner=0.0007580 outer=0.0006109 11.7s
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+fold=0 huber inner=0.0003610 outer=0.0005006 76.0s
+fold=0 rf_regressor inner=0.0009061 outer=0.0005570 137.8s
+fold=0 extra_regressor inner=0.0007288 outer=0.0005975 58.7s
+fold=0 xgb_regressor inner=0.0009565 outer=0.0002914 11.0s
+fold=0 lgb_regressor inner=0.0005796 outer=0.0002730 14.2s
+fold=0 cat_classifier inner=0.0000817 outer=0.0003302 21.1s
+fold=0 cat_regressor inner=0.0012328 outer=0.0003416 17.1s
+fold=0 weighted_cat_classifier inner=0.0005386 outer=0.0008042 20.3s
+fold=0 weighted_extra_classifier inner=0.0007534 outer=0.0010584 79.1s
+fold=0 weighted_lgb_classifier inner=0.0008643 outer=0.0004780 14.0s
+fold=0 weighted_rf_classifier inner=0.0000570 outer=0.0004759 80.0s
+fold=0 weighted_xgb_classifier inner=0.0008635 outer=0.0002965 7.1s
+fold=1 logistic inner=0.0008427 outer=0.0006841 8.2s
+fold=1 weighted_logistic inner=0.0008665 outer=0.0006317 12.2s
+fold=1 rf_classifier inner=-0.0001205 outer=0.0000371 149.7s
+fold=1 extra_classifier inner=-0.0001205 outer=0.0005255 57.5s
+fold=1 xgb_classifier inner=-0.0001230 outer=0.0004323 5.6s
+fold=1 lgb_classifier inner=-0.0001133 outer=0.0004743 5.8s
+fold=1 ridge inner=0.0009724 outer=0.0006866 3.5s
+fold=1 elastic inner=-0.0001205 outer=0.0007299 4.3s
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+fold=1 huber inner=0.0009148 outer=0.0005484 43.8s
+fold=1 rf_regressor inner=-0.0007103 outer=0.0002236 89.6s
+fold=1 extra_regressor inner=-0.0004302 outer=0.0003818 42.9s
+fold=1 xgb_regressor inner=-0.0004053 outer=0.0006255 5.8s
+fold=1 lgb_regressor inner=-0.0003464 outer=0.0006381 5.7s
+fold=1 cat_classifier inner=-0.0001205 outer=0.0004787 6.1s
+fold=1 cat_regressor inner=0.0000499 outer=0.0004096 5.4s
+fold=1 weighted_cat_classifier inner=0.0001778 outer=0.0002203 5.9s
+fold=1 weighted_extra_classifier inner=-0.0006162 outer=0.0001140 37.8s
+fold=1 weighted_lgb_classifier inner=-0.0002999 outer=0.0002550 6.6s
+fold=1 weighted_rf_classifier inner=0.0002934 outer=0.0002280 66.8s
+fold=1 weighted_xgb_classifier inner=-0.0003954 outer=0.0003059 5.7s
+fold=2 logistic inner=-0.0005106 outer=0.0008426 5.5s
+fold=2 weighted_logistic inner=0.0001277 outer=0.0010121 6.2s
+fold=2 rf_classifier inner=0.0011578 outer=0.0007372 86.4s
+fold=2 extra_classifier inner=0.0012836 outer=0.0007816 40.4s
+fold=2 xgb_classifier inner=0.0012840 outer=0.0005823 6.0s
+fold=2 lgb_classifier inner=0.0012763 outer=0.0008789 6.6s
+fold=2 ridge inner=0.0012551 outer=0.0006582 4.3s
+fold=2 elastic inner=0.0014507 outer=0.0009252 6.3s
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+fold=2 huber inner=-0.0007444 outer=0.0004952 43.8s
+fold=2 rf_regressor inner=0.0011694 outer=0.0012192 90.8s
+fold=2 extra_regressor inner=0.0012644 outer=0.0011647 40.1s
+fold=2 xgb_regressor inner=0.0012910 outer=0.0011390 5.4s
+fold=2 lgb_regressor inner=0.0011928 outer=0.0007002 5.4s
+fold=2 cat_classifier inner=0.0012836 outer=0.0008122 6.1s
+fold=2 cat_regressor inner=0.0013344 outer=0.0005726 5.1s
+fold=2 weighted_cat_classifier inner=0.0013541 outer=0.0006248 5.9s
+fold=2 weighted_extra_classifier inner=0.0012923 outer=0.0011774 37.7s
+fold=2 weighted_lgb_classifier inner=0.0014069 outer=0.0012300 5.8s
+fold=2 weighted_rf_classifier inner=0.0010932 outer=0.0005660 70.4s
+fold=2 weighted_xgb_classifier inner=0.0011482 outer=0.0002680 5.4s
+Matplotlib is building the font cache; this may take a moment.
+                    model     score  mean_daily_score  cumulative_score  accuracy  daily_std  daily_median  positive_day_ratio  worst_day  days  rows    ci_low  ci_high      auc
+weighted_extra_classifier  0.000773          0.000773          0.527714  0.529488   0.008009      0.000450            0.534407  -0.038438   683 34150  0.000106 0.001287 0.503089
+                  elastic  0.000748          0.000748          0.510672  0.548902   0.007849      0.000329            0.519766  -0.037742   683 34150  0.000160 0.001261      NaN
+          extra_regressor  0.000697          0.000697          0.476390  0.533031   0.007763      0.000479            0.544656  -0.038438   683 34150  0.000067 0.001203      NaN
+        weighted_logistic  0.000691          0.000691          0.472103  0.532796   0.008026      0.000377            0.522694  -0.037742   683 34150  0.000067 0.001169 0.509854
+                 logistic  0.000691          0.000691          0.471804  0.539590   0.007759      0.000366            0.521230  -0.037742   683 34150  0.000063 0.001156 0.510433
+            xgb_regressor  0.000665          0.000665          0.454042  0.527204   0.007350      0.000125            0.512445  -0.038438   683 34150  0.000085 0.001094      NaN
+                 ensemble  0.000646          0.000646          0.441378  0.537042   0.008049      0.000415            0.531479  -0.038438   683 34150  0.000042 0.001124      NaN
+             rf_regressor  0.000646          0.000646          0.441142  0.529927   0.007761      0.000168            0.510981  -0.038438   683 34150  0.000053 0.001146      NaN
+  weighted_lgb_classifier  0.000632          0.000632          0.431683  0.530776   0.007462      0.000205            0.516837  -0.038438   683 34150  0.000051 0.001075 0.509205
+                    ridge  0.000603          0.000603          0.411689  0.538126   0.007677      0.000443            0.537335  -0.036370   683 34150  0.000053 0.001093      NaN
+         extra_classifier  0.000573          0.000573          0.391054  0.552445   0.008551      0.000329            0.513909  -0.038438   683 34150 -0.000061 0.001084 0.492254
+  weighted_cat_classifier  0.000550          0.000550          0.375727  0.522460   0.007884      0.000171            0.509517  -0.038438   683 34150 -0.000084 0.001025 0.507992
+           cat_classifier  0.000528          0.000528          0.360884  0.552328   0.008570      0.000116            0.508053  -0.038438   683 34150 -0.000111 0.001033 0.500448
+            lgb_regressor  0.000528          0.000528          0.360832  0.530600   0.007596      0.000253            0.515373  -0.038438   683 34150 -0.000056 0.000985      NaN
+                    huber  0.000515          0.000515          0.351924  0.530893   0.007595      0.000311            0.513909  -0.032000   683 34150 -0.000087 0.000964      NaN
+              always_down  0.000496          0.000496          0.339093  0.554788   0.008601      0.000116            0.509517  -0.051099   683 34150 -0.000130 0.000991      NaN
+           lgb_classifier  0.000488          0.000488          0.333223  0.544919   0.008351      0.000109            0.508053  -0.038438   683 34150 -0.000151 0.001009 0.501200
+            cat_regressor  0.000435          0.000435          0.297419  0.527321   0.007655      0.000244            0.519766  -0.038438   683 34150 -0.000195 0.000911      NaN
+           inner_selected  0.000425          0.000425          0.290201  0.533880   0.007902      0.000171            0.516837  -0.038438   683 34150 -0.000195 0.000954      NaN
+   weighted_rf_classifier  0.000419          0.000419          0.286097  0.521816   0.007839      0.000460            0.535871  -0.038438   683 34150 -0.000192 0.000869 0.508276
+           xgb_classifier  0.000412          0.000412          0.281306  0.547145   0.008405      0.000067            0.505124  -0.038438   683 34150 -0.000254 0.000923 0.499763
+  weighted_xgb_classifier  0.000291          0.000291          0.198742  0.523075   0.007633      0.000221            0.515373  -0.038438   683 34150 -0.000333 0.000763 0.505391
+            rf_classifier  0.000283          0.000283          0.193021  0.537950   0.008365     -0.000121            0.489019  -0.038438   683 34150 -0.000359 0.000793 0.504351
+                always_up -0.000496         -0.000496         -0.339093  0.445212   0.008601     -0.000116            0.490483  -0.045772   683 34150 -0.000991 0.000130      NaN

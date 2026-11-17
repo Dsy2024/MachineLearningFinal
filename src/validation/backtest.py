@@ -10,7 +10,7 @@ from threadpoolctl import threadpool_limits
 
 from src.common import digest, json_write, path, provenance
 from src.features.pipeline import cached, columns
-from src.models.registry import CLASSIFIERS, directions, fit, make_model, parameters, signal, training_rows
+from src.models.registry import WEIGHTED_CLASSIFIERS, CLASSIFIERS, directions, fit, make_model, parameters, signal, training_rows
 from src.validation.metrics import complete_dates, score_rows, summarize
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
@@ -69,7 +69,7 @@ def ensemble_inner(inner_outputs, ids):
             down = float(a.loc[a.y == 0, 'realized_return'].mean())
             # Magnitude-weighted probability already measures expected direction
             # under magnitude weighting; center it before assigning return units.
-            if name == 'weighted_logistic':
+            if name in WEIGHTED_CLASSIFIERS:
                 scale = float(a.realized_return.abs().mean())
                 offset, slope = -scale, 2*scale
             else:
@@ -151,11 +151,11 @@ def evaluate_predictions(output, info, cfg, folder):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    for metric in ['score', 'cumulative_score']:
+    for metric in ['daily_score', 'score', 'cumulative_score']:
         fig, ax = plt.subplots(figsize=(12, 5))
         for name, d in daily.groupby('model'):
-            ax.plot(d.date, d[metric].rolling(20).mean() if metric == 'score' else d[metric], label=name, linewidth=1)
-        ax.set(title='20-day mean daily score' if metric == 'score' else 'Cumulative official score', ylabel=metric)
+            ax.plot(d.date, d.score if metric == 'daily_score' else (d.score.rolling(20).mean() if metric == 'score' else d[metric]), label=name, linewidth=1)
+        ax.set(title='20-day mean daily score' if metric == 'score' else ('Daily official score' if metric == 'daily_score' else 'Cumulative official score'), ylabel=metric)
         ax.legend(fontsize=6, ncol=3)
         fig.tight_layout(); fig.savefig(folder/f'{metric}.png'); plt.close(fig)
     return summary

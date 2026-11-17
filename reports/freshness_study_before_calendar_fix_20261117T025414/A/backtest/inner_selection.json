@@ -1,0 +1,83 @@
+[
+  {
+    "fold": 0,
+    "choice": "always_up",
+    "calibration": {
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "ridge": -0.00016286620592168873,
+      "elastic": -0.00016412538796615694,
+      "lgb_regressor": 0.0001253644318902472,
+      "ensemble": -0.0001886836791946017,
+      "always_down": -0.000541018736380211,
+      "always_up": 0.000541018736380211,
+      "ensemble_eligible": false
+    }
+  },
+  {
+    "fold": 1,
+    "choice": "elastic",
+    "calibration": {
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "ridge": -5.70223111592046e-05,
+      "elastic": 0.000587685397588156,
+      "lgb_regressor": 0.000572167671831169,
+      "ensemble": -0.00014306460047634124,
+      "always_down": 0.000587685397588156,
+      "always_up": -0.000587685397588156,
+      "ensemble_eligible": false
+    }
+  },
+  {
+    "fold": 2,
+    "choice": "ridge",
+    "calibration": {
+      "ridge": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "elastic": {
+        "offset": 0.0,
+        "slope": 1.0
+      },
+      "lgb_regressor": {
+        "offset": 0.0,
+        "slope": 1.0
+      }
+    },
+    "selection_scores": {
+      "ridge": 0.0016335496400381338,
+      "elastic": 0.0015580967752853417,
+      "lgb_regressor": 0.0015826779610242253,
+      "ensemble": 0.0014677129827205884,
+      "always_down": 0.0013491398658785718,
+      "always_up": -0.0013491398658785718,
+      "ensemble_eligible": false
+    }
+  }
+]

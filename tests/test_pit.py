@@ -23,7 +23,7 @@ from src.validation.metrics import bootstrap, score_rows
 @pytest.fixture
 def cfg(tmp_path):
     c = config()
-    c.update(artifacts=str(tmp_path/'artifacts'), reports=str(tmp_path/'reports'), incoming=str(tmp_path/'incoming'))
+    c.update(artifacts=str(tmp_path/'artifacts'), reports=str(tmp_path/'reports'), incoming=str(tmp_path/'incoming'),version_store={'enabled':False},feature_freshness={'enabled':False})
     return c
 
 

@@ -1,0 +1,14 @@
+{
+  "families": [
+    "ridge_statistical",
+    "gam_spline"
+  ],
+  "discovery": "Chosen AFTER exposed historical diagnostics; no fresh historical-test claim.",
+  "future_inference": "Only future actual snapshots acquired after this cohort receipt; 11/17 shadows are retrospective checks.",
+  "controls": [
+    "always_down",
+    "frozen_current_elastic_C"
+  ],
+  "analysis": "One analysis after 120 complete paired future dates; block10, 10000 replicates; require paired CI lower>0 vs both controls and BY q<0.05 across ALL seven primary+exploratory candidates. Both 60-date halves positive; publication semantics verified; manual review.",
+  "production": "Never auto-promote, never write official submission."
+}

@@ -1,0 +1,12 @@
+{
+  "model": "ridge_finance",
+  "inner": 2,
+  "trial": 0,
+  "params": {
+    "alpha": 10.0
+  },
+  "score": -0.0012037351802489285,
+  "train_end": "2026-09-10 00:00:00",
+  "validation_start": "2026-09-14 00:00:00",
+  "validation_end": "2026-11-13 00:00:00"
+}

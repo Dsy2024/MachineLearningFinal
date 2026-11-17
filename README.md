@@ -1,5 +1,9 @@
 # NTU ML Phase 2 股票方向預測系統
 
+新版資料管理與每日操作完整說明：[docs/DATA_MANAGEMENT.md](docs/DATA_MANAGEMENT.md)。預設遞迴掃描 `data/`，同日欄位取最新已確認有效值、缺值回退，並保存不可變版本與 Feature Freshness。每日不需指定檔案。
+
+目前多版本系統的實際驗證見 [reports/VERSIONED_SYSTEM.md](reports/VERSIONED_SYSTEM.md)；[A/B/C 報告](reports/freshness_study/REPORT.md) 含全部 folds。既有 reports/EXECUTION.md 與 Score study 是升級前的歷史紀錄，保留供追溯。
+
 本專案以官方 `mean((2*prediction-1)*intraday_return)` 為模型比較目標，入口是 `python -m src.cli`。原有探索程式與舊結果已移除，保留資料集、官方規則與模板，以及目前的系統、模型和報告。歷史資料曾被探索使用，仍不能視為完全未看過的最終測試資料。
 
 ## 安裝與操作
@@ -25,7 +29,7 @@ uv sync --frozen
 .venv/bin/python -m src.cli --config configs/default.json backtest
 ```
 
-每日將最新 `data.zip` 放入 `data/incoming/`，將**當天官方**模板放在 `sample_submission.csv`，執行：
+每日將更新的 ZIP／CSV／info／當日官方模板放在 `data/` 任意子目錄，保留舊資料，執行：
 
 ```bash
 .venv/bin/python -m src.cli run-daily --date YYYY-MM-DD
@@ -45,7 +49,7 @@ uv sync --frozen
 - `final.pdf`：離線官方規則，解析到 `reports/official_rules.txt`。
 - `sample_submission.csv`：已檢查的明確格式為 `id,YYYY-MM-DD`，50 筆。程式實作這個格式的 adapter，其他 schema 必須修改 adapter，不會猜測。
 
-尚無真實 ZIP；ZIP 功能用 pytest 測試檔驗證，沒有把測試資料當成實驗證據。ZIP 支援巢狀 `market/數字.csv` 或數字檔名、`global_data.csv`，檢查路徑穿越、重複目的檔、schema 與大小。首次匯入的原始 CSV 及時間存入 `artifacts/imports/<sha256>/`。重複匯入冪等。歷史及目錄原始檔另外存到 `artifacts/raw_objects/`。
+尚無真實 ZIP；ZIP 功能用 pytest 測試檔驗證，沒有把測試資料當成實驗證據。ZIP 支援巢狀 `market/數字.csv` 或數字檔名、`global_data.csv`，檢查路徑穿越、重複目的檔、schema 與大小。新版預設保存完整 ZIP、CSV、JSON 與逐欄有效性到 `artifacts/version_store/`，內容雜湊去重、append-only 版本與快照。舊 imports/raw_objects adapter 僅供明確停用 version_store 的歷史流程使用。
 
 同來源重複日期立即報錯；跨來源同日以設定的來源順序及 ZIP 首次匯入順序取最新整列，包含缺值，並記錄衝突，不會從舊版本偷偷補值。這是目前資料版本的研究合併，不能重建蒐集前的發布版本。缺必要個股／info／模板會失敗，全球資料缺少時可運作 price baseline。
 
@@ -61,13 +65,13 @@ uv sync --frozen
 | 老師全球資料 | 3 個日曆日 | 不相信同日期就已發布；美台休市採各欄位有效觀測 as-of |
 | 標籤 | 4 個日曆日 | 還需官方 y 為 0/1 且開收盤有效，否則不可訓練 |
 
-這些延遲是保守**假設**，不是已驗證的發布證據。即使延遲數日，仍無法排除之後訂正、回填或 adjusted-price corporate-action 回溯修訂。資料來源沒有 publication timestamps、歷史快照或 adjustment factors；不能宣稱已證明完全不存在所有形式的洩漏。稽核、模型及每日 metadata 都明列警告。新收集資料的原始版本與特徵快照會保留，但目前尚未實作完整依首次發布時間重播每一個歷史版本的引擎。
+這些延遲是保守**假設**，不是已驗證的發布證據。即使延遲數日，仍無法排除之後訂正、回填或 adjusted-price corporate-action 回溯修訂。資料來源沒有 publication timestamps、歷史快照或 adjustment factors；不能宣稱已證明完全不存在所有形式的洩漏。稽核、模型及每日 metadata 都明列警告。新收集資料使用不可變 first_seen 版本帳本與輸入快照重播；首次蒐集前仍不能還原真實發布狀態。
 
 `^IXIC/^GSPC` 在平台已代表前美股交易日，也仍以平台來源日期加 3 日，刻意不假裝知道原交易所 session 或實際發布時點。其代價是可能少用最新合法訊息。未引入任何需連網抓取的外部資料，外部資料不會阻擋 baseline。
 
-合法負數（法人買賣超、MACD、TX_OI）保留，包括 -1。正價格 <=0、負成交量、非法 y 與不一致 OHLC 視為無效。整列未知行情不會讓 signed placeholders 看似更新。單一 signed -1 在無發布狀態時仍具歧義，報告明列限制。沒有全部 -1 直接轉 NaN，也沒有人工填標籤。
+合法負數保留；signed -1 必須有明確有效性依據，否則標 ambiguous 並排除模型觀測，原始值仍完整保留。正價格 <=0、負成交量、非法 y 與不一致 OHLC 視為無效。整列未知行情不會讓 signed placeholders 看似更新。單一 signed -1 在無發布狀態時仍具歧義，報告明列限制。沒有全部 -1 直接轉 NaN，也沒有人工填標籤。
 
-每個區塊記錄來源日期、age、stale、missing fraction；超過 14 個日曆日特徵停用。每日 Top50 的合法價格來源過舊會停止輸出。不同股票缺日不需填假行情，target feature row 與 realized label 分開建立。
+新版以每個 Feature 分別記錄來源、交易日 age、stale、missing_today、expired，套用群組／欄位的交易日與日曆日上限（詳見資料管理說明）。每日 Top50 的合法價格來源過舊會停止輸出。不同股票缺日不需填假行情，target feature row 與 realized label 分開建立。
 
 整體資料和特徵以內容與程式雜湊快取；相同檔案重跑會重用結果。新版本會使相關全表快取失效並正確重算，目前不是逐列增量 rolling engine。第一次 features 約數十秒，日常重跑直接讀快取。避免手動編輯 joblib/pickle，僅載入本系統建立的可信 artifacts。
 
@@ -119,3 +123,48 @@ uv sync --frozen
 - [CatBoost](https://catboost.ai/docs/)
 
 實際測試、執行範圍與結果請見 `reports/EXECUTION.md`，不要將尚未執行的選項當成已驗證實驗。
+
+## 官方 Score 重新評估
+
+保留原三個 outer folds；固定版本庫原始輸入快照，避免工作目錄行情更新改變比較資料：
+
+```bash
+.venv/bin/python scripts/prepare_score_study.py
+.venv/bin/python -m src.cli --config configs/score_study.json score-study
+```
+
+`reports/score_study/backtest/REPORT.md` 包含 20 個 ML 模型及 4 個基準／政策的完整 pooled OOS 與每個 fold 結果、五個絕對報酬分組貢獻、六組分類加權配對比較、每日與累積分數。權重為訓練資料 `abs(return)/mean(abs(return))`，不進入推論。回歸模型以預測報酬正負轉成 0/1。`study_lock.json` 在評分前固定設定與程式雜湊；重跑時不接受默默改寫已凍結方法。
+
+既有 2026-09-01 起 holdout 已在先前報告曝光，因此本次只能提供 retrospective OOS，不能宣稱有獨立未看過的歷史最終測試。前瞻最終區間固定為 2026-11-17 至 2027-02-26；以下指令只依較早 inner Score 訓練並凍結一次模型，保存起始日預測，之後不得依 final 分數換模型。資料尚未到齊前不產生最終分數。
+
+```bash
+.venv/bin/python scripts/freeze_score_study_final.py
+```
+
+前瞻模型獨立保存在 `artifacts/score_study_final`，設定與起始預測在 `reports/score_study/prospective`。本地時間戳不代表競賽已接受或有獨立證據證明開盤前提交。後續交易日需用此凍結模型與當日官方模板保存預測，不重新訓練，並在區間結束一次性評分。環境版本見 `study_lock.json`；macOS 執行 LightGBM/XGBoost 需要 `libomp`。
+
+後續前瞻預測與一次性評分：
+
+```bash
+.venv/bin/python scripts/score_study_prospective.py predict --date YYYY-MM-DD --template /path/sample_submission.csv --source /path/latest/data
+# 區間結束、完整真實報酬到齊後才執行：
+.venv/bin/python scripts/score_study_prospective.py evaluate --source /path/latest/data
+```
+
+交易日以提供行情中 Top100 有效日期聯集認定；沒有獨立交易所日曆時，無法偵測所有股票整日皆未提供的資料缺口。評分只接受原凍結模型、每日最早一份在 09:00 前保存且雜湊一致的預測快照，缺任何日／股票即拒絕部分評估；不會事後補算預測或回填最佳 run。這是本地稽核限制，並非外部獨立見證。完整數值核對可執行 `.venv/bin/python scripts/verify_score_study.py`。
+
+本次完整執行後的獨立重算與圖表補充：
+
+```bash
+.venv/bin/python scripts/verify_score_study.py
+.venv/bin/python scripts/finish_score_study.py
+```
+
+### Phase 3：獨立金融統計研究
+
+新增研究入口：`.venv/bin/python -m src.statistical_research --stage A` 至 `G`。
+沿用凍結 C Features 與既有 validation 日期，三個內層時間區間選參數；
+已曝光 outer folds 僅供 development diagnostics。研究不會更換正式模型或寫入 submission。
+完整設定、checkpoint、shadow 與 Linux/H200 遷移方式見
+[STATISTICAL_RESEARCH.md](docs/STATISTICAL_RESEARCH.md)，結果位於
+[Phase 3 REPORT](reports/statistical_research/phase3_v1/REPORT.md)。

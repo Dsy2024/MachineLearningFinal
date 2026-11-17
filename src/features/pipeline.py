@@ -122,40 +122,65 @@ def asof_features(targets, source_dates, values, delay, group, max_age):
     return joined.drop(columns='available_date')
 
 
-def global_library(glob, targets, policy):
+def global_library(glob, targets, policy, cfg=None, calendar=None):
     result = pd.DataFrame({'date': pd.to_datetime(targets)}).sort_values('date')
     for col in glob.columns.difference(['date']):
         s = glob[['date', col]].copy()
         positive_cols = [c for c in glob if c not in ['date', 'TX_OI']]
-        if col == 'TX_OI' and positive_cols:
+        if col == 'TX_OI' and positive_cols and not (cfg or {}).get('feature_freshness',{}).get('enabled'):
             s[col] = s[col].where((glob[positive_cols] > 0).any(axis=1))
-        if col != 'TX_OI':
+        if col != 'TX_OI' and (not (cfg or {}).get('feature_freshness',{}).get('enabled') or str(col).startswith('^')):
             s[col] = s[col].where(s[col] > 0)
-        s = s.dropna()
-        if s.empty:
+        full_source=s.copy()
+        s=s.dropna()
+        if s.empty and not (cfg or {}).get('feature_freshness',{}).get('enabled'):
             continue
         v = s[col]
         vals = {'level': v, 'change': v.diff(), 'zscore': ratio(v-v.rolling(20).mean(), v.rolling(20).std()),
                 'trend': ratio(v, v.rolling(20).mean())-1}
-        if col != 'TX_OI':
+        if col != 'TX_OI' and (not (cfg or {}).get('feature_freshness',{}).get('enabled') or str(col).startswith('^')):
             for n in [1, 3, 5]:
                 vals[f'ret_{n}'] = v.pct_change(n, fill_method=None)
             vals['volatility'] = v.pct_change(fill_method=None).rolling(20).std()
-        joined = asof_features(targets, s.date, pd.DataFrame(vals), policy['global_days'],
-                               f'global__{col}', policy['max_staleness_days'])
+        if (cfg or {}).get('feature_freshness',{}).get('enabled'):
+            from src.features.freshness import bounded_asof
+            field_delay=policy['global_days']
+            if cfg.get('_observed_replay') and col not in cfg.get('feature_freshness',{}).get('observed_same_day_global_fields',['^GSPC','^IXIC','^VIX']):
+                # Taiwan/Korea closes and local OI are not a pre-open outcome.
+                field_delay=max(1,field_delay)
+            joined = bounded_asof(targets,full_source.date,pd.DataFrame(vals).reindex(full_source.index),field_delay,f'global__{col}',cfg,calendar)
+        else:
+            joined = asof_features(targets, s.date, pd.DataFrame(vals), policy['global_days'],
+                                   f'global__{col}', policy['max_staleness_days'])
         result = result.merge(joined, on='date', validate='one_to_one')
     if all(f'global__{c}__ret_1' in result for c in ['^IXIC', '^TWII']):
+        result=result.copy()
         result['global__us_tw_relative'] = result['global__^IXIC__ret_1']-result['global__^TWII__ret_1']
     return result
 
 
 def build(stocks, glob, cfg, target_date=None):
-    policy = cfg['availability']
+    policy = dict(cfg['availability'])
+    fresh = cfg.get('feature_freshness',{}).get('enabled',False)
+    if cfg.get('_observed_replay'):
+        for key in ['price_days','volume_days','institutional_days','technical_days','global_days']:
+            policy[key]=1
+        # Global covariates actually read before submission may carry today's
+        # provider date; they are not Taiwan target Open/Close or labels.
+        policy['global_days']=0
     # Calendar is observed Taiwan stock dates, not US dates or business-day guesses.
     dates = pd.DatetimeIndex(sorted(set().union(*(set(x.loc[x[OHLC].notna().all(axis=1), 'date']) for x in stocks.values()))))
+    last_observed=dates.max()
+    age_calendar=dates
     if target_date is not None:
         t = pd.Timestamp(target_date)
         dates = dates[dates <= t].union(pd.DatetimeIndex([t]))
+        age_calendar=dates
+        if fresh and pd.notna(last_observed) and t>last_observed:
+            age_calendar=dates.union(pd.bdate_range(last_observed+pd.Timedelta(days=1),t))
+    market_calendar=dates
+    if cfg.get('_build_recent_only'):
+        dates=dates[-max(120,max(cfg['windows'])+60):]
     frames = []
     for stock, x in stocks.items():
         x = x.sort_values('date').reset_index(drop=True)
@@ -165,17 +190,34 @@ def build(stocks, glob, cfg, target_date=None):
         base['stock_id'] = stock
         base = base.merge(x[['date', 'y', 'realized_return']], on='date', how='left', validate='one_to_one')
         base['label_available_date'] = base.date + pd.Timedelta(days=policy['label_days'])
-        valid_history = x.loc[x[OHLC].notna().all(axis=1)].reset_index(drop=True)
+        if '_label_available_date' in x:
+            base=base.merge(x[['date','_label_available_date']],on='date',how='left',validate='one_to_one')
+            base['label_available_date']=pd.concat([base.label_available_date,base['_label_available_date']],axis=1).max(axis=1)
+            base=base.drop(columns='_label_available_date')
+        valid_history = (x.set_index('date').reindex(market_calendar).rename_axis('date').reset_index() if fresh
+                         else x.loc[x[OHLC].notna().all(axis=1)].reset_index(drop=True))
         for group, values in stock_libraries(valid_history, cfg['windows']).items():
             # Empty placeholder rows cannot advance a feature block's freshness.
-            valid = values.notna().any(axis=1)
-            joined = asof_features(dates, valid_history.loc[valid, 'date'], values.loc[valid],
-                                   policy[f'{group}_days'], group, policy['max_staleness_days'])
+            if fresh:
+                from src.features.freshness import bounded_asof
+                joined = bounded_asof(dates, valid_history.date, values, policy[f'{group}_days'],group,cfg,age_calendar)
+            else:
+                valid = values.notna().any(axis=1)
+                joined = asof_features(dates, valid_history.loc[valid, 'date'], values.loc[valid],
+                                       policy[f'{group}_days'], group, policy['max_staleness_days'])
             base = base.merge(joined, on='date', validate='one_to_one')
+        if fresh:
+            from src.features.freshness import bounded_asof
+            provided=[c for c in ['RSI','SMA','MACD','ATR','BBANDS_upper','BBANDS_mid','BBANDS_lower'] if c in valid_history]
+            if provided:
+                values=valid_history[provided].rename(columns={c:c+'_latest_valid' for c in provided})
+                joined=bounded_asof(dates,valid_history.date,values,policy['technical_days'],'technical',cfg,age_calendar)
+                # Distinct names preserve the existing recomputed technical indicators.
+                base=base.merge(joined.drop(columns=['technical__source_date','technical__stale','technical__missing_fraction']),on='date',validate='one_to_one')
         frames.append(base)
     data = pd.concat(frames, ignore_index=True).sort_values(['date', 'stock_id']).reset_index(drop=True)
-    g = global_library(glob, dates, policy)
-    data = data.merge(g, on='date', how='left', validate='many_to_one')
+    g = global_library(glob, dates, policy, cfg, age_calendar)
+    data = data.merge(g, on='date', how='left', validate='many_to_one').copy()
     # Each cross-sectional constituent has already passed its own availability join.
     group = data.groupby('date')
     ret = 'price__ret_1'
@@ -204,16 +246,24 @@ def build(stocks, glob, cfg, target_date=None):
                         ('global__^VIX__level', 'price__momentum_5', 'vix_momentum')]:
         if a in data and b in data:
             data[f'interaction__{name}'] = data[a]*data[b]
-    return data.replace([np.inf, -np.inf], np.nan)
+    if fresh:
+        data['calendar_is_estimated']=data.date.gt(last_observed).astype('uint8')
+    data=data.replace([np.inf, -np.inf], np.nan)
+    data.attrs['freshness_variant']=cfg.get('feature_freshness',{}).get('variant') if fresh else None
+    return data
 
 
 def columns(data, feature_set='F'):
     groups = GROUPS[feature_set]
     return [c for c in data if any(c.startswith(g+'__') for g in groups)
-            and not c.endswith('__source_date') and pd.api.types.is_numeric_dtype(data[c])]
+            and not c.endswith('__source_date') and pd.api.types.is_numeric_dtype(data[c])
+            and (data.attrs.get('freshness_variant') not in ['A','B'] or not (c.endswith(('_age_trading_days','_is_stale','_is_missing_today','_is_expired','__stale','__missing_fraction','__age_days'))))]
 
 
 def cached(cfg, target_date=None):
+    if cfg.get('version_store',{}).get('enabled'):
+        from src.features.replay import cached_versioned
+        return cached_versioned(cfg,target_date)
     stocks, glob, audit, info = load(cfg)
     spec = dict(fingerprint=audit['fingerprint'], availability=cfg['availability'], windows=cfg['windows'],
                 target=str(target_date), version='pit-v1')

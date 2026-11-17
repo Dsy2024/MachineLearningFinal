@@ -1,0 +1,72 @@
+{
+  "old_code": "fd81f497778b7daeae27cc1a76dcc334d4255f3864672590d27074e677c74cb5",
+  "new_code": "2f55a2b521fe2366c4a4d1433d567acdfdabc7597717b25c48b219f512d48218",
+  "count": 16,
+  "records": [
+    {
+      "old": "1ea515c128af09a818b40e106fc7217a194c1ef89f0eb25f4dd7b9e8afc638ab",
+      "new": "ed9b1e475d989580b63c04ca9e32b5cbdc9c2e6235d389252fb476b2dc2a7368"
+    },
+    {
+      "old": "0a491ec54f0ddb743f9a69c573a313a6514dbe5c90e2271e0bb36afe41b6d662",
+      "new": "1f1e5c70e8625dbe1ae8f25d2d3ab9662cf4f65fc1dcab574cf246394b592bd5"
+    },
+    {
+      "old": "0a9b9eef5c3e606f06fe97a55f51489c0fb56492dfb14715ce700bcf493abe6e",
+      "new": "6100299b4a260bedfa7442fb7b696eaf56cd4f92337cce91c6c6f333384eab6d"
+    },
+    {
+      "old": "5518ab7ac8f30b0779c2d642cef13f3a2fd8486704d0fed06872b4b38bde26c5",
+      "new": "2c6041e63d8c5652c3836629c66493c71a32eb586b32645a117d693032bab9a7"
+    },
+    {
+      "old": "5b538ca7ba7a673712dd46bc549ed756f0d8c33b7495844c2811e20156a28549",
+      "new": "bc2d92f864054d558a74ab2fc2a306ae86cb4431c3c6d98c6bebeaded96003ad"
+    },
+    {
+      "old": "6ceb5d880a682bb64a9fb607f6b7304cd057ca1fd4afdbb455aacd74221265ae",
+      "new": "ec92f6034f713f188b053dd0b89134c582def48e1ec49e89d8132e3f169211ca"
+    },
+    {
+      "old": "4d1f4fbf0f50335bd7b96302917918b365afccfc151016d749c3da7670f312d3",
+      "new": "39f129f6735a778a57a82ff746576cac15c28466f5c069257084dcecdf42a47c"
+    },
+    {
+      "old": "07d9741b56828d0f159cabdc034169e4b174a16abffc57d9335aa13b6bef4661",
+      "new": "e9cf4a7d2c42df70616285d82967a271175a4fe84e0512f3756800a45bb86167"
+    },
+    {
+      "old": "6785013a36dc34ec611ee3ede765ff6a7bbd824974891a78033de10b3f13a6ff",
+      "new": "ffef1aa2ac186e7a444925ea2820919afd0edbb9d6fa7bc04e0e61403708b36e"
+    },
+    {
+      "old": "25fc3824690dbdae918f487eaf874cdefcd8a8365959c2d74a905210b2c5a206",
+      "new": "2d7294082f710eb26c38a96b9ccf402c15fff6b6747358a62fe2d7fc2565b497"
+    },
+    {
+      "old": "e59cc5c07053e6ae680fcb8c8cff17e0b07eaa99a12d592d7fd8973d3449faf1",
+      "new": "5fba400e704567c93c235ea4564fcb474023766d355af60605c33a8849626a36"
+    },
+    {
+      "old": "fafce8a1e92d11a46bfbbb1de536d49b11c3ddf826c0f34551233c73ca34ea61",
+      "new": "e5a5e1745e22b3f42c81d9d031d5ab10336bdb3c87af8f6d492f834f0d8b7f1f"
+    },
+    {
+      "old": "712546c688342ceef96fa6f599468433cde068830043814bcfedcd3ba6b396a5",
+      "new": "525d5e817b254cf45013ff8fb6748490d9d173a52c065428b517cf0ab81b5fe4"
+    },
+    {
+      "old": "1ee6c3152662ec708223cc05812aba417ec132a6d160fd91554d76e3323d6150",
+      "new": "5e00e3a066b2b4fdc18c17b01def03ab20256c3ddc97624ed7dc05265d8f9923"
+    },
+    {
+      "old": "2d6e9f5ca2dab21470167b8220a0f6d7ea758c3cc05d5bac3625b40019aed470",
+      "new": "6a45cdffe60d86fc6b50989c9405915b46e04d7ca76cac6e75abe3d3df79fb58"
+    },
+    {
+      "old": "0e1dde89668e9819ca183f0958dff2ae12637c433b730a76573de901be9f8a92",
+      "new": "3b9aa492e030824f44a99bcf163b29770d4656be6a78bd1bf176e3425e9e3cf6"
+    }
+  ],
+  "reason": "Hoist identical Top50 membership mask outside per-date loops; exact reference equality test passed. No estimator, inputs, aggregation order or scoring changed; original checkpoints retained."
+}

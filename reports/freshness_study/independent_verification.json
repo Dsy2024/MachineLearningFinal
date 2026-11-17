@@ -1,0 +1,12 @@
+{
+  "final_historical_C_features_identical_to_experiment": true,
+  "all_ABC_dates_and_targets_identical": true,
+  "original_validation_dates_and_returns_preserved": true,
+  "all_scores_independently_recomputed": true,
+  "days": 683,
+  "rows": 34150,
+  "model_folds": 27,
+  "inner_trials": 54,
+  "input_snapshot_id": "6b68904734989143628174f8e96c4dc17c681c931593cb59211114e6bcc6206f",
+  "historical_publication_verified": false
+}

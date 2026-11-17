@@ -1,0 +1,116 @@
+{
+  "prediction_date": "2026-11-17",
+  "model_version": "20261117T030517766789",
+  "input_snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+  "input_as_of": "2026-11-16T19:18:30.987832+00:00",
+  "original_artifact_hashes": {
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789.joblib": "60a4dc44e17de06f737cc498044e67d333391906f10928c6f4f714113299355b",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789.json": "637a257bb997830d7bcb069c8934f077cde36a04a3242a1f32581180f9fed669",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/current.json": "0e76247931ac734ce8e128b1f2d7a34018d4b987eb09bf5ddf1bd7cc9b113bbf",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/features.csv": "c18e4db81224c15e10415a591d594ed501ab0403fbe938b4b182407618ec9bf8",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/signals.csv": "971095ef5c9a44082348cd629e33dce3e0f6b506fa2b2a413631eb09659c3bad",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/metadata.json": "e796ef05c6277d4fc6636a8fa555d1deaface04e4185f81c60bd2074dc6456ec",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/submission_2026-11-17.csv": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/submissions/submission_2026-11-17.csv": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/submissions/submission_2026-11-17.json": "e796ef05c6277d4fc6636a8fa555d1deaface04e4185f81c60bd2074dc6456ec"
+  },
+  "original_artifacts_unchanged": true,
+  "model_or_threshold_changed": false,
+  "model_fit_called": false,
+  "current_day_label_used": false,
+  "current_day_score_computed": false,
+  "training_cache_models": [
+    {
+      "model": "elastic",
+      "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/train_cache/2a44da50cf631c38b89900c84390d1b034d21948fbb60a7f6955f2aef6ad7d2f.joblib",
+      "sha256": "2053afedd3c24fc55b8629752f4048bd1711117cfc8a5e23b09c90c5e338987f",
+      "params": {
+        "alpha": 0.001570297088405539,
+        "l1_ratio": 0.5887926357773329
+      },
+      "inner_score": -0.00040745888079564435,
+      "inner_validation_end": "2026-11-13 00:00:00",
+      "training_feature_cache": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/feature_cache/2d0ab48bfcb819bdd73603a3341bfec0f4c59d7471dab1b776be8a93a3f3fcc2.pkl"
+    },
+    {
+      "model": "ridge",
+      "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/train_cache/e96c5e3762ee65603cc38e9fd33292827b57d0964b11e0784021ed2e923d7259.joblib",
+      "sha256": "cb2de042c06b348c6965388f6f0a0b4f4fc8439f13988b3f88e05a8befab9c08",
+      "params": {
+        "alpha": 6351.221010640702
+      },
+      "inner_score": -0.00026862267886090964,
+      "inner_validation_end": "2026-11-13 00:00:00",
+      "training_feature_cache": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/feature_cache/2d0ab48bfcb819bdd73603a3341bfec0f4c59d7471dab1b776be8a93a3f3fcc2.pkl"
+    },
+    {
+      "model": "lgb_regressor",
+      "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/train_cache/981e7d3a938fdef521e87e66898d8a1f05d7fbeb43ae6cf1650fe5d59148c6ad.joblib",
+      "sha256": "fcf21d7fff45103c03b5bc790e5426b3e9540b13535bf15a7d1097e2aedba979",
+      "params": {
+        "max_depth": 3,
+        "learning_rate": 0.09237421878009823,
+        "reg_lambda": 12.057126287443763
+      },
+      "inner_score": -0.0003253645740538037,
+      "inner_validation_end": "2026-11-13 00:00:00",
+      "training_feature_cache": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/feature_cache/2d0ab48bfcb819bdd73603a3341bfec0f4c59d7471dab1b776be8a93a3f3fcc2.pkl"
+    }
+  ],
+  "exact_training_feature_cache": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/feature_cache/2d0ab48bfcb819bdd73603a3341bfec0f4c59d7471dab1b776be8a93a3f3fcc2.pkl",
+  "source_archive_sha256": "28ac3e5dd2ccd5d714a5cc0ffc41dfcef901481df0f81fbd8a168fa2f9cb8503",
+  "train": {
+    "rows": 50386,
+    "stocks": 100,
+    "days": 504,
+    "start": "2024-10-17 00:00:00",
+    "end": "2026-11-13 00:00:00",
+    "label_cutoff": "2026-11-17 00:00:00",
+    "target_mean": -0.0010413442190771575,
+    "target_std_ddof1": 0.02384151704865971,
+    "prediction_mean": -0.0010413442190771575,
+    "prediction_std_ddof1": 0.0005474942336000673,
+    "prediction_to_target_std_ratio": 0.022963900849205632,
+    "in_sample_r2": 0.002816540397890477,
+    "l1_threshold": 0.0009245793616357688,
+    "l2_penalty": 0.0006457177267697702,
+    "initial_gradient_above_l1": 19,
+    "kkt_active_max_error": 1.6560940032522842e-09,
+    "kkt_inactive_violation": 0.0
+  },
+  "elastic_parameters": {
+    "alpha": 0.001570297088405539,
+    "copy_X": true,
+    "fit_intercept": true,
+    "l1_ratio": 0.5887926357773329,
+    "max_iter": 3000,
+    "positive": false,
+    "precompute": false,
+    "random_state": 42,
+    "selection": "cyclic",
+    "tol": 0.0001,
+    "warm_start": false
+  },
+  "intercept": -0.0010413442190771575,
+  "coefficient_count": 1193,
+  "nonzero_coefficients": 4,
+  "n_iter": 7,
+  "dual_gap": 3.17926238134927e-13,
+  "numeric_input_features": 906,
+  "transformed_features": 1193,
+  "numeric_only_unique_rows": 50,
+  "active_transformed_unique_rows": 50,
+  "raw_unique_stock_rows": 50,
+  "transformed_unique_stock_rows": 50,
+  "variable_input_features": 138,
+  "constant_input_features": 768,
+  "missing_input_cells": 0,
+  "imputed_input_cells": 0,
+  "freshness_status": {
+    "historical": 8700
+  },
+  "thresholds_verified": true,
+  "saved_signal_and_native_prediction_match": true,
+  "coefficient_reconstruction_matches": true,
+  "exact_same_preprocessing_for_comparison_models": true
+}

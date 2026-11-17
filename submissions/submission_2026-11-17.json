@@ -2,10 +2,10 @@
   "rows": 50,
   "up": 0,
   "down": 50,
-  "file": "/home/dsy2014/Code/Machine_Learning/final/submissions/submission_2026-11-17.csv",
+  "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/submissions/submission_2026-11-17.csv",
   "sha256": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
-  "created_at": "2026-11-16T23:50:50.969426+08:00",
-  "git_commit": null,
+  "created_at": "2026-11-17T03:18:45.915000+08:00",
+  "git_commit": "e66000a3d8d21ed1103799a768ab4622ce361f31",
   "config": {
     "seed": 42,
     "sources": [
@@ -81,1039 +81,2029 @@
       "lgb_regressor"
     ],
     "bootstrap_samples": 2000,
-    "_config_path": "/home/dsy2014/Code/Machine_Learning/final/configs/default.json"
+    "data_root": "data",
+    "version_store": {
+      "enabled": true,
+      "field_rules": {}
+    },
+    "feature_freshness": {
+      "enabled": true,
+      "variant": "C",
+      "max_age_trading_days": {
+        "price": 5,
+        "volume": 3,
+        "institutional": 5,
+        "technical": 3,
+        "global": 3
+      },
+      "max_age_overrides": {
+        "technical__RSI_latest_valid": 3,
+        "global__TX_OI*": 2
+      },
+      "max_calendar_age_days": {
+        "price": 10,
+        "volume": 7,
+        "institutional": 14,
+        "technical": 7,
+        "global": 7
+      }
+    },
+    "quality": {
+      "max_missing_feature_fraction": 0.65,
+      "required_features": [
+        "price__intraday",
+        "price__ret_1"
+      ]
+    },
+    "_config_path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/configs/default.json",
+    "_replay_requested": false,
+    "_snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+    "_skip_scan": true,
+    "_inference_only": true
   },
   "lock_sha256": "9a6d0646f07c2a5b4deb0d5ad29511dc4f71ed333cf331a7c9281ad38d1f52c2",
   "prediction_date": "2026-11-17",
-  "model_version": "20261116T234910660234",
-  "model_file": "/home/dsy2014/Code/Machine_Learning/final/artifacts/models/20261116T234910660234.joblib",
-  "model_sha256": "eba149b778ccca352a34e16a6743fb27bb291a4515543b5554b65f4981887879",
-  "model_choice": "extra_classifier",
+  "model_version": "20261117T030517766789",
+  "model_file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789.joblib",
+  "model_sha256": "60a4dc44e17de06f737cc498044e67d333391906f10928c6f4f714113299355b",
+  "model_choice": "elastic",
   "training_start": "2024-10-17",
   "training_end": "2026-11-13",
   "label_cutoff": "2026-11-17",
   "template_sha256": "56a5e57e6dbea50846f2b02c4cfcbd859cfc647d6928bff85e14e50fb9e7836d",
-  "dataset_fingerprint": "752440984a4291c50d71cb4da4100b2d6ecdba64214597b28759adac325f6ce9",
+  "template_version": "43690766fe850bc9570f42093a26f94b67642c0bebdf5b2849335b572a968429",
+  "input_snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+  "input_as_of": "2026-11-16T19:18:30.987832+00:00",
+  "freshness_report": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283/feature_freshness.csv",
+  "feature_freshness": {
+    "enabled": true,
+    "variant": "C",
+    "max_age_trading_days": {
+      "price": 5,
+      "volume": 3,
+      "institutional": 5,
+      "technical": 3,
+      "global": 3
+    },
+    "max_age_overrides": {
+      "technical__RSI_latest_valid": 3,
+      "global__TX_OI*": 2
+    },
+    "max_calendar_age_days": {
+      "price": 10,
+      "volume": 7,
+      "institutional": 14,
+      "technical": 7,
+      "global": 7
+    }
+  },
+  "freshness_summary": {
+    "historical": 8700
+  },
+  "selection_provenance": {
+    "2330": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2330.pkl",
+    "2317": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2317.pkl",
+    "2454": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2454.pkl",
+    "2308": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2308.pkl",
+    "2881": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2881.pkl",
+    "2882": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2882.pkl",
+    "2382": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2382.pkl",
+    "2412": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2412.pkl",
+    "2891": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2891.pkl",
+    "3711": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3711.pkl",
+    "2886": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2886.pkl",
+    "2303": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2303.pkl",
+    "6669": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6669.pkl",
+    "2884": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2884.pkl",
+    "2357": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2357.pkl",
+    "2345": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2345.pkl",
+    "1216": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1216.pkl",
+    "2885": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2885.pkl",
+    "2603": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2603.pkl",
+    "3045": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3045.pkl",
+    "2892": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2892.pkl",
+    "2880": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2880.pkl",
+    "6505": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6505.pkl",
+    "5880": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5880.pkl",
+    "3231": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3231.pkl",
+    "3017": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3017.pkl",
+    "2383": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2383.pkl",
+    "2207": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2207.pkl",
+    "2327": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2327.pkl",
+    "4904": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/4904.pkl",
+    "2002": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2002.pkl",
+    "3008": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3008.pkl",
+    "2890": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2890.pkl",
+    "2883": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2883.pkl",
+    "1303": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1303.pkl",
+    "2301": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2301.pkl",
+    "2395": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2395.pkl",
+    "3034": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3034.pkl",
+    "2379": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2379.pkl",
+    "8069": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/8069.pkl",
+    "2887": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2887.pkl",
+    "2912": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2912.pkl",
+    "3661": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3661.pkl",
+    "2059": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2059.pkl",
+    "3653": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3653.pkl",
+    "1301": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1301.pkl",
+    "2615": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2615.pkl",
+    "3293": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3293.pkl",
+    "2609": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2609.pkl",
+    "5871": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5871.pkl",
+    "2801": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2801.pkl",
+    "2618": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2618.pkl",
+    "4938": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/4938.pkl",
+    "6223": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6223.pkl",
+    "5876": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5876.pkl",
+    "1101": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1101.pkl",
+    "2408": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2408.pkl",
+    "3037": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3037.pkl",
+    "2360": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2360.pkl",
+    "6446": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6446.pkl",
+    "8046": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/8046.pkl",
+    "3443": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3443.pkl",
+    "2376": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2376.pkl",
+    "3529": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3529.pkl",
+    "1590": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1590.pkl",
+    "6488": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6488.pkl",
+    "1519": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1519.pkl",
+    "5347": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5347.pkl",
+    "3665": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3665.pkl",
+    "5274": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5274.pkl",
+    "2368": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2368.pkl",
+    "2449": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2449.pkl",
+    "1326": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1326.pkl",
+    "1402": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1402.pkl",
+    "3533": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3533.pkl",
+    "2356": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2356.pkl",
+    "2633": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2633.pkl",
+    "3036": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3036.pkl",
+    "1504": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1504.pkl",
+    "1102": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1102.pkl",
+    "2834": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2834.pkl",
+    "2324": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2324.pkl",
+    "2105": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2105.pkl",
+    "8299": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/8299.pkl",
+    "2474": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2474.pkl",
+    "2610": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2610.pkl",
+    "3044": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3044.pkl",
+    "2404": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2404.pkl",
+    "6415": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6415.pkl",
+    "5269": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/5269.pkl",
+    "2344": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2344.pkl",
+    "4958": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/4958.pkl",
+    "9910": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/9910.pkl",
+    "8464": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/8464.pkl",
+    "1476": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/1476.pkl",
+    "2377": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2377.pkl",
+    "2812": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/2812.pkl",
+    "6409": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6409.pkl",
+    "3702": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/3702.pkl",
+    "6274": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/version_store/selected/533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0/6274.pkl"
+  },
+  "dataset_fingerprint": "1a3f4128fcde7ed133228ae9553121eba2058971119679d372d011f4898b0759",
   "source_files": [
     {
-      "path": "fin_pred_data/data/global/global_data.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/global/global_data.csv",
       "sha256": "15343671c82ab8f0cc5905fe5e0778478d6e627e55089e5b9dc9a65ff1bb1e40",
-      "bytes": 152284
+      "version": "72609195b058cf4ba880bd8ae11bf2ef657d7bae53a94f1877c598a7f7388a04",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1101.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/info.json",
+      "sha256": "3d95ced2e3fd7e6dc7815a4fb927b8bfe66e89f2390e3c23811d712e0a37fe79",
+      "version": "528e359704f5a1e04bf18a3ba2dacde8aa9cbe2bc515f660ca9f65dc34d4e404",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1101.csv",
       "sha256": "1f4c222be3028ee4d3df10f416d340867ac0d36fd54b667415ed0551d4fb4ede",
-      "bytes": 473260
+      "version": "1e9bc2eb100d6795414d4e8e3917db1d8ea54c957089d45887806f59ed1b975a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1102.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1102.csv",
       "sha256": "4c746778a4f3398b2ac7428b70bf5885b2a76abfb92150a552aa78cbb312ed44",
-      "bytes": 471408
+      "version": "0413efa05ca106a0b36d07b606d5a8a673ea830114ea9cb6bc04860acbec2e2d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1216.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1216.csv",
       "sha256": "e03c710ddce0ae093790aff40b58264ca307146352dc422e4415d1a95edcfdae",
-      "bytes": 469685
+      "version": "1602b3eb1ce69cf31a1e5b2339a77118ad113ac6fa6fbbb43fd1e46b9c186e16",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1301.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1301.csv",
       "sha256": "15a4ed2bd83a2dcd9ab3b7c70f03ffe41855b205f4d3823674d40e7b6d4819a9",
-      "bytes": 470620
+      "version": "d7b539ac0c0f68023fab5455ad7698e69a392021f6ed35b4b65e75a2b55513f0",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1303.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1303.csv",
       "sha256": "90e341100d83d7fc645859743c1470dd30a7892baff63244adee0512220b7571",
-      "bytes": 470526
+      "version": "bb1a674f15352737cd8f85a235509a3b922d904cae89cc4d4fe64becbc7ba568",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1326.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1326.csv",
       "sha256": "9ee57e03f92fb1883bdb7d006db35b3bfe83bfe323d6be9cc2449f6b5c3d2054",
-      "bytes": 466104
+      "version": "9ea606b84f59dd62b8d7adbd017917be2d8883b0616b86513a6921ee5d929e08",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1402.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1402.csv",
       "sha256": "235b4ae2a842e5a753cc3e61ab3c42ddef047486fea2f8f25f9850e05adee086",
-      "bytes": 461977
+      "version": "1f755fbd3b512078c0f24fe182a02eb7888a2957fc7084c9658258b47a48725b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1476.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1476.csv",
       "sha256": "349dd47e79f210ac98d943301c96626a04484f09dcf916d0e06367439984772a",
-      "bytes": 459341
+      "version": "d0ca6eaf9985e4772193b148017042d7ed4b7f40c513b80dbab57ce2235dcfaf",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1504.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1504.csv",
       "sha256": "5fe39eb0c3abd29fba6c47952dae136f4d2fb989180cb3672cf046f5154cd8c4",
-      "bytes": 463448
+      "version": "56cc1917a0b64e41fa2dde609516534e9aed8ed845efa8fdce082cd166ebdedd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1519.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1519.csv",
       "sha256": "ad4e3bb045fb2a3dc0a2b463bc905f4689c2458d05efb5b3f51b4b0ff4a61a77",
-      "bytes": 456022
+      "version": "2f18ceb28d03a69584253543a65c282b1f3d8c29007f5705244725fd5af8a0d1",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/1590.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/1590.csv",
       "sha256": "63513a49a219a8673aff33837c70e3e392334c541dfeb18015318db490979d99",
-      "bytes": 456653
+      "version": "8450eae06199ca95969a93e103107759d4f69233a873d73ffe1e4f80a3143d22",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2002.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2002.csv",
       "sha256": "964b677bfb3ad8502460fbab9f2150c3ba04b615523a106bd2dd6b068a3adc15",
-      "bytes": 467686
+      "version": "e1c2e7d3ec7fe03db54ef98db347bbc52757a7212f2d0560b1c3a72afc42df7b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2059.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2059.csv",
       "sha256": "6f132bf7b3eecd31ef61a90c7326070f7827ed793b464caa5edd71ecd848f36f",
-      "bytes": 450293
+      "version": "e6c6c0156da6d8939b10ada84068b5dfdd54c478791059217122ef3c73bc6399",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2105.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2105.csv",
       "sha256": "0f6e51555a65737dde72cc8dac450d31802616db83d54e4c9376246bfe4b6944",
-      "bytes": 466538
+      "version": "83e7fdc8ac77b7bb36d1328534985071dd43fbfb58c3c8480cefa1b4aa513400",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2207.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2207.csv",
       "sha256": "746f58efe1685774709450732678e1a181d2f1d32c911fb0dc684dceb709d99e",
-      "bytes": 452785
+      "version": "209fb3ad2f4e8e92c0b1c705bd44d5c7ff5d6a8d490de2d8afe8731ec4ed766d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2301.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2301.csv",
       "sha256": "ac72a4c9ff219d385c5cae39e707feeeb9f9fe751acad1293619ec7b3b5f620f",
-      "bytes": 469999
+      "version": "1b660dbccae03c14d44c53d89cf79230dcec3d5f8550b2263ca4abe75eaaf12a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2303.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2303.csv",
       "sha256": "b84d6b1663611d9d1f0416dd227791d0e013f0c2a147d8bad804adb9c73cb73b",
-      "bytes": 475405
+      "version": "60bb2983a7f9ea2e0b3c2d4dae91bd1d3294ac3a9aa422daa50b896693a11113",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2308.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2308.csv",
       "sha256": "acd63ac61aa410abae4571165f0ff281d029b93c52ac1e44811d562b8444cc05",
-      "bytes": 463249
+      "version": "a07b6dfa1024fc01f6e9b13284ff0686bd3fb30ec992b467193bcfafcab9a5ad",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2317.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2317.csv",
       "sha256": "964a90187d08957c1cbf4baa5e4d939b4b63f3114046401255d2f01578332036",
-      "bytes": 471889
+      "version": "68001537164bb9391f9dcdafaf55ad211518a2538cbcbb73bd533a26ac12ccde",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2324.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2324.csv",
       "sha256": "952f701b4287332847cd2a8dbcc5da9daa7d34043a3694f7d8e5c97fa37edac6",
-      "bytes": 470574
+      "version": "fd5a426adf26cb32033d47dbfe69b20b5bc2b929f5846416ca9fb6f9173f466b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2327.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2327.csv",
       "sha256": "e6144b2b65c778255754b6c277e7118518b4b61e338934576a96dcb58b715c40",
-      "bytes": 463151
+      "version": "23dd33d86d8c3a16f9926511d0ccd0771e14f2b3cfd3bd1dad249d36d40b3e9a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2330.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2330.csv",
       "sha256": "ce42fb82ae40af789072490a81f3b545b051d875a4678545e10f3a95abce0fb1",
-      "bytes": 476160
+      "version": "c7aa02956e8b5dc034b13a866b3bf638b26ad68addbcf834daa077b1d51deca3",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2344.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2344.csv",
       "sha256": "829cb00e0fe6aa3ca4e962b3bf50b1b1ba7012c39f3ed351468c6a7fe6dd4039",
-      "bytes": 475039
+      "version": "d4b2a16a76aac2d3fcf5987a514bcaa8db9e65aea61bd463e668f3f9bd0fe670",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2345.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2345.csv",
       "sha256": "f7e930d994e6114ecb27828d1a73f43a1ac67d91dc7ed95a8a22a4eeab5aa581",
-      "bytes": 461449
+      "version": "5fe72c6a02c41bf423a55fbc336b42cd72995130243d5319d383c021e5c908fd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2356.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2356.csv",
       "sha256": "83e6192f05d0bcca16f7f6fc01dd9d236759227e31d3712d64072ed77195bdae",
-      "bytes": 468510
+      "version": "159ced956b71ee04ad6098a10157ca08807ffb6756fbccbe1e9c5d80abdcd3ce",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2357.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2357.csv",
       "sha256": "95a58f6512c72b34cba18dadacd7fdbacef4dc53077039ef3e804a26a860b314",
-      "bytes": 466299
+      "version": "20fb8b02f7f3b48d162c2837e3202e876b640c632bc1f5889e8df3e51f862a62",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2360.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2360.csv",
       "sha256": "d81ece1b1b4421f7c64ebd4d98195c2c057d5dad81291fe24538ee55e8408402",
-      "bytes": 457123
+      "version": "4e652ac30970a809fdaeabc89d263db131979b2015905d58e154230f60fc1397",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2368.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2368.csv",
       "sha256": "0380dd72c4d219e3bceaba34a19b33dba96828f84699fc8e6eb1a49ca504f084",
-      "bytes": 466857
+      "version": "f9a03dc38fff02fc2c43e81ac82faa49625692f7cb9190d7e8ea5300129cdf56",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2376.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2376.csv",
       "sha256": "e14276cf93dac4d127fbdb9da779406dccbe4baffa3b9860f5bad43eed52a23a",
-      "bytes": 465926
+      "version": "e11123a7111fd7156f3b038c8cbcabfa5f3a54df4059ccab5f827025042d3a7e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2377.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2377.csv",
       "sha256": "ede2e621a42bf40b1559e744b7b890926a4ecc4a22f79d14404ca10f093b5341",
-      "bytes": 463549
+      "version": "e17233d5419ef8faac3d86f4f56e8b079940c981248551bc81593d173e99292e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2379.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2379.csv",
       "sha256": "ec320858631ab480912ec241d1c24d52852994832e1ef3ed500a53e58be5b9db",
-      "bytes": 459003
+      "version": "7a5fa8403c4a6752268127e98ead67657a56e0b5e2c538bfffcb65e1d9fb8ce8",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2382.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2382.csv",
       "sha256": "a224004ae4451e8efa6194cffe2cd477a37b8a7e31d6a07e21f8fb25281e2123",
-      "bytes": 470218
+      "version": "bedeb776dedfe7942d81ed59f99f5fd3915471ff53bb8b055699837c4f6310e4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2383.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2383.csv",
       "sha256": "a1d99fcc08905083bf91a428985660bf6ae28459db56c026cb78142c8f06279c",
-      "bytes": 464238
+      "version": "8023daa6b8ea8d5d37bf1b43cac966e135ef61e1d3621b6f5b250efd05a60424",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2395.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2395.csv",
       "sha256": "8b1b864ac2cd375df925ccc67e95762add2c67f69a2b97e85d8a49831c28bedc",
-      "bytes": 456781
+      "version": "3e926d6e6241d83b0c60c9d1e082d32598df273f19cf5af1d5d05df6d142fad2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2404.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2404.csv",
       "sha256": "858b83d870fbfc800566381041d00ebfdfef7f99d86c9f0c90db1bcceb95f30d",
-      "bytes": 455335
+      "version": "65bb504b0f1ccc3a9a0a45e0d8589b9ca9658753091db978a1aacb2eedec537a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2408.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2408.csv",
       "sha256": "41ddc4c789252da9b0082e77a2a04ec9cdc9d0950824052043afe9c1d0d4439a",
-      "bytes": 474799
+      "version": "0a73fdf2da3160c22717f05257d587f39ecd069f7920649ad2a207486f56cb55",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2412.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2412.csv",
       "sha256": "47907a552bb85a95f1f5de0a88c88ebab35a12ef42cde6a31055fb6dacecfc79",
-      "bytes": 466934
+      "version": "2e19b4ef3eee4af6dccfcb9038a914ec3690a63ead8e007a2de9f252ad196ad2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2449.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2449.csv",
       "sha256": "231d8f30193e1bab73220e95493c40d80873c73685cd67cbc803705d1639a21d",
-      "bytes": 468951
+      "version": "49f36091af172ac935d6e1fdf84ab3f220d7e5f90c3633c1f19b01033c5ae8e0",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2454.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2454.csv",
       "sha256": "1572cb942603b2d7841325aa82c55c8f5fd9e47f6440e22d924154d4301a24dc",
-      "bytes": 467985
+      "version": "d9e90d886f73924f3c6fc87a6010b611b8ad6cb39c0970202ce828f3b793ed7c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2474.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2474.csv",
       "sha256": "fe601f370e5760b75ebce6331034ecb4a383d4af3fc576f9e5bd5379b8af8765",
-      "bytes": 456550
+      "version": "8c6503a306fae4edbf5c982bad1446205a2d8a115af561db2e8cab387178927f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2603.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2603.csv",
       "sha256": "69adae47ccea05d213b21997d175def22ea9d2baebe5c6a152688e4996e0860f",
-      "bytes": 473285
+      "version": "37a4c4726a387d041be201a55c23963fecc097623f98e75b3d9a76dda5953f5e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2609.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2609.csv",
       "sha256": "eb110cd9978222d46c1357ff541fc337fa480817f70a42fcf2f27645431b83e4",
-      "bytes": 465275
+      "version": "4e1226965ec2a54fa6dda83f191da45516d3c13ae968d0977205c792e2069b64",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2610.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2610.csv",
       "sha256": "d6c16093a5a542852db9290067f9ce3efe43fee4c7efcfd4e79ffcfbc9fb9b4e",
-      "bytes": 473742
+      "version": "0d3d41e3aaddaa58313d6e06fbc5cda6122a50114946d71d550c6a78f63cc6be",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2615.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2615.csv",
       "sha256": "c3d0ca2c344396c9607f1ddc97eab574de7a798482772a18d8b3b0656e1407fe",
-      "bytes": 466966
+      "version": "5b21ec300129651489eff9b907d23ac822cb2718662cfefd073d62be04633042",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2618.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2618.csv",
       "sha256": "cdc8d2ecea82e1a26ab0bd0d642e1d51bec807d5cad4ed178bdffaceecc29f25",
-      "bytes": 475934
+      "version": "a07a11c02ddada3b538373d577f00ce3fc7a6580b1c102f57fe648a776b36fb0",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2633.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2633.csv",
       "sha256": "fdeb354a2d0e9fc5903e9ca234bef6c7ddc5d528c3838ec601696f97020c2ab2",
-      "bytes": 460246
+      "version": "27e970ebde1732fb104febce1621e043fdf0eff59fedf6e914334bb2bf63f460",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2801.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2801.csv",
       "sha256": "b9d1866dc3ce3a50d893d580657bf3d3a27ea3363089f3dc2763dd356be4f93c",
-      "bytes": 462835
+      "version": "4eec26cc7e450f33cd2ef6ac11612682dfbe53c996084d7f78afd6cbd608c4a3",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2812.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2812.csv",
       "sha256": "01d5b5945d959f21ed02bcc327ac46de899acc718d82348d0d21a0e5ba038a69",
-      "bytes": 457325
+      "version": "b22862ee60429222b37460c3dade5c82cc08b479c9baa13a5f6069ef21ff6a68",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2834.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2834.csv",
       "sha256": "e2dec5079c2122a66bbcad6ae3173e4550c2ee2acd12e086f3dd88848fe78cf1",
-      "bytes": 467341
+      "version": "d4b35b4dcf34aa47849182fcf8db48065076e471807b6aa4ae85cdec540cabcd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2880.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2880.csv",
       "sha256": "8c9bea38ef4969a2cf491ce34a3922b9872fd877bfee4f9fd91ee66004f901ff",
-      "bytes": 464799
+      "version": "dc9d1cd4883d4ab2b909ca280f0eee2e3b82f8d188e84171d03e65985532ae61",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2881.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2881.csv",
       "sha256": "67af73bf29fcbf99cec58283286aaaf5051260090eda64721db35dfc02b52ebc",
-      "bytes": 471968
+      "version": "32c80ada20b3fc319af8e712cc071621af28db5e55f849e301b38d73f464c14e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2882.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2882.csv",
       "sha256": "2bcac67a8ef2ff3410ef522eadbd61ff14b852292968de15a6182efa1e35fe5e",
-      "bytes": 473942
+      "version": "da09f3dde371a09430cb224cea1e0fcbe71f31661c6323cd277a1e93cb932b17",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2883.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2883.csv",
       "sha256": "cdac10edb942174de71ee95b1d6262eeef09964b4ce67c334d75342ee3a45d76",
-      "bytes": 474847
+      "version": "5acbb07c5a0dbb47e4054f51328fba556e627668a1d233fc6a1438549d48ce59",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2884.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2884.csv",
       "sha256": "6f74e031468f5ba5a744ad56597dfac79e3c2bd5521d02227747b9bda47b895a",
-      "bytes": 470095
+      "version": "e4c0126a99fffd99653dbc9606d3c02a2a7733fff96798795f92c4f0657e7ae5",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2885.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2885.csv",
       "sha256": "102681277220acb3ee498dbedf111198a7de0cec532f04128fcb6a94c20f41f7",
-      "bytes": 467998
+      "version": "9c165bd94affd06adeddb5a71c2ccab0ce442174143725d28844e7a3b3128040",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2886.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2886.csv",
       "sha256": "a9790ab9409ac4786bbfb9960d25010304fe4305117dbb2379214f0ad7f77f26",
-      "bytes": 470322
+      "version": "dda921f3cb0c31dbad91c8f729f2b6acc8c188337690b9ec57fc6ab86a0efc27",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2887.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2887.csv",
       "sha256": "48c2cb22a48d6267227ee5626624a28d61c9f0dc547353fde22fd37d59a7e60f",
-      "bytes": 468648
+      "version": "74bfc6715a825cda0479e8c7c8c5ee1c0ea98982ea8d3f7278cf2a5856697bce",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2890.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2890.csv",
       "sha256": "a4d8456601a8e98f4b8f4773534e313b5337d5e391438bf3bf127418bb485359",
-      "bytes": 469251
+      "version": "55821959b427f5a0bf1058750d53911d8e8e995b48280edcebf92f6e760635e4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2891.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2891.csv",
       "sha256": "b024d1104b9409486c32635496a51c0b9a5ba6b4bee87474f125d014f8c6430e",
-      "bytes": 472225
+      "version": "1604b95e2960cd6bb5fa1fbd47f08fb49cd9e7f803e2909a51fdb244e8d9d41f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2892.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2892.csv",
       "sha256": "2ce3d7a85d326fce57bdb4fb8f2da00be0d1dda622de5771398a646de7b919c6",
-      "bytes": 466152
+      "version": "cc494efa1626d927a4eeffa8fd9846eca99c36bbdef3c6064101e890cc63d48e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/2912.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/2912.csv",
       "sha256": "d1959ecd02e4cdba703fa6782d183dac510ecc0e7f98ca33f838a9be6cd0fff0",
-      "bytes": 449701
+      "version": "cbd156550206280ed1879794897859ce72a557fef80d23430c5174fdf51a5325",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3008.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3008.csv",
       "sha256": "38e5f9da528028c3d35bb93a56477c8997f634d9f31c161570777aa38e485f09",
-      "bytes": 455468
+      "version": "6fb9c9d6b4115b4bd04444df7eefd24b724076ea39e32de17e9a3f996e153c77",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3017.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3017.csv",
       "sha256": "3b4adfce7fa834b751fe69f64bc0ada17f1bcb4138f85aeefef18c66095f1f28",
-      "bytes": 467416
+      "version": "a4b014a4d0f042f55498b69b59a2c6e877115ed832fd96e791ac64b699d870b3",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3034.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3034.csv",
       "sha256": "f9620b50f06aceff1b8db7296108e500b685dda14c3e71149705cff556c19199",
-      "bytes": 466734
+      "version": "273395d6182dcf1772bd296f133648a14159868ed52e2105358ba83511ca6a05",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3036.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3036.csv",
       "sha256": "7d45c05ffe5a08315a02330b8a05aed3326b0f181be25c5f8052c2ff7f912b04",
-      "bytes": 459284
+      "version": "3c063e238422bce846527fad1011fe15a009891e945b49d5e4be0e3b5a37a3c7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3037.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3037.csv",
       "sha256": "eb2b1969d46439d019541f7193cc67d4a17f4ca772ece01749846d27ee117911",
-      "bytes": 473210
+      "version": "5023176beb5ab9c544c284e8d7b3b79705c07efae622b435416a61608f71134f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3044.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3044.csv",
       "sha256": "c27760a79a3e8528f434d93a467101ea24d5932dbfcfc01ed415fda0fe4e435d",
-      "bytes": 460750
+      "version": "ba57afcdda259e2d9c530105224ad7058834500b55e4df5f5a8ee3a207ab2632",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3045.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3045.csv",
       "sha256": "56af8fab4a1825f24a9b457acb032100ddebeb1e8a94d488af74e69b397e3292",
-      "bytes": 468120
+      "version": "ce2e62747dc373be757e2f6cc4c63908562ccf9c94a44e3c2a311bef3b015499",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3231.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3231.csv",
       "sha256": "5e1bb050766e3d2126b5b874760781b5256074fab28bde5fcffcb8dbeb756b5b",
-      "bytes": 471674
+      "version": "af5a2b37ddc3bbdbfbe64cdaad995f3c3bc40ddf7eebaa100bfde155e1dee4a4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3293.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3293.csv",
       "sha256": "f8b829f24bc2b607bb125266b1941cfeb1169a8153b988c4c3a79c9f33a0a179",
-      "bytes": 458951
+      "version": "845873cefdef214d112364212a44dc4871af74c9d54f14c3f12bf6c89ec5c9fb",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3443.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3443.csv",
       "sha256": "eb33bcf1d8f40a4567ef7d93ed60024a7572cd1a9a79351c3d125a92ae2f9593",
-      "bytes": 461536
+      "version": "12a0b1b05bff86b9ab2935aaf02e3e015aaa270289dd672a26b6d0f44d1f594e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3529.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3529.csv",
       "sha256": "43b7218bc3f3a0a713b267a746d4a18c7d37dfadf3d392eea700caed1ce0ecd9",
-      "bytes": 458293
+      "version": "622868dc9a03bf031005f4c0032634dab04f74f10e1bb5112cb3720ff24233d2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3533.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3533.csv",
       "sha256": "ea3cccb0ed0bdb79efb674d3e7b40f482dd5afd3fb121ae20ddc73a40fcebdd4",
-      "bytes": 459466
+      "version": "2d0a43c6c2a737ebb2e7e9c8963e9421d182bc08a050750b5bef9aa383bae091",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3653.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3653.csv",
       "sha256": "b62aaca5c9cb807ee6b42b2eb251b9c4442db07e2adfeeef4f9ae2d0b7a1fcd6",
-      "bytes": 458318
+      "version": "20eb7b3e15a07611fabe44607fc3fdcf86b6424baab1380811a4082bc06ded48",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3661.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3661.csv",
       "sha256": "e3f8bb0c7bcff8366ed712a47c4cace56876bbbff208d162f56bd9b9bb741811",
-      "bytes": 461390
+      "version": "01e114603ca6a86ac8a3d7035d80ab4586a5b67debddbae31d2ead5d45eeb299",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3665.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3665.csv",
       "sha256": "21577dbf8d57e7523a5d7b26d7eb67de52dff881fda4fc1600de3b66d999cf2e",
-      "bytes": 458643
+      "version": "467555444bdf1f1c80a31732ed98a63b4b7130b7cc45c4d249fcbe62c364f1f6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3702.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3702.csv",
       "sha256": "6e18d5934c931bcb8e88875541694dc8e361b91b7348e9a6eb145ad38c884a17",
-      "bytes": 469220
+      "version": "e8ece395c02a02e80b3a15eb9bca5b0871eded2703bd3504f72dacf7b8581f31",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/3711.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/3711.csv",
       "sha256": "c2a666a34e4cdd988e60f00f45c0d104f5573f908853bae6206b095493b4ab82",
-      "bytes": 471587
+      "version": "38ecddb2eed6dee8a26a556dedde29b10cda365af1d5876a2915e0178606025f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/4904.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/4904.csv",
       "sha256": "58b961a45838bab80c6c094a0a3e7e213b3e2c131c68b9f18a3cae9debc8be6b",
-      "bytes": 468742
+      "version": "ff21e1385e80087a8bd69cf16e24d64c91465b0cf189c4d89ba4a88f6fc24591",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/4938.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/4938.csv",
       "sha256": "4fb1cae7b7e651a8e0b294a903380b5937f13c8315fee9eda59efed7fb451ad0",
-      "bytes": 471260
+      "version": "3e6d276cb7757b86d6835e34ff63e46073811cf221fd36273bc56dfacee84298",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/4958.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/4958.csv",
       "sha256": "d776f88af118f360a17dfc7a4a9fc6b260b8cf7b68f35d9b590635bd90c97731",
-      "bytes": 468589
+      "version": "a2f5a9013ed81511b96b147de93dfdc3c289513692e122b578459d36702c8795",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5269.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5269.csv",
       "sha256": "a527e866b9e7e1319414906b2b4fbd8093f414d00c2ed539945d267bef370a57",
-      "bytes": 459653
+      "version": "c06377ca8676ca81ac2de80b1cefdf05539207912d451a993a23366b76ffebe6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5274.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5274.csv",
       "sha256": "208241883fb68ff1523d48e4a40d8e6083a3562bdd58f1e5de1574c957ac03b4",
-      "bytes": 452373
+      "version": "785832f9687cafe3f88bbb894012e35c30e59cbb9c857df4712862c3fa6a68d2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5347.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5347.csv",
       "sha256": "cc7dd5be2f439c80fff0597482334ed37995989f170239f5bb8306a454b067dc",
-      "bytes": 469234
+      "version": "9edc6bf3328471612c84afe9fbad052d7e3a6e00c50bc3a236030736af91ef71",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5871.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5871.csv",
       "sha256": "846dc3a27e2ed995cf25656aba8745963887a66ee0d1b794bde55bb9f653ddc2",
-      "bytes": 461420
+      "version": "0a6661ef824ad1b28005988339582cbe51cbe35c96cfda9aa84856e6c59b89dd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5876.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5876.csv",
       "sha256": "f120f66ae26d8a83042850231ad7548cd72b86867b5df58212beb051bc1c6c3d",
-      "bytes": 462675
+      "version": "cdca719d24e2c8efc3a8655d8363a313c3694bed7acbeed05c8e5c665eb85ff2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/5880.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/5880.csv",
       "sha256": "f4ca68afacc5b99c5efad020831bb3a7ee5545f0553d2532a07d0f277fefc792",
-      "bytes": 462731
+      "version": "b05a18c096d9dba5fdbf6426c5758f30fca8decaa8e0ed8a244281755724527f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6223.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6223.csv",
       "sha256": "bb945f612fa7ed433ef9cdd0d6bbfff5906598803fa223f0c5f08df18fb7b7b4",
-      "bytes": 459802
+      "version": "cbc68d3f73b7b6959b07667bb5caaa01af1465d1cc4df45932460126f32d1e14",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6274.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6274.csv",
       "sha256": "0c7d8b54cab3b3708884d4ca56cd1615fc3516f5a6e22a82c507724b40785129",
-      "bytes": 464970
+      "version": "75998cb2a4d2c34c48f9dfad31e63f3d298094d4f01757cadbcc686197b01d08",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6409.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6409.csv",
       "sha256": "81e12eba0baabb1edf3179569454b538b0479a30aab973c64ace9a66c737e335",
-      "bytes": 447216
+      "version": "e2b04987d4918c2883f3c058a0d685c2fae866a591b20e90510016e936786568",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6415.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6415.csv",
       "sha256": "788e5a0e02abd693191241d61663ad3873bdc69927dbd27596d158b5a394d54a",
-      "bytes": 457560
+      "version": "5ee01a4ad238490bc44dd2808a966776a73e12252b3d37b5cf7cc5375ffd808a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6446.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6446.csv",
       "sha256": "e6588067722f19663c316e4fa584e8be806fc1403401741d34db9b5305b6ca61",
-      "bytes": 372860
+      "version": "5f5ce9ea07810d02c3a6b2f104c41abc3b9048c7218f2e7be2b0eaa649563449",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6488.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6488.csv",
       "sha256": "fb6b2b27d48c060ba587915eb4748e1d762e5a4a2e9502edd6095ddab4a8ca9b",
-      "bytes": 459414
+      "version": "b0605fab44e9db12e7c0e8af556727bd75621880eca8843d4f780505079a4580",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6505.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6505.csv",
       "sha256": "a57a4fb4cef94f302999f02e7efe41b1aa72e779716231d0275673d40d85af45",
-      "bytes": 463071
+      "version": "64f2d44cdb9a58f93bff6112b16355f023ffc5485e1542b4a91e819a2118fb8a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/6669.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/6669.csv",
       "sha256": "b0aa762ba36fe091e73483655dfcfd94727cb6d659c0516baee7bc8ea48af472",
-      "bytes": 458483
+      "version": "9781b2eafa65f32aa7bd47becd8791f8408a6820d5604971cc6951fbfc3070dc",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/8046.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/8046.csv",
       "sha256": "55a7295886044bbd9b0d1b936632a043cb26b3f6861ce336df16a3f705595215",
-      "bytes": 464349
+      "version": "cf7d3052524c19224c74b0ed7d86831eb38d59d4b266ae1b5b77c11cba7ca1bc",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/8069.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/8069.csv",
       "sha256": "a45f06a9ac2da16fcd606eb23b6cf3b09e785d43d88f3fffd4b5c65cd66c107c",
-      "bytes": 466187
+      "version": "15d1b9d241ca386b5430fd18d1a7fa8f8aa3f09a5c972e49eb968eadb1fbf467",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/8299.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/8299.csv",
       "sha256": "c4f2c58c2c45fe9b6f813263d3e4b265621c74c0441ee82331b65939ab1a5483",
-      "bytes": 463016
+      "version": "e5ede3e204251c2e92727e712b0614c3203b2f08ee331f2fdf42189b2adfa876",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/8464.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/8464.csv",
       "sha256": "212f7603cbc90c3c9cb0ddaf125e76de015c09cbea6620abdf05e73080aa8403",
-      "bytes": 448979
+      "version": "3be7c299d1bf4ed4856f4f34fd3580548c18f1c505b97aadff14f46c0fdf2177",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "fin_pred_data/data/market/9910.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data/market/9910.csv",
       "sha256": "29c05ddd7370baab752013bab0b9182ed1099a63e1eb169debd2ffea06743e40",
-      "bytes": 449630
+      "version": "667511908e44f806dd141e27314ff86814a3209f4d0e40c998395514629b243c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/global/global_data.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/global/global_data.csv",
       "sha256": "3a7a14797414e666cd370ca7b2b154247854bf3e96ef36e670252095a6d6311f",
-      "bytes": 5491
+      "version": "274bfbc268912157f9455c1bf5824ff6f2049ff2f9f706a2a5524339a6f00bb9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1101.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1101.csv",
       "sha256": "5f2d18837c3223eace3aa231d18c93fa5dc3de2b08b275298aa8b72754600be9",
-      "bytes": 15480
+      "version": "bcd1e5c158a62d84c5fb5781e71daee281541cc60fe2fa58dc402f7733f236bf",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1102.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1102.csv",
       "sha256": "0ad872418cddc26f2e8be5d1247b4d4a7bc25cbc2e895307ac033ff8d7ba76cf",
-      "bytes": 15533
+      "version": "2c45eb7de9c5b5b1b59f1e205a13964bd5b5a20a51bdace53e05f95de921661a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1216.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1216.csv",
       "sha256": "a3afce62ce0577d3eb657bdb85e09929b102e5c78bfacdfaea5d55ec1126a707",
-      "bytes": 15544
+      "version": "966a128363895bcdd3e22ecffdf73a6a359d6b8529c188f56c3510612fd4878f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1301.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1301.csv",
       "sha256": "e17e3ea53d65b4bb6271600fc9b313f0f83dcf67ece444831268e38fa1cade8d",
-      "bytes": 15628
+      "version": "bdaa185fe3f2a2e15391c9a6a3db98b04d632a3094ca422aa9c743ed32ac7fa0",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1303.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1303.csv",
       "sha256": "95094ec9e298899520395c1fc3a7dcab487bd212570c4f78fa6a702d38bc3ec6",
-      "bytes": 15565
+      "version": "0ff06a06d8cacfbc402b45d70d3ec57a8631407f33904919aca56a5641c407f2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1326.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1326.csv",
       "sha256": "f7b4e97272cf3b0ef4ca35d46adcb6bd381b39c099fd3f9a7b66c11741170f15",
-      "bytes": 15608
+      "version": "bbca8f57bd9bd73da5f5a52a149bf3de72927af63c770edd8f5d0328e82ef31f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1402.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1402.csv",
       "sha256": "b47446a5198df2d10c0c26b43450519a4a0b3958f31d85b78c89a43331753e39",
-      "bytes": 15258
+      "version": "8d7b75b3c03fdab688edf2bd950e36fbfa4b7d33545b1da1d08ccc0b56d0bbb9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1476.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1476.csv",
       "sha256": "8d3969cce1d59f45b68e64d043c38637a881e148ddcd1196e00a03ff5570dc08",
-      "bytes": 15054
+      "version": "e777996f9d337d4c38816bb92cb26798f7d920f18ac87b27e0b326c7d64973f7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1504.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1504.csv",
       "sha256": "cd23794562f838ef7214b25495bd93bea4c6ca28f7926d63b6a9bf67bcb9b82d",
-      "bytes": 15453
+      "version": "78f873f60fa87a1d9b23b3ac513b539b283379bd35e7bceeb9cf62c6a5cd070e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1519.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1519.csv",
       "sha256": "d90429d639128c14ec2b1fefaeb0d5548fee48ea06632cfc872dc33b871064ed",
-      "bytes": 15302
+      "version": "bcbd19fd8ad2e0577660c9f4f5a303d10dea79775565223ea6afc724fb7fbf57",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/1590.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/1590.csv",
       "sha256": "67643640c60915d009385689463d3415fac6a3c31d62bc6f12f77d8ee147c4bb",
-      "bytes": 15179
+      "version": "87171e59a363d27588f819049a071c85be9a12be4c62573dc5db589f2217d253",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2002.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2002.csv",
       "sha256": "6b86cf94869957247736cfd594837258abb097363bdf4f8d1d5c952b55193fcb",
-      "bytes": 15543
+      "version": "5f9da1d480ce43bfa9c4ffde1e7b023c73d355c15e3bd8e306f07688e00cf8ad",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2059.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2059.csv",
       "sha256": "13575acb6ddfead6a863f2aabc683699781b2f0695468bb75f606df85d8d4958",
-      "bytes": 15329
+      "version": "dcf6a91275f2b18baea41aa7b4eca6148bd3df5ff7d9a97eac6259944a716e5b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2105.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2105.csv",
       "sha256": "aab836895fa253b429fbfffb314631c39b7c3174e49a43ca6e8e1a22fa3e313e",
-      "bytes": 15479
+      "version": "5c00524d0a7f143586f1ebb13f5acd6734189f66e47434a16f13c2f65afe6022",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2207.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2207.csv",
       "sha256": "e8ff80b7161d0ba74c8a648c57c1ebc28ed613f9c615fddbc9cdb18ec9686f77",
-      "bytes": 15144
+      "version": "ba93c0cca104cf7d6c6009825e4f22122a9db505987b0a93fbeea6abb67c8760",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2301.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2301.csv",
       "sha256": "863a00c44926720ecdc0a0d5118dc3f548e06259d70229ded38d6d10b4d0d0ab",
-      "bytes": 15432
+      "version": "8b714494916f581e3d31e74e993d3c276b5722247f8d356e877580fd5c893ff2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2303.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2303.csv",
       "sha256": "ba5ce78361a5896815f7390547c13616f806715a4df818d653a08b1acdc79b63",
-      "bytes": 15944
+      "version": "69b7dff3907d9b09c4046e44e33bcb2f5140d9574f079fb359004fc0e81d4d9a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2308.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2308.csv",
       "sha256": "f31cc0e403f8c0b2af8d49ee43b977ef9c74428cd0c812c4f0ac2f95a9ba1a26",
-      "bytes": 15556
+      "version": "5a761283e825b605d1254153482ee72a2d8c7b6b2314fd5132a2bbe6d4fd12f3",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2317.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2317.csv",
       "sha256": "0cdf357c3809491eeac95cf92c9e40e1aeaed912c92b6b09ba2571314a15a09a",
-      "bytes": 15856
+      "version": "ecec64cad80d9e06311454f1402cd26aed443e41c9bfd546f4e2fbcf318fb84d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2324.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2324.csv",
       "sha256": "d0f86663d819d2c2eae73d4801b7bdd88e13b78689ba6bc22f8a87a864949b4b",
-      "bytes": 15766
+      "version": "ae751e310cb20e7ce9ff7694ee91701892ca8af74f32cf1449c0a3b7cf3b16fe",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2327.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2327.csv",
       "sha256": "4ea578338712092dc85de694ea42cda3295aa0b8bc824ada6c6eb96bc2469786",
-      "bytes": 15800
+      "version": "5d9886c3ab117ad7246358b5f3bbd5d96a051ca21ae725e752caf15de62cdfa8",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2330.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2330.csv",
       "sha256": "6e51a5804f85b3d063ed524b33a5fdbc9056e2b2e6f6c25e8c79f15ee6b812a0",
-      "bytes": 15593
+      "version": "8493577686ef2907caf5577b402b6a68e07b4393c8e06e749daff00d25e06a42",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2344.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2344.csv",
       "sha256": "8e016150f8dc95ee6bc316763064cb0a361e352e2858c69402bec9ebb0222e3d",
-      "bytes": 15984
+      "version": "1cefb6e3d01e801095379a001740a5c30eb3470353689aab8f63c2727fe44cae",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2345.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2345.csv",
       "sha256": "43fd4a7df1fe9458ee1072e8c8b156245669e01616cff80def6f5d90c1e7a4e2",
-      "bytes": 15332
+      "version": "5a69cbfb3a97e8e91f23f9395b771b28082055d8812e0b3bf50c6e18e127c98a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2356.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2356.csv",
       "sha256": "383f460d64a616aa2e5926227b2fcd3f404531a4abbfaa85898457cf652b412a",
-      "bytes": 15630
+      "version": "65703ca335fb365b05914f9d2c01b267cb362c5839734622b0cf287c784412a1",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2357.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2357.csv",
       "sha256": "f97348ce92279ca83adcafb7ef0fae4f4ac9485962b50d8b05fe14b8f6e168ab",
-      "bytes": 15217
+      "version": "5cb8f0bf47f45fc124c8adff287e19fdeda30415a20bf9fb519e3d1a4f582875",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2360.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2360.csv",
       "sha256": "2c48d978f041bbd93173df046cd60763030af41cd6f06b80f5791f44dc4f738f",
-      "bytes": 15229
+      "version": "90dad790379b11cb0a55e4867068bf38d104ccfab891b2477d54054710cada9e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2368.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2368.csv",
       "sha256": "c5ef8957b2c647f5b90d95b75b7fae256f51e59325d8045459a8e5dfce6e0c86",
-      "bytes": 15749
+      "version": "8f9a1e9a5ef598d28091dc4120e37454c19a26d0dfcadde28fe739035344c09d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2376.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2376.csv",
       "sha256": "9d20be59796f98df0223f7380d5243606a2549f3935fd0c209b2c68b1669ccbe",
-      "bytes": 15579
+      "version": "54c7ac5fbea06d9b4ca716ffaf330fe8a093a64a974e3d6af467b98737f1d9c1",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2377.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2377.csv",
       "sha256": "36afebdf3eb5cda610a100e777fd17f4e0e84452fce2bfa41cfbc8274fa5e374",
-      "bytes": 15254
+      "version": "3f36ddce8226d5e956b215c907a74d5c47288f459bbf9aa77e13f1f0b422f80c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2379.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2379.csv",
       "sha256": "235a670449ba92d6f7ef6ee853c2fea422d8a86b7c702270cd0f0bf243340192",
-      "bytes": 15489
+      "version": "9d66ea0262e1f1fa62f783b1ffb00a4b6aa772611a356b11ea401205168297b6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2382.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2382.csv",
       "sha256": "c4aa7b7fe1a137ab4dbf6f10a23419b4ec31199a554094f286f38e953342ba6d",
-      "bytes": 15702
+      "version": "a9c5a59f64336fb23d1a9692b9c7f5f7e5a5d241bc8a495c218aa46b24adbfd6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2383.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2383.csv",
       "sha256": "a4d20b06cc236eef0fcae287c1d52297130aa9c836192835dee3d8ab681fa149",
-      "bytes": 15583
+      "version": "225c0e9ff7234db383ba64a37a3c7fc43a81dbe4ae7d40c276dc032106bb11cd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2395.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2395.csv",
       "sha256": "d140139935ae69afb787dfc98ccea577416c942aba75fb041e23e71756b665b8",
-      "bytes": 15380
+      "version": "f9282a353b8fc93610e32ca7498236384782e985761b62d46edbcc9ca6441d94",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2404.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2404.csv",
       "sha256": "57fad2cd254e96b84a9878277666136a90a26ac2c051d5f387364672732fab44",
-      "bytes": 15162
+      "version": "d3f91940ef8647b5d30b36d6921e0438c1b7b1fe2b410a52a024ce7399a03b8b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2408.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2408.csv",
       "sha256": "532ac54677b0c3f389c8915c105ad386194f380b6e29e3c9f4818fba3577425b",
-      "bytes": 15845
+      "version": "ae7b3aa2d7e5536312d8fe69fdc35e0af76133aba85af05368d836e521875622",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2412.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2412.csv",
       "sha256": "d2ff42f120b7ee0fe87bf581fa35d7816fcd2238ee7cda84aec0fc8471974f57",
-      "bytes": 15466
+      "version": "032a47be53bb12532114263ba455b8f2b68cf734d5f5621ca519ec31ebae6cd6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2449.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2449.csv",
       "sha256": "39bb006e1ce120cfcf6e71c0ae779ead0ccc6808a4232fb1a33605bb3440be40",
-      "bytes": 15504
+      "version": "f2b1b6694557417a0705d0c86823a19eac6b9063fca2af8f6af85060a258a370",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2454.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2454.csv",
       "sha256": "0a39298f537a93096630108b0ee38e72fd8ff818f40d176c08d00700a51ea2d5",
-      "bytes": 15720
+      "version": "56afdccdc0663b2655902bb076f34bcd3a7cc4d45db50bc24b4d72d44c947908",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2474.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2474.csv",
       "sha256": "401a037d71780a1aaa550c0bb516aa545ffd1f83542ca412c055d8ba8459737d",
-      "bytes": 15084
+      "version": "f5cea56c62b322dc25f3fa346fc63bd881094d07d86da89530c88cb8ee30348e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2603.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2603.csv",
       "sha256": "389ef03ffd1dee1941ac7e3c24de1baa679cecd3ed765d73e11c96d39015c189",
-      "bytes": 15508
+      "version": "3fc406933b21bb0e74b3df40b829205e8ce7f48d477ce9922aa59e027a254ac6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2609.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2609.csv",
       "sha256": "3f1174c71afc0cf44f9aaa0391c7281f6d57ac21fef448da0aa43ac5f8134139",
-      "bytes": 15439
+      "version": "ec7934f6472233a3f070c153eb887c720918d54829dca500c034d2e3aef7f2ca",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2610.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2610.csv",
       "sha256": "3ceb9f0a4228f908a79505dc4de0b7b2adea5db828e47b7b7ddd4b336b021077",
-      "bytes": 15725
+      "version": "41e6f573f62372f482013ca9da56b46e79ad201a20de405237971a4a02b56cd5",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2615.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2615.csv",
       "sha256": "1e91f12193252c2e2bca99872550593c16d12c833875ca9cac7dd76e75bb6b05",
-      "bytes": 15479
+      "version": "52f1efda3a4bdec7f458c4158b36895646fdad2d35c9e7140eba897f50e2e444",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2618.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2618.csv",
       "sha256": "a96a4c9530e06d47f655f8a588f4bf5f65a1aaa7c7b1b480b30a21738fa8d37b",
-      "bytes": 15581
+      "version": "085b08b86820d6a9ba3933c3f3c07528fc9e3a4c6a2a02c645638b45270732c7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2633.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2633.csv",
       "sha256": "97e8de808eacf67d0b84a76c190c8f6eb870fe85d937e79d5df65a6063c132f1",
-      "bytes": 15176
+      "version": "a6dc6d6c980b01a7c7fd85b41d66fdd54e8532516fd11d7993197b2a1e4f7671",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2801.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2801.csv",
       "sha256": "c292ccda1e8197f319d350d545f8059d562fbdce90f014868e793b2ecb8eb2c3",
-      "bytes": 15335
+      "version": "197df5bb31e0a82bce889e703095bb3d51dc3b5e18db1650fd2fa5da27645113",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2812.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2812.csv",
       "sha256": "6bc727be278c013c7e3a2b4683845f4ff521caf1d621a4e0632df7427366bb9b",
-      "bytes": 15061
+      "version": "53615ea230a42cc7b4a54e414d6a084b411ad204315ca4d8afff67c0c71a1503",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2834.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2834.csv",
       "sha256": "9e862eedbd4d9b1739e854aa5aedbc8865789998b0feda8c8125164da072d18a",
-      "bytes": 15362
+      "version": "6a480ac65e596b3cca5e629df3855a3ba438030b8ab02da5d5962a71f3729956",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2880.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2880.csv",
       "sha256": "6adaa7f23159c40963ca526df334c0787a2129e01e480b6faa6ab85dd03a46b9",
-      "bytes": 15686
+      "version": "546751204fc19e115fd1648c2fe1925af1801226746c6247689db772f62577aa",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2881.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2881.csv",
       "sha256": "64bddd0781ff5b4241169e9aa405eaa23ca22195e2c719bfde1204490ba72edc",
-      "bytes": 15497
+      "version": "1cdac681b7c6655bc2f4703128cae0a62cf73952811503f3d4175dbc1592c21c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2882.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2882.csv",
       "sha256": "2b2b3776e8471587773025891a8a7451b86d4115a633b5537ad47e95f89ac8ad",
-      "bytes": 15605
+      "version": "fc055dd819784196b61f17b045cc5d599b70bd8a165871767c6bd1b779afc3eb",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2883.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2883.csv",
       "sha256": "b1423ec44da71b8ee20eb16dc787908b1082f76e1d86b123ce5a29f4e66a2f12",
-      "bytes": 15527
+      "version": "56b98dfcf4472bb9839a4d29e72c35e34192f79cdf39af162c183c6baaf4f531",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2884.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2884.csv",
       "sha256": "f4e2e8dbe04fce98a03275d395a493719ef0f828c9680c9bd4376b0b9fd07a15",
-      "bytes": 15744
+      "version": "5a2a2977728aced1b77d21a10a5adbddfc7f3deddbd6fb131333336b66e203eb",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2885.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2885.csv",
       "sha256": "cc6e75b262e561e5d2de171796186a6a2cb7cb6e67c650f91c14ec5fcaeb8034",
-      "bytes": 15751
+      "version": "1f89b65035cf4d4f6bc83ae62f04f9ff9c32781e39ab034d677db9d8c2196989",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2886.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2886.csv",
       "sha256": "a0c1d441d802f72246c83408cc74f5b6ec5ef96cbf29f925c9796a1f2c0d6b90",
-      "bytes": 15798
+      "version": "2b12fdda99b7ff7cf46bf0ab22b5fe4826c557b7712e9570c2bf07e24a3cf049",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2887.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2887.csv",
       "sha256": "eaabdbdf7c6121781f931541f07df1aa62748d70b570923044887a651a4ff79e",
-      "bytes": 15841
+      "version": "37ad9b68a9136aa4c5cef12426a1bc7635f9f056a46313ba5fa606f20299093b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2890.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2890.csv",
       "sha256": "4b139413637f33818104dd3b1b61a8e563aa6f62b4699ddbb5df9e183fc23f8b",
-      "bytes": 15770
+      "version": "2735272292a898aed8994d147705962760962f43e8daa0b92d47048cc1841efc",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2891.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2891.csv",
       "sha256": "a29d54f17eeb685ee41f573e7429ecc3c8395b387ca18767d3c8d119d890ea7d",
-      "bytes": 15683
+      "version": "40a027d892c2e9d0fca5b8e79bda277f3c0ab620223a4d76a7a12b4243dec324",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2892.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2892.csv",
       "sha256": "86e69f92f0aa77765f6f66c1f7aa42f750995ad57410158a7c4610b0cda905d2",
-      "bytes": 15696
+      "version": "0d6328e1ed7a923f13fd6526f8d6d629bcfef5758cbc271e9d2375f0b1f4f8ff",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/2912.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/2912.csv",
       "sha256": "8b9bbc2604d9510f6f1da6ef13407ee55d611026fba8e9cbf1e1f8476088a391",
-      "bytes": 14890
+      "version": "3b593bb53f0a65f5f5445e39c56581c0beef21bf091d43e670131432b3cae105",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3008.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3008.csv",
       "sha256": "d30174b1445d75acbc5673aa241118e17bb09c66bdb638950bbb534c818bd975",
-      "bytes": 15547
+      "version": "077008b22564856dc28eb4f11f862b6c4599d55968e3b44a3b7959213c274bcf",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3017.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3017.csv",
       "sha256": "fc0c0e72defc2e874d7e15682cb2df1ff60f34eb2f47c4bafaf0f6c134efddff",
-      "bytes": 15228
+      "version": "d4836f06439fe122044bbcbedfdce226d554560d40c8f9559b307642a3e38eda",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3034.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3034.csv",
       "sha256": "2288665161e29962c49bc85c2b0e9f329675212cf1aeadd4d6c9a73eef714996",
-      "bytes": 15425
+      "version": "8f3a5300753aaa5e4c4bd15b672b0122b5c4a4f24d8ea035a10c48579c8b58e4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3036.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3036.csv",
       "sha256": "c673ad4d93f8640727ba525f185b6f1f82e81067c015fcb50577421d2e2e1385",
-      "bytes": 15464
+      "version": "94f15a2b66b79874ee527decae2a6117c1b31e1beb3997aa6b261e295735874f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3037.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3037.csv",
       "sha256": "2f19010121df4bdd99422b15595537cf7d0eff2070f11651db7a36d44a7d7d21",
-      "bytes": 15740
+      "version": "bddf9573f220ad6f4273b419f32f2fbf11dc5142fdf541330d96bd57387117b4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3044.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3044.csv",
       "sha256": "83bb986f85d2092374422ee7f7a7f78e69e419cc7e32a63ebb5bed715718df3c",
-      "bytes": 15431
+      "version": "be0cd4fbe91455e0a5f10f5e31a5aa2124ea130e1bf62048ba1af2e14c6df1b6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3045.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3045.csv",
       "sha256": "e4be47dbd9cb84197460128e9c25fa824910f8e3480a7f758d3ab3b88b5df3ba",
-      "bytes": 15501
+      "version": "d6a478d982bbf4cd69e249936245c3e97804d12f67e987f6fb4cf9fdb6d3d88f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3231.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3231.csv",
       "sha256": "e36e7ddf7da506f79cab8b277e0b5e548732d3c733ab70539b0c6afa6b2b4a14",
-      "bytes": 15644
+      "version": "b03353d4275aa21d95a3ca0d4e03bf02a9e7b24dec7b34b6d5eecbf092ee508b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3293.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3293.csv",
       "sha256": "18b86ef3e0886102e468225b112ee7e33adf1d78b438d07b9e79971c346e2f98",
-      "bytes": 15131
+      "version": "0aa09edaab517f6f25d48875a1f009ccfa75159ede761796724a3dfa2edae5a6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3443.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3443.csv",
       "sha256": "d393e53acaa61bcc2e83b7ab3c2d3bb99bfcee148a7349ac906a01014ae6d185",
-      "bytes": 15490
+      "version": "8cc01b0226b2f645a21d726c7bbc09787e566a3771b4a09635e4a23a2a61bd0f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3529.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3529.csv",
       "sha256": "3202b3bf6ac2f5e9737e6602ca6de505b8551fbe6cad234994fa64fa43050349",
-      "bytes": 15272
+      "version": "87bf9bd8dcaef74b86edae0100265bcc55e9aa6b093198e5120b81898eb50094",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3533.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3533.csv",
       "sha256": "920b430b9e4bb925efb62fc74b9b87e3d405a8884f0e8af20ec684f88ea27686",
-      "bytes": 15271
+      "version": "1190b15bd6537c6c1394feef3a5d8e063a154f4c48ba6a1a129e52d0b8ce4295",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3653.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3653.csv",
       "sha256": "1b8f683d40764c7280d34345460baf69c878ecc6715c23d8418c5a8a31249171",
-      "bytes": 15474
+      "version": "f62d1666a4671946bfb2251a193db454955f25aaf7a8227a011d41ec9dec0ac8",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3661.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3661.csv",
       "sha256": "742b6383cd17f20d4ecd095716db982305d6665ce08e31874cce32bb43ce34ad",
-      "bytes": 15291
+      "version": "5848d8e3e49ef61165bc4541c512031bdd47397f17fe1d7933ece1c3c1db451c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3665.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3665.csv",
       "sha256": "0bc01044232b8d6f6d03d76727f4b3ccb62da0a40f963c60f126c2843f0fc618",
-      "bytes": 15370
+      "version": "5379cca8240aca5319e2c68db2c5088b5d102882e47bdba9d4dafce78a373893",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3702.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3702.csv",
       "sha256": "1d04476ba395442049f05c2c20e4a8e7163291dfaa21036b07195bb22ad2e8bf",
-      "bytes": 15474
+      "version": "bc1b7921a128c854e6d4b35d1933aff493ee0d2250e996acb087c34d5d0cdf92",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/3711.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/3711.csv",
       "sha256": "6dda51933addecd2a018caf736c5ab65401eefcef20d3b0c875827fe8b111b59",
-      "bytes": 15548
+      "version": "efce7d970d02c471d7b5f6a954a5a7db8e52c685f00fb283cd289215916e57e4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/4904.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/4904.csv",
       "sha256": "b1bb984311cb413cba92f442d6c324fc5f6e93ec87b2c8ff30268b4e3fd1c61e",
-      "bytes": 15437
+      "version": "c3abdb194767ace3636ec3f3a78c95fad5a72fdc101f704f633484a4dcd3886f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/4938.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/4938.csv",
       "sha256": "7882341a9153418354ae1a9ed85480e9ec8e4c5664c27df078ea724fe2fbefd2",
-      "bytes": 15621
+      "version": "59b7e71b344c49c5b3795cf07d46b13bd6036c376ee6b9f094566ad265fad12d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/4958.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/4958.csv",
       "sha256": "ed5d049c676f95be2048397a2f4e5da07da5c6f199cfd7a40a470cb5a18b6f18",
-      "bytes": 15555
+      "version": "ca7a81b689b7489c45b8e70bd3f84fedaecc38edb505d18bdd2ab8c7a48ee88f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5269.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5269.csv",
       "sha256": "4b6373c593be7264a8c8f52d47a8279e18160ed977e5719e241418afcea6291b",
-      "bytes": 15204
+      "version": "820e2922d3ee89a279accef49d827ab0d6af564bf6a50e302149fea04771ba44",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5274.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5274.csv",
       "sha256": "eda7c63ad3227c889235e882648e017c3fa59e7422fab8cf42fc2f5f95b5f854",
-      "bytes": 15101
+      "version": "a1f4ee4c3a14f18d34aadba50c829ba6acfd26b95ab284a210d56a5276bb54d9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5347.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5347.csv",
       "sha256": "15ba45794f9a3a09f93c3eefbbbd44f86b2f5d9d8db3602be5aba29ed6b81e29",
-      "bytes": 15530
+      "version": "4141934dd044261267db1eda250d0f301f09fc892cc72e9cd52df3ab406ecb04",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5871.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5871.csv",
       "sha256": "7e0de4ebd5cb941f7a9f50f5d97c257771381bb7bb145f63ff034951b9719f68",
-      "bytes": 15350
+      "version": "dd7a43008501eae02c666e6662378067a831e8cf65c9fe626bc4dd725cab2f21",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5876.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5876.csv",
       "sha256": "5ef206390ad266b28ad96cde53a1d177e5e17584a849515c7e5a20b704732fb7",
-      "bytes": 15290
+      "version": "5cd5bb911b8d7dc86db80be126d8c251fe3fc27d6aeea92d843e5d1c1f4ce0b6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/5880.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/5880.csv",
       "sha256": "4a58b6fe049f55d90b3b1d47f0e30c4ff7a06eec4e69b5832eaf16761425853c",
-      "bytes": 15336
+      "version": "73cb541e77870328be492a3e1413e65b21f9ddd01d567e4d69c215156055460a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6223.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6223.csv",
       "sha256": "36a64e28c648eb10fc8178dd206e92e4600aca1a626d2068aab088032b1d5c27",
-      "bytes": 15357
+      "version": "88f8ee0e3d03668a7d2794310e331c500b38b56493a8aa6d3945401f6cc7e4ee",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6274.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6274.csv",
       "sha256": "5cb7986e4c78cc2e1a505387f0a3d84712dd1d9d5c098bbe9491bac2c3608af1",
-      "bytes": 15633
+      "version": "5c648b5bf6ca169190d9800e027611daf689f930a0686ac352331b7a6ea73d79",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6409.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6409.csv",
       "sha256": "20d94b8448a9946f3545a45f6f17570e273825d05e4c8c40d01f7de41ae15662",
-      "bytes": 15117
+      "version": "a9a4fcdee8f7f9f175a60ab2d6946a9ef211ed864c4d3d137419cd3d19426f04",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6415.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6415.csv",
       "sha256": "74c0d62bb79c1a8b5e7483e90501739ba082ea832f5a1230ab607937f7c5486d",
-      "bytes": 15385
+      "version": "f4c440fc8e8027c075f2a8e68f1f1054c05d3e69c17a281f9dfaca05cc58a178",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6446.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6446.csv",
       "sha256": "84fc8c593a27ed2a6471da6fa88bbc81778feb05a71f2b53870c4a4fe5cda503",
-      "bytes": 15398
+      "version": "74b773bb9b68c633ad10f5384f8a1be7c609b7476c4e26115ff4d4cef2b8c011",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6488.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6488.csv",
       "sha256": "3183f8fa81c3a749c92c9d3e1b422f24d72c6590b1244d060dbaeb8e726c0370",
-      "bytes": 15661
+      "version": "57c6ba1e78784dca4b7e940f26720984ad3568a86781ca75231237508148413a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6505.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6505.csv",
       "sha256": "181628cffd438fdb9bed48577c185a98d1f0c441e4e8f4ed47cdede635239d98",
-      "bytes": 15670
+      "version": "ffe5791320ee06143c6cb7936088b1138c9b5456c0652745a3cd4e7c2b86bf73",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/6669.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/6669.csv",
       "sha256": "559d24354e69bf1e7cd9346dd87144082e3b5b9c634d32fab89cf6d162a5cbc2",
-      "bytes": 15329
+      "version": "3e1e3413141b179ea4d809f7ef90cb6f465ff4a46f0bea068c0aa2c7dd3e1c92",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/8046.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/8046.csv",
       "sha256": "30073d9496883458fb4c289f3ecea8bc7fbfafd614d5989c3a5dfcf7ff04863f",
-      "bytes": 15623
+      "version": "a2c6c8fbe7b03429536ead4fae4b683b57b6b06e2f92406c3caf6b156f0f668b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/8069.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/8069.csv",
       "sha256": "f157e3da395e844fb7832216b1d11a3ff550f86d386761f2123c00ca971d5d99",
-      "bytes": 15386
+      "version": "4f0e9bae50a39c04476db979432c9228fca5fbf63eb7ec749e2110f0e670a234",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/8299.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/8299.csv",
       "sha256": "168d5af23c91a77449c57bfe70e192f869f567f85f3ba8634d7ac57fff2b07f5",
-      "bytes": 15242
+      "version": "16443c89328a65097ba810ee3484e2cd4cd632776ac5faa44a4b643db5f96035",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/8464.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/8464.csv",
       "sha256": "91dd8e7d22d54fc1f2777b0fb7a8b7860217b299ff2e5178e294249bb3bde104",
-      "bytes": 14750
+      "version": "caaeed881fab4b498ed45e067ea67c68591a81ff579d42b47d1e8e2a4537ac8a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     },
     {
-      "path": "data/data/market/9910.csv",
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 2/market/9910.csv",
       "sha256": "f7fa19af2549227e9f996d410fafea1fdf7725b104be49c90d9f69296b893e53",
-      "bytes": 15040
+      "version": "5022eabf36aa0feb90d958f3b1eb9d5048d87ad1a9e0b41b907b86f4e3d42eb7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/global/global_data.csv",
+      "sha256": "9cd226e0f58f282993cac1b443801f85a96b396519183eb0e1d80d2359c97019",
+      "version": "065e746c833aba010d048ce219eebce488fd1b9d7a77319364a485652ab0163b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1101.csv",
+      "sha256": "bb164de23abe2b43277bc986c8fe19fba339a4364b547013d88776a97b8f4477",
+      "version": "037fcc97950f5653f960065eb16e71f472b24bb881fd994c406c62b4ec4245db",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1216.csv",
+      "sha256": "1e5e05a3c72e737663a5967b5f3ff4b1c1c7849b1a33bcec23aa44537b24036f",
+      "version": "cef34bec57349bb9e23f531488f2cb2c1a13c96da345d2fba495ec6094143532",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1301.csv",
+      "sha256": "25a705601785075164f5a7b0c8d09958b92ff3391357bffcf9daf24f97df1211",
+      "version": "def181ef8127002900386c45324e1671d411e6a5c9fb8725c4e69d70d778c2ba",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1303.csv",
+      "sha256": "f411e59901127501292cec4e5f64dd052380e215bc22a0e287b80fe5e313d45f",
+      "version": "41f3f6db9f1f416370c45d22de0e8391523cb5d35dbe21d0c4c09c4792708342",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1519.csv",
+      "sha256": "263fd712fe252a9a35efeb00bb2facd9b5ccbd14086de88737b5956ea5e8600c",
+      "version": "96eedc163739718b1f3637bfe95e27c0c5e6928ed69ad6c8d607e91b17f2d98d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1590.csv",
+      "sha256": "a248f751e2547dde0911d0586ba2bfed0ad2e82a55b20c1f45ac161dbeb5e1f2",
+      "version": "8fcc3c8c41d73255b82b5245c5d764b4d9bdb966493c2c27aef688026fbd7a34",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2002.csv",
+      "sha256": "a38f836c11a0cb853ff0ea1a25340aa1a9fffd84a9a8e6f48d43cdfed6a9c484",
+      "version": "c8cb241ec3965a964224579dbf2b0df63779ad7e4e4fee5600b91da830087e47",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2059.csv",
+      "sha256": "006e9290a87db02ebdd68248b213eb9f03cc4ee5ac6141c54dddcc8f95fbb719",
+      "version": "6de76222fec6ea5fc9af657dd68fd2392e8bb8462073260f542c96e5e598aacb",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2207.csv",
+      "sha256": "a50c0883632c7710655bbd3359374ef6e80c9bad570d8cb24448daffe801e40e",
+      "version": "5ed3496b56970bb8a26a40ce592ef803397e24f083f3cd1b82e9c9750e75fffa",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2301.csv",
+      "sha256": "f67be478a7da7d6673d59d89256abae44e4bb0d6dc3688b1cefedeeeada07e9a",
+      "version": "442e73550c11d745e419f95b46efb70ddaf8e71254f1102225826a95931535be",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2303.csv",
+      "sha256": "892b7fa21d6b43de410ea2d3941600ea71db38988719e4949616755f0842efff",
+      "version": "4d8af166be845ed250ffe1d2c088888e0d2face01980e3768d425b009509ab95",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2308.csv",
+      "sha256": "7172117131b5932212c4fe08e4422ff717bcdee7b37f97d0ed30cf38e4dc7d96",
+      "version": "f35c49c84bbd74f20a62ccf1c9d8af51f7e4c1ebd3a86b1d871cdaf1fb35fb95",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2317.csv",
+      "sha256": "41735dc2ef6a3199ce59ffa0d85b20e73b9d329c3a080e87e55c6ce14a5f595f",
+      "version": "0a6dcda44f89154cc6a4990cd886e4b3c9d5faa2915a302218b66948be606ac7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2327.csv",
+      "sha256": "cc1b1e88a174dc3b1f3e1ac2bbdf144927d9cf767893158c8c2a243875787fa2",
+      "version": "b0cf8b931a20bb454201659cb2e834e723aecce592ec90b90b09a49a38de89d0",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2330.csv",
+      "sha256": "f274fbdb5d8996a45cfe1dc796a72afa186d62abd01da13956fb918f334fb268",
+      "version": "260bca91059357eff28a1e8b86236fe98b2193262e04f8bfe0d44b1284829a98",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2345.csv",
+      "sha256": "ed7b126e141a4ef554af1d69a10329f7582de0d00f784b9dbd3a2e3278fa0fd2",
+      "version": "210517166bd85a9c8e6c4b95907dc843199945150b9a53dab53d5c279b7c16c7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2357.csv",
+      "sha256": "7ee4c0231664cc1b689c370cf3b4b6822cccea18e44494a5a138ff90cc842586",
+      "version": "548f8e2a6892df2f1c10094cc0df2734125c70564ced060239c09bec5235208f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2360.csv",
+      "sha256": "d58684b2173c48931b084b242aa65deec09407d81d3befb3823929b18c0c2f35",
+      "version": "d2a02b0482cabdf4615032953b96fcfee1c7ca3246b9ede15fab5a002563bd07",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2376.csv",
+      "sha256": "c612d0f793f8334d6e8ab1235280208c435ac4e8829a2cb17e47cb2050234ee7",
+      "version": "32c83dc9a445ee73879681b27c667c63ac67800cb282d76ab9941f474c3b3bfd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2379.csv",
+      "sha256": "d6d5c38e61582efc68415eab922a6627954ad2f2ca86113bbe3ceb955b9fea16",
+      "version": "b72a8fb0de40ee31c46f9bcac561afdaab3eeef86178b424cdbd5366e9ba916f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2382.csv",
+      "sha256": "03b189396af0582098f91a72ff17070f7b3a7e6dc68bf55b3f0597aba1fd4154",
+      "version": "2a374fd7e5594ad17fb42bfb9e95d1a9cd87f9c120fd6aa757b71c0d5e08e78e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2383.csv",
+      "sha256": "766e75a403b7b24a7f63a348d2b1c40245c6b71b1df67f08ab0766105cc00d56",
+      "version": "fde143dd5c23981c3b2745454536b1099a43724af5cfda14f5a60d69e45d7d88",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2395.csv",
+      "sha256": "a188bf8db5a9ac1ca4d2e38539b5747024e8bd49a30aa641209f6d6cfbc7eed7",
+      "version": "e5928cf5e8c460cf59446bffb1708e3eedf8b7715aa7aafd1e3f77e54a97e1ec",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2408.csv",
+      "sha256": "5096ffa23ba7ec6d084721be8715ef61e2b1bc96ca654803d6bf9db96b153951",
+      "version": "b181a94cca30ade05b476b2a39e5515cbf4d2327500fefd384629be9a330b3a9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2412.csv",
+      "sha256": "cef6ea05cd5a4603c8feb1f800f70175a451ba940d520d0e494d61ab401e984e",
+      "version": "b915400f68f818b1b64090472cbdce5f48bc5f7f7c616dc5988fb6672060188d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2454.csv",
+      "sha256": "b5d159058755c8c0fd44fc5e836bfd7883b37d60336d7e457b1dd1449a190b26",
+      "version": "c8bb0a3970c567e81370cdc31810a1b1f5a6b8dfb35e416c705a112fb38991d7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2603.csv",
+      "sha256": "6970e2a3ab0a828f9e0781044371d00501a4bc964447995713330dbf7a3a55cd",
+      "version": "bb0eaa3b6e7d87ae2e06eb09afdb0629203725b39fac6f5cc9a2898543e6d183",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2609.csv",
+      "sha256": "fbefef6a08b11a71b0392955be36fd7260543b7330ed4f04cc33dfefe8bb11e2",
+      "version": "83fb79e10366674f021f58c63f174ffee25c3d04d08d0b06bc2da39ab9e0f1eb",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2615.csv",
+      "sha256": "b9cffa0ba738ed40c7e27aef44167910a1fe033d683631bd2d490abf7e699428",
+      "version": "06f9821e6680fe15c24ffc1301febd58644afe4eb5bf2c65192eefb83215f742",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2618.csv",
+      "sha256": "04c9cd650ec31a152ebbc4d3f559103b2cf36c052bb141e1c18b58d25474dbd7",
+      "version": "92e67393f3f0f2f23ae2405425896a3f0a0a45dc803b94616fa2cae5fded7eb9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2801.csv",
+      "sha256": "95b52d9518c9fe39dddea9e0e4daf53d3408d32cb43911afa2a99c0731e575aa",
+      "version": "042c49a4a8a478401f3dd83de95069992193ee89e539c0639a75a1c51f99ad64",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2880.csv",
+      "sha256": "da1fb9637f26ab06beb565b618b3de7ddd500826fcbfe995db478b71203384e5",
+      "version": "980afdc35dd49954c0865c9d590711625e5d28d2ac94764da76ab4373bd7bfee",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2881.csv",
+      "sha256": "d78e8523bf33f5f86d4e75ab98d1f9512f4319f200eb79fd586905cae7ef5799",
+      "version": "588cf0b6c1b311d7d3130556a5347fcd7ca604b4147e0046caa1a339946022cf",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2882.csv",
+      "sha256": "098aad8f77a583b796d96e48fe999d4d8ef9845d56f4e53491672d2fe129109b",
+      "version": "1c4b201a078191b4e2854c0eb4e4a48c4f4ef3dcf8adb931faf7170972cb200e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2883.csv",
+      "sha256": "288b16469d9e728b8815771d2961abe7c17fcbb8459851b12c9bb840b15425b9",
+      "version": "beb56a42257d45c3ea7be59ca4f305995fdd2fc54b481f8b6b71b7475a276e9a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2884.csv",
+      "sha256": "a4add95d6b6172df12f49facb4435c3270f8f280f5d1c17db681f06687c126c8",
+      "version": "de8756ace1ddf06a4901de1bcb5d15a0013b825cce32bfa781a0226533123725",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2885.csv",
+      "sha256": "0a0e5de2b36e9436304dead0fd916721c4e95997ea362e5c386e2b85dc29e629",
+      "version": "92f5823e69a7c752273db34ddc9f7f2bb5fef34d9e63653c60ed61ad17651f1c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2886.csv",
+      "sha256": "3f580135625e1a8a9e69a4d9dfe767bd1ece692e25cb97de236f952556f614cc",
+      "version": "088fbac1a197d4ccade380fa077b4ba028e82eef20c8a2e0596d2f7c15d7b0f3",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2887.csv",
+      "sha256": "e2601859eed72a0ea4fc1df69997c1f19136a10b8f0215fd16b4eee701c94d4f",
+      "version": "7ee958f9f574a09ce07f2a9d36152d0a87e927041b9dd9ba70a268d3e7a0c48d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2890.csv",
+      "sha256": "e8505211fcf640a31385bc1ccfad2aafcac009b8d5b0d5276d80d23bec76e377",
+      "version": "051e1525a8d358fb666646930ef9135687172e87c842adceb53c7d2642cf0158",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2891.csv",
+      "sha256": "999440ac8de42c8745fdd7fc9bfee35061e2d882e62baf9e8e543bb43750d087",
+      "version": "7282b2e27030efb269e9dce4b0b7b65dc2a0e4f1b74a46a2f80fb3387258cb57",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2892.csv",
+      "sha256": "110f16c502c676cf551c7e33a92faf33f3ae1ce3baf5a77f313ffee4ad5456f5",
+      "version": "8f47f278126191e4491f2a53da921115c78a8b8eb6b6521de8482b8f80d91f97",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2912.csv",
+      "sha256": "7c093af4aaa6265af070df00baac948f52130e9e08059218e9a3c07ec9daded0",
+      "version": "03771f7427d301dc3ab2df709cf633cbf43258a65247c9a524c2e4351865e0ac",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3008.csv",
+      "sha256": "e24c0a51f6f8d1dbd7f4eb51f7bb27b717c9d14183f8d6b932c379821da47c53",
+      "version": "74a7bdae66f13f4e9cb4e5f08f0517d4dabb52e5765191373afbe2cfbc5ac9af",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3017.csv",
+      "sha256": "b22a09d09bf8d30462fdbefdf7de3477d714c754da74f69ac60fae742c743a0a",
+      "version": "89d7cbe30800218e1f8e5b67797622cb5b28477a6b861a2b8ecedc55688a7615",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3034.csv",
+      "sha256": "64cdf9a2bfcc5173c4eef0db5249530cf0d1ee0a2fa30817330012f9a3196ff4",
+      "version": "5f5067efd18815ad9b2f3841d98c56ad53c94f3ba692c5223c170c749a72d8c2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3037.csv",
+      "sha256": "9f4b7d030e44474e98d98bc4de801ea72dff2ee3096984bfe5b42655bde71792",
+      "version": "9c38f7bf30aeb1984fd898844d4b2fced28e784d85c67c4e2137570b4287600d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3045.csv",
+      "sha256": "0d85910c41f4c5dbcb0a5a3786904fe6985e00a4eb41d907962ae709651c2bcc",
+      "version": "572807f00c4006685c7aaae5d10bcac64e3a2b4b1bd741cdb872c24c26fdf83f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3231.csv",
+      "sha256": "e2874358ac62bbc2b85d4e1269eedad64456f848c938843cdacf9a659af8861c",
+      "version": "cafdfd34ab9334bb32b9b4881f62ebd9e27dcc2ec5927cf451e7488b8ca4e600",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3293.csv",
+      "sha256": "2f494aa862a7a6aff6ad2eada12f8741da7aae4a632cd9beb06e67bd56542edf",
+      "version": "319b53004b78b95c4c63ce4c0f2143d2bd8c28c0843d33478b973d8e6cdb7d66",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3443.csv",
+      "sha256": "e9b2002ca51fd899ba409550567edf03ed1dc16f3d0933ed3f842d4bdf14e3a2",
+      "version": "8ec42f93cf01a5892c0bf12730db2a9d7a61de87239548230c20becbfb029495",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3529.csv",
+      "sha256": "294caf63b04f9950be7830a5db5201637df852107072d2e95175db1cd2fd9627",
+      "version": "21618737492e8a51090108542c443a5b2e38240f77bf08deb5ecc446ed345272",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3653.csv",
+      "sha256": "e09630b039441ec52edc2b98d4144472337693eab8c59ab1a72305fb27993d78",
+      "version": "a45bc486dba1932b1b10fc1189b6415c5f4a427c0d640fd8d25b09a31b3ed738",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3661.csv",
+      "sha256": "a42e83bb37a01a7987a98357759061975a5ff5d504c5a969d61353e90a94fdb2",
+      "version": "fb6d21b33ed4edea25a56b9a558f3c043002dab05c2532d12b18352030d45fb4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3665.csv",
+      "sha256": "dedb50f53e735573114cf391f605c668887d2b9bac45feaca9e5df22e2b3d336",
+      "version": "211cf2d9bc720fabf6079d91b7493080d2c03a062fb0c936cac2831680455c18",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3711.csv",
+      "sha256": "af83c930836498244fa8f3bb1b464206e537062ca98dd6f78240b8b31a73e9b5",
+      "version": "c04b8b499e07d0107f0a5d091fc12d5cbdf99572c9a394891c4af95db4ece096",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/4904.csv",
+      "sha256": "a803fc2957f50788a7de29f7ed47a5c413cbac1c621242822f89824c56e5ff68",
+      "version": "0746117b8635d09a1d7ed0820ac6e6b2a7d93d6db11b7087316a8cfbe7109f0c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/4938.csv",
+      "sha256": "3f5fd0b6a0e4bd747385af7ccc1a14792811bfa5c4d8c15f8730da8eb05428c1",
+      "version": "4fae911f1c7b0258bec592447032856f09906627d84a09993772ae4966eb660b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5274.csv",
+      "sha256": "3319ac1aaaa87d3dead7322f9c0105add018be04acced2dfe05f726cd4a35af2",
+      "version": "4c2b2624b562196d3a1e452fcf9ecdd134038076971ef188513d1db1018fbe43",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5347.csv",
+      "sha256": "6e06886b8f7fdbb05abff810f2950086077000f2727d38a948bdf1b3375291e7",
+      "version": "e1450265d6f7c4167171a71eddde6017c389c22e4abd1abd2787f76255824005",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5871.csv",
+      "sha256": "5e6c6fdba6010d36bbb6acfd7b9b56bc2fe921693ee9883e83b5b06c502ed049",
+      "version": "1ea859a513c80da273b0c88f976ef0227d33db8cc8cb2091353363527ad6c6fa",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5876.csv",
+      "sha256": "a7eb9461689535a69ff1e13d9248bc12644efdc0f293a016726bd8970adfcbc1",
+      "version": "3571ac0ca2cb96b774e5be3fb6fea59ba4c7cd3a2b764850481dd6ef4b390ff5",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5880.csv",
+      "sha256": "b4c850f4f13e9228e218151391388a8e35d2bb35d6e272047c37cca463710fd9",
+      "version": "7fec35e32d109ca3894d71eb628e345036e5d609b825d1f7ca6a62fddefc3dda",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6223.csv",
+      "sha256": "e9fdb28574fa387d195aff00dc5165dd903ee932632b634c02125020dc9eb8c4",
+      "version": "cbcee47aadf42732071fdc8a91633cbe38f63c0aa6d7a1f90aed8a43247e3ed4",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6446.csv",
+      "sha256": "71089ee559871283a08490f0cbfc65181ef4b5d405a868e1b3228148eae8e31f",
+      "version": "49494880dc32f7c14a558c8f89d72895bce531dfa9defe22d457e95ddbefcda9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6488.csv",
+      "sha256": "ba33beb729285a3e583cda579d27282b24f268005de9b4225ab5f6750e1c55fe",
+      "version": "b2a8a8cd2fed97a435dd1bdeb7cbf1541575165710c8d796e06df945bf831af9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6505.csv",
+      "sha256": "3bc19853a0a21a8e3040e1b8eb8343488b6fe82fb08bb101921d1aa4eb22e5df",
+      "version": "47295ef28d3fb29f9a6d61c58afd6100e3c509db73f3d31bf048556999640b1c",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6669.csv",
+      "sha256": "cfd4ca107cb04d58919d4515d7aa1cf9415455c3c846460490a1ea012a87cb46",
+      "version": "81eaa53e4dd39b70d0bdc6e00a41f2ad779ca41279719d41755fbf465265cb67",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/8046.csv",
+      "sha256": "004b05c4cd4a9ee0ee0002a09286ae3407ff4dbc4be7f00ef9a28233fb8b6028",
+      "version": "be58d629bebb07b7cfceb510d106a63d1b361add8452fba529789133c4855be6",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/8069.csv",
+      "sha256": "fb04c066bd817a6b194f7f9161a921ece23bd9396c04ec338228f8d63efda17e",
+      "version": "883a47bfa992d8c52a9b8f5a3504ad19f63af23d80e9ac120c62648edf8b1785",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1102.csv",
+      "sha256": "1e198294413bb9698acc91409919878f6f622e37ce8134d8d3dfd06fc29d9763",
+      "version": "7c262287097a2434489834c6398c4403a1f941748d9186ffc9d726958bdf227f",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1326.csv",
+      "sha256": "52d4c00500797f1a9f905cede11d52266c6eccee4ed8697ee9e4fd178f162914",
+      "version": "cada88544e49f927aeab5a9d33a9a18fd6094d0f6eef2b0477f52f245a9e6c2d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1402.csv",
+      "sha256": "1b9e9c2c64a4087d0d828032a5996ee3c94a81aad499d038f1409c5dbe263a9f",
+      "version": "bc45b6bb64b520834a33693c260e770526b67d689c7f5451759dd14680bf2919",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1476.csv",
+      "sha256": "b442f09c2a44b771081c02ad34e5bacb080c7fff66fed2bfa0825c1769d8345a",
+      "version": "42f16d574c66a67a230aafb8cd1f8889c50d41540072ff8aab0735fc74cafa32",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/1504.csv",
+      "sha256": "9d645f35cb4bb3827db9b28ad98b95f3050f996ad4d12139d66b728a908987d8",
+      "version": "82cb567506b20bb7c69130ecec719c2b134d30da6a1236d8f9a857c64aabee90",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2105.csv",
+      "sha256": "6e73a40d9a712240703ea34fc354cab7c173f986da30be77aa10fb328742a04d",
+      "version": "7ec937360076545730509756880c17e9db8c34b8a66a4a2c8763c9d08b5db6cd",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2324.csv",
+      "sha256": "05c11c957c057de8c58f4cc2275fb03efd56aee357a09898a875180901f841d9",
+      "version": "9382617b9d2fa728da4cb03f11b25c1df4beba275c918b07f7f1aa22415446ea",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2344.csv",
+      "sha256": "efeef1c73564c03659ac7bf840a98f5946b07089494dde425d43aeb651c2af2b",
+      "version": "b4eb256033bba81470bba4256482c27491d3ecffbbdec56a5079336d447f6821",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2356.csv",
+      "sha256": "58e552b33f87e5c9b33f99097e32a0a26a996d93e3e378eeba36335db2105d76",
+      "version": "a1b4e5fb2451b21f666463cfdf5b079c8b094ed540a13caf02c452237d6e3fd9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2368.csv",
+      "sha256": "38731558df55d49e6ede261299b865f7a805cd163e18165c43f1b7f384eb48dd",
+      "version": "e7c2342034c47183c0f3336e5deb951565a64c80ab7d68d9dd49bdd6fcc46f20",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2377.csv",
+      "sha256": "0b442982ef48a16edf9d79faa8a28997844caa427c0f4f04e6dd2a1fb7e48875",
+      "version": "df685fec31715d220e912b4cb2dcda724adc466dfe8a9b6c8e747c54066fb40e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2404.csv",
+      "sha256": "fe60d7461cb05f2af3f1307be331155be3679364361d7a810b702b995d593de4",
+      "version": "6995d34bb82550a674aec52b7fcae9c85e0ca50cea83604545fb5cfb4aaf7253",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2449.csv",
+      "sha256": "ad05412550ff275531d9b523ce20c59f1c2c9af413f9d68e1ba9a0b828a33d31",
+      "version": "da24dceb7b502fcda1c86384c10e75095a5b2db401a31af182a7b7d93cbfbfd1",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2474.csv",
+      "sha256": "a0af611f018ece7b880956d0ed1a431b8ef8e7fde9f42d4fcece8be9c0d6bbaa",
+      "version": "82439b903070aebb4a0ab5aa4d93565713b1cde5a00e7488b78b0f3f4f2f6f1b",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2610.csv",
+      "sha256": "116514a6b7637be8e0831ab12c6309d3a0e221b409adb863ac9f95a66186a0c7",
+      "version": "cd8044981604de6021c68c6254b4357a04664c9aa3ca14524a52cc3f70540db7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2633.csv",
+      "sha256": "ae86426e5f6aef62df88650b646a5bd03c5ddbfe7ebfd14363aec1d51d58f467",
+      "version": "41e273cfa0e2cae832581313f3cc7229f09cb52f8d9b87e6a9098f714026ee35",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2812.csv",
+      "sha256": "a96c53c5cbca860ce18c379a6be5d7e22c1f493f9da8f731e0f5ca7a92105f8c",
+      "version": "dfe666c010d8be30085400471d56b253bca59bd452d2c129b74e243dae81b356",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/2834.csv",
+      "sha256": "6f82576dee7743146ed19070bd85b66d2357ae436bfd402cbdcdae2e8f3b225d",
+      "version": "ca20f3f441e664926f591406cae9e14ad870424aaf3445cf80137ad49530d470",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3036.csv",
+      "sha256": "f24e5811b86bdcab340608e2d9d16dd0ffca4f7a2c15082650e113ffbfae6956",
+      "version": "d28e1ecffe1299e976297cd2e9b18566ea6af5a6fc99c2b867620b160a9624b1",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3044.csv",
+      "sha256": "0ee0ee065609423adda15741200966d0d5fc1cc92afd0ae262f7580e945e6c0d",
+      "version": "9713970cbca2050da8ab9cc3885a5f94ed0152145cf6be945309d73ee2fbceda",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3533.csv",
+      "sha256": "8e58ea94f5ce9489ad197f330f0ae8b7cf9e56cc2f852a8e99a0b85d8fcfa2ba",
+      "version": "aec5169a1b6c3a8e5d0e00b36fc1f3afa46afa01781a0510f4fc7b26d7e26f1e",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/3702.csv",
+      "sha256": "8b6a8ec3b4949f737bffd1c487666d04b730bc70836a291fb301e9868fe448fa",
+      "version": "23250221c326b2dbed452378956ef5ab40242157f03ee8781ba087da69e147d7",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/4958.csv",
+      "sha256": "d3badc1cd7521b008fc552d0ece926f94604cbc7f6cdeb8805f28c44d24c3483",
+      "version": "9bc43dbddebfbfa4c1938f74ac9ec368ccbcaa624419afcd7dfc93c3ff83fe3d",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/5269.csv",
+      "sha256": "04293124a40a999f14ce78a7896c83897abd6f49dee0a1b9bffeeace301eb1c5",
+      "version": "767d86558ff56e4667faeaf501540040e33bff577b009186f97e69e063f64fc9",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6274.csv",
+      "sha256": "6544ed20383954d34a868823a2f609b895cf1433e0dc1afd2564a22c41d4370f",
+      "version": "757a50488b00cc8b18a874d181095abbc5903837da0a8d2f9cd474514bbfb7e2",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6409.csv",
+      "sha256": "a65f9873d7af747ddc2a5c7ca0c27185e0c37b62b843d4ecdbc07dd180825115",
+      "version": "e2f0d8a7e6d37d26021de6f36974ea7bc48e6543083d5cfc21ea3d218cfa6296",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/6415.csv",
+      "sha256": "a3e1b63b7edc26609e1f7d57cacda50169ec67bfb011bc439480f7ba7d93b2e7",
+      "version": "387ef3b71d703603ef1181d3ae88eee2395a69197f114cb5718894ccc7d44f34",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/8299.csv",
+      "sha256": "3599617b24bd79c0eb4800f618ec2ee19b017a059e4799ffd600cdf9d5da8834",
+      "version": "1a297d82d5a72e38785f6cabe873d4171d99e8842b9e0bef8c40183cdcfc172a",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/8464.csv",
+      "sha256": "f8cdaec83807257679154babc37f16ec31cb09028bede35d2de8378aa7f5d270",
+      "version": "bdf0ad51d2dc15e2c5fe00ba11f9703566bd2af857a6ac1aa2a12266c67a74fc",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/data/data 3/market/9910.csv",
+      "sha256": "4ca8d380dbfcc23440de708990107d9902debd64eb8435a9872381226494a0ae",
+      "version": "c06125b0b9aa65fa93b826b912c3142eb3b1654235fbee27a61c265417487230",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
+    },
+    {
+      "path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/sample_submission.csv",
+      "sha256": "56a5e57e6dbea50846f2b02c4cfcbd859cfc647d6928bff85e14e50fb9e7836d",
+      "version": "43690766fe850bc9570f42093a26f94b67642c0bebdf5b2849335b572a968429",
+      "imported_at": "2026-11-16T18:10:23.047134+00:00"
     }
   ],
-  "latest_feature_source": "2026-11-13",
-  "earliest_feature_source": "2026-11-13",
+  "latest_feature_source": "2026-11-16",
+  "earliest_feature_source": "2026-11-16",
   "warnings": [
-    "Historical publication timestamps unavailable. All backtests use declared conservative delay assumptions, not proven historical availability.",
-    "Adjusted OHLC vintage / corporate-action revision history unavailable. Stored raw snapshots only prove availability from collection onward.",
-    "Signed -1 values are retained; missing publication status for signed fields is ambiguous.",
-    "Previously inspected historical periods are research data, not an untouched final test."
+    "Actual first_seen is an availability lower bound; filesystem mtime is only an unverified ordering heuristic for files first observed in the same scan.",
+    "No historical download/publication snapshots exist before the frozen bootstrap. Earlier dates use that immutable baseline with conservative delays, not proven historical availability.",
+    "A version overwritten before its first import cannot be recovered. Imported raw objects and ZIPs are preserved.",
+    "Corporate-action vintages and source publication guarantees remain unverified.",
+    "5594 ambiguous cells excluded from confirmed values; inspect value provenance before trusting signed -1."
   ],
-  "snapshot": "/home/dsy2014/Code/Machine_Learning/final/artifacts/predictions/2026-11-17/20261116T235050952964",
+  "snapshot": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/predictions/2026-11-17/20261117T031845818283",
   "before_deadline": true
 }

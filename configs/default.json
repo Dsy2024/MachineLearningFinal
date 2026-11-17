@@ -72,5 +72,39 @@
     "extra_regressor",
     "lgb_regressor"
   ],
-  "bootstrap_samples": 2000
+  "bootstrap_samples": 2000,
+  "data_root": "data",
+  "version_store": {
+    "enabled": true,
+    "field_rules": {}
+  },
+  "feature_freshness": {
+    "enabled": true,
+    "variant": "C",
+    "max_age_trading_days": {
+      "price": 5,
+      "volume": 3,
+      "institutional": 5,
+      "technical": 3,
+      "global": 3
+    },
+    "max_age_overrides": {
+      "technical__RSI_latest_valid": 3,
+      "global__TX_OI*": 2
+    },
+    "max_calendar_age_days": {
+      "price": 10,
+      "volume": 7,
+      "institutional": 14,
+      "technical": 7,
+      "global": 7
+    }
+  },
+  "quality": {
+    "max_missing_feature_fraction": 0.65,
+    "required_features": [
+      "price__intraday",
+      "price__ret_1"
+    ]
+  }
 }

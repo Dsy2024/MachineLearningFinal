@@ -1,0 +1,827 @@
+{
+  "tracked_sensitive_or_bulk_files": 205,
+  "tracked_bytes": 93166152,
+  "paths": [
+    {
+      "path": "data/data/global/global_data.csv",
+      "bytes": 152284
+    },
+    {
+      "path": "data/data/market/1101.csv",
+      "bytes": 473260
+    },
+    {
+      "path": "data/data/market/1102.csv",
+      "bytes": 471408
+    },
+    {
+      "path": "data/data/market/1216.csv",
+      "bytes": 469685
+    },
+    {
+      "path": "data/data/market/1301.csv",
+      "bytes": 470620
+    },
+    {
+      "path": "data/data/market/1303.csv",
+      "bytes": 470526
+    },
+    {
+      "path": "data/data/market/1326.csv",
+      "bytes": 466104
+    },
+    {
+      "path": "data/data/market/1402.csv",
+      "bytes": 461977
+    },
+    {
+      "path": "data/data/market/1476.csv",
+      "bytes": 459341
+    },
+    {
+      "path": "data/data/market/1504.csv",
+      "bytes": 463448
+    },
+    {
+      "path": "data/data/market/1519.csv",
+      "bytes": 456022
+    },
+    {
+      "path": "data/data/market/1590.csv",
+      "bytes": 456653
+    },
+    {
+      "path": "data/data/market/2002.csv",
+      "bytes": 467686
+    },
+    {
+      "path": "data/data/market/2059.csv",
+      "bytes": 450293
+    },
+    {
+      "path": "data/data/market/2105.csv",
+      "bytes": 466538
+    },
+    {
+      "path": "data/data/market/2207.csv",
+      "bytes": 452785
+    },
+    {
+      "path": "data/data/market/2301.csv",
+      "bytes": 469999
+    },
+    {
+      "path": "data/data/market/2303.csv",
+      "bytes": 475405
+    },
+    {
+      "path": "data/data/market/2308.csv",
+      "bytes": 463249
+    },
+    {
+      "path": "data/data/market/2317.csv",
+      "bytes": 471889
+    },
+    {
+      "path": "data/data/market/2324.csv",
+      "bytes": 470574
+    },
+    {
+      "path": "data/data/market/2327.csv",
+      "bytes": 463151
+    },
+    {
+      "path": "data/data/market/2330.csv",
+      "bytes": 476160
+    },
+    {
+      "path": "data/data/market/2344.csv",
+      "bytes": 475039
+    },
+    {
+      "path": "data/data/market/2345.csv",
+      "bytes": 461449
+    },
+    {
+      "path": "data/data/market/2356.csv",
+      "bytes": 468510
+    },
+    {
+      "path": "data/data/market/2357.csv",
+      "bytes": 466299
+    },
+    {
+      "path": "data/data/market/2360.csv",
+      "bytes": 457123
+    },
+    {
+      "path": "data/data/market/2368.csv",
+      "bytes": 466857
+    },
+    {
+      "path": "data/data/market/2376.csv",
+      "bytes": 465926
+    },
+    {
+      "path": "data/data/market/2377.csv",
+      "bytes": 463549
+    },
+    {
+      "path": "data/data/market/2379.csv",
+      "bytes": 459003
+    },
+    {
+      "path": "data/data/market/2382.csv",
+      "bytes": 470218
+    },
+    {
+      "path": "data/data/market/2383.csv",
+      "bytes": 464238
+    },
+    {
+      "path": "data/data/market/2395.csv",
+      "bytes": 456781
+    },
+    {
+      "path": "data/data/market/2404.csv",
+      "bytes": 455335
+    },
+    {
+      "path": "data/data/market/2408.csv",
+      "bytes": 474799
+    },
+    {
+      "path": "data/data/market/2412.csv",
+      "bytes": 466934
+    },
+    {
+      "path": "data/data/market/2449.csv",
+      "bytes": 468951
+    },
+    {
+      "path": "data/data/market/2454.csv",
+      "bytes": 467985
+    },
+    {
+      "path": "data/data/market/2474.csv",
+      "bytes": 456550
+    },
+    {
+      "path": "data/data/market/2603.csv",
+      "bytes": 473285
+    },
+    {
+      "path": "data/data/market/2609.csv",
+      "bytes": 465275
+    },
+    {
+      "path": "data/data/market/2610.csv",
+      "bytes": 473742
+    },
+    {
+      "path": "data/data/market/2615.csv",
+      "bytes": 466966
+    },
+    {
+      "path": "data/data/market/2618.csv",
+      "bytes": 475934
+    },
+    {
+      "path": "data/data/market/2633.csv",
+      "bytes": 460246
+    },
+    {
+      "path": "data/data/market/2801.csv",
+      "bytes": 462835
+    },
+    {
+      "path": "data/data/market/2812.csv",
+      "bytes": 457325
+    },
+    {
+      "path": "data/data/market/2834.csv",
+      "bytes": 467341
+    },
+    {
+      "path": "data/data/market/2880.csv",
+      "bytes": 464799
+    },
+    {
+      "path": "data/data/market/2881.csv",
+      "bytes": 471968
+    },
+    {
+      "path": "data/data/market/2882.csv",
+      "bytes": 473942
+    },
+    {
+      "path": "data/data/market/2883.csv",
+      "bytes": 474847
+    },
+    {
+      "path": "data/data/market/2884.csv",
+      "bytes": 470095
+    },
+    {
+      "path": "data/data/market/2885.csv",
+      "bytes": 467998
+    },
+    {
+      "path": "data/data/market/2886.csv",
+      "bytes": 470322
+    },
+    {
+      "path": "data/data/market/2887.csv",
+      "bytes": 468648
+    },
+    {
+      "path": "data/data/market/2890.csv",
+      "bytes": 469251
+    },
+    {
+      "path": "data/data/market/2891.csv",
+      "bytes": 472225
+    },
+    {
+      "path": "data/data/market/2892.csv",
+      "bytes": 466152
+    },
+    {
+      "path": "data/data/market/2912.csv",
+      "bytes": 449701
+    },
+    {
+      "path": "data/data/market/3008.csv",
+      "bytes": 455468
+    },
+    {
+      "path": "data/data/market/3017.csv",
+      "bytes": 467416
+    },
+    {
+      "path": "data/data/market/3034.csv",
+      "bytes": 466734
+    },
+    {
+      "path": "data/data/market/3036.csv",
+      "bytes": 459284
+    },
+    {
+      "path": "data/data/market/3037.csv",
+      "bytes": 473210
+    },
+    {
+      "path": "data/data/market/3044.csv",
+      "bytes": 460750
+    },
+    {
+      "path": "data/data/market/3045.csv",
+      "bytes": 468120
+    },
+    {
+      "path": "data/data/market/3231.csv",
+      "bytes": 471674
+    },
+    {
+      "path": "data/data/market/3293.csv",
+      "bytes": 458951
+    },
+    {
+      "path": "data/data/market/3443.csv",
+      "bytes": 461536
+    },
+    {
+      "path": "data/data/market/3529.csv",
+      "bytes": 458293
+    },
+    {
+      "path": "data/data/market/3533.csv",
+      "bytes": 459466
+    },
+    {
+      "path": "data/data/market/3653.csv",
+      "bytes": 458318
+    },
+    {
+      "path": "data/data/market/3661.csv",
+      "bytes": 461390
+    },
+    {
+      "path": "data/data/market/3665.csv",
+      "bytes": 458643
+    },
+    {
+      "path": "data/data/market/3702.csv",
+      "bytes": 469220
+    },
+    {
+      "path": "data/data/market/3711.csv",
+      "bytes": 471587
+    },
+    {
+      "path": "data/data/market/4904.csv",
+      "bytes": 468742
+    },
+    {
+      "path": "data/data/market/4938.csv",
+      "bytes": 471260
+    },
+    {
+      "path": "data/data/market/4958.csv",
+      "bytes": 468589
+    },
+    {
+      "path": "data/data/market/5269.csv",
+      "bytes": 459653
+    },
+    {
+      "path": "data/data/market/5274.csv",
+      "bytes": 452373
+    },
+    {
+      "path": "data/data/market/5347.csv",
+      "bytes": 469234
+    },
+    {
+      "path": "data/data/market/5871.csv",
+      "bytes": 461420
+    },
+    {
+      "path": "data/data/market/5876.csv",
+      "bytes": 462675
+    },
+    {
+      "path": "data/data/market/5880.csv",
+      "bytes": 462731
+    },
+    {
+      "path": "data/data/market/6223.csv",
+      "bytes": 459802
+    },
+    {
+      "path": "data/data/market/6274.csv",
+      "bytes": 464970
+    },
+    {
+      "path": "data/data/market/6409.csv",
+      "bytes": 447216
+    },
+    {
+      "path": "data/data/market/6415.csv",
+      "bytes": 457560
+    },
+    {
+      "path": "data/data/market/6446.csv",
+      "bytes": 372860
+    },
+    {
+      "path": "data/data/market/6488.csv",
+      "bytes": 459414
+    },
+    {
+      "path": "data/data/market/6505.csv",
+      "bytes": 463071
+    },
+    {
+      "path": "data/data/market/6669.csv",
+      "bytes": 458483
+    },
+    {
+      "path": "data/data/market/8046.csv",
+      "bytes": 464349
+    },
+    {
+      "path": "data/data/market/8069.csv",
+      "bytes": 466187
+    },
+    {
+      "path": "data/data/market/8299.csv",
+      "bytes": 463016
+    },
+    {
+      "path": "data/data/market/8464.csv",
+      "bytes": 448979
+    },
+    {
+      "path": "data/data/market/9910.csv",
+      "bytes": 449630
+    },
+    {
+      "path": "fin_pred_data/data/global/global_data.csv",
+      "bytes": 152284
+    },
+    {
+      "path": "fin_pred_data/data/info.json",
+      "bytes": 1842
+    },
+    {
+      "path": "fin_pred_data/data/market/1101.csv",
+      "bytes": 473260
+    },
+    {
+      "path": "fin_pred_data/data/market/1102.csv",
+      "bytes": 471408
+    },
+    {
+      "path": "fin_pred_data/data/market/1216.csv",
+      "bytes": 469685
+    },
+    {
+      "path": "fin_pred_data/data/market/1301.csv",
+      "bytes": 470620
+    },
+    {
+      "path": "fin_pred_data/data/market/1303.csv",
+      "bytes": 470526
+    },
+    {
+      "path": "fin_pred_data/data/market/1326.csv",
+      "bytes": 466104
+    },
+    {
+      "path": "fin_pred_data/data/market/1402.csv",
+      "bytes": 461977
+    },
+    {
+      "path": "fin_pred_data/data/market/1476.csv",
+      "bytes": 459341
+    },
+    {
+      "path": "fin_pred_data/data/market/1504.csv",
+      "bytes": 463448
+    },
+    {
+      "path": "fin_pred_data/data/market/1519.csv",
+      "bytes": 456022
+    },
+    {
+      "path": "fin_pred_data/data/market/1590.csv",
+      "bytes": 456653
+    },
+    {
+      "path": "fin_pred_data/data/market/2002.csv",
+      "bytes": 467686
+    },
+    {
+      "path": "fin_pred_data/data/market/2059.csv",
+      "bytes": 450293
+    },
+    {
+      "path": "fin_pred_data/data/market/2105.csv",
+      "bytes": 466538
+    },
+    {
+      "path": "fin_pred_data/data/market/2207.csv",
+      "bytes": 452785
+    },
+    {
+      "path": "fin_pred_data/data/market/2301.csv",
+      "bytes": 469999
+    },
+    {
+      "path": "fin_pred_data/data/market/2303.csv",
+      "bytes": 475405
+    },
+    {
+      "path": "fin_pred_data/data/market/2308.csv",
+      "bytes": 463249
+    },
+    {
+      "path": "fin_pred_data/data/market/2317.csv",
+      "bytes": 471889
+    },
+    {
+      "path": "fin_pred_data/data/market/2324.csv",
+      "bytes": 470574
+    },
+    {
+      "path": "fin_pred_data/data/market/2327.csv",
+      "bytes": 463151
+    },
+    {
+      "path": "fin_pred_data/data/market/2330.csv",
+      "bytes": 476160
+    },
+    {
+      "path": "fin_pred_data/data/market/2344.csv",
+      "bytes": 475039
+    },
+    {
+      "path": "fin_pred_data/data/market/2345.csv",
+      "bytes": 461449
+    },
+    {
+      "path": "fin_pred_data/data/market/2356.csv",
+      "bytes": 468510
+    },
+    {
+      "path": "fin_pred_data/data/market/2357.csv",
+      "bytes": 466299
+    },
+    {
+      "path": "fin_pred_data/data/market/2360.csv",
+      "bytes": 457123
+    },
+    {
+      "path": "fin_pred_data/data/market/2368.csv",
+      "bytes": 466857
+    },
+    {
+      "path": "fin_pred_data/data/market/2376.csv",
+      "bytes": 465926
+    },
+    {
+      "path": "fin_pred_data/data/market/2377.csv",
+      "bytes": 463549
+    },
+    {
+      "path": "fin_pred_data/data/market/2379.csv",
+      "bytes": 459003
+    },
+    {
+      "path": "fin_pred_data/data/market/2382.csv",
+      "bytes": 470218
+    },
+    {
+      "path": "fin_pred_data/data/market/2383.csv",
+      "bytes": 464238
+    },
+    {
+      "path": "fin_pred_data/data/market/2395.csv",
+      "bytes": 456781
+    },
+    {
+      "path": "fin_pred_data/data/market/2404.csv",
+      "bytes": 455335
+    },
+    {
+      "path": "fin_pred_data/data/market/2408.csv",
+      "bytes": 474799
+    },
+    {
+      "path": "fin_pred_data/data/market/2412.csv",
+      "bytes": 466934
+    },
+    {
+      "path": "fin_pred_data/data/market/2449.csv",
+      "bytes": 468951
+    },
+    {
+      "path": "fin_pred_data/data/market/2454.csv",
+      "bytes": 467985
+    },
+    {
+      "path": "fin_pred_data/data/market/2474.csv",
+      "bytes": 456550
+    },
+    {
+      "path": "fin_pred_data/data/market/2603.csv",
+      "bytes": 473285
+    },
+    {
+      "path": "fin_pred_data/data/market/2609.csv",
+      "bytes": 465275
+    },
+    {
+      "path": "fin_pred_data/data/market/2610.csv",
+      "bytes": 473742
+    },
+    {
+      "path": "fin_pred_data/data/market/2615.csv",
+      "bytes": 466966
+    },
+    {
+      "path": "fin_pred_data/data/market/2618.csv",
+      "bytes": 475934
+    },
+    {
+      "path": "fin_pred_data/data/market/2633.csv",
+      "bytes": 460246
+    },
+    {
+      "path": "fin_pred_data/data/market/2801.csv",
+      "bytes": 462835
+    },
+    {
+      "path": "fin_pred_data/data/market/2812.csv",
+      "bytes": 457325
+    },
+    {
+      "path": "fin_pred_data/data/market/2834.csv",
+      "bytes": 467341
+    },
+    {
+      "path": "fin_pred_data/data/market/2880.csv",
+      "bytes": 464799
+    },
+    {
+      "path": "fin_pred_data/data/market/2881.csv",
+      "bytes": 471968
+    },
+    {
+      "path": "fin_pred_data/data/market/2882.csv",
+      "bytes": 473942
+    },
+    {
+      "path": "fin_pred_data/data/market/2883.csv",
+      "bytes": 474847
+    },
+    {
+      "path": "fin_pred_data/data/market/2884.csv",
+      "bytes": 470095
+    },
+    {
+      "path": "fin_pred_data/data/market/2885.csv",
+      "bytes": 467998
+    },
+    {
+      "path": "fin_pred_data/data/market/2886.csv",
+      "bytes": 470322
+    },
+    {
+      "path": "fin_pred_data/data/market/2887.csv",
+      "bytes": 468648
+    },
+    {
+      "path": "fin_pred_data/data/market/2890.csv",
+      "bytes": 469251
+    },
+    {
+      "path": "fin_pred_data/data/market/2891.csv",
+      "bytes": 472225
+    },
+    {
+      "path": "fin_pred_data/data/market/2892.csv",
+      "bytes": 466152
+    },
+    {
+      "path": "fin_pred_data/data/market/2912.csv",
+      "bytes": 449701
+    },
+    {
+      "path": "fin_pred_data/data/market/3008.csv",
+      "bytes": 455468
+    },
+    {
+      "path": "fin_pred_data/data/market/3017.csv",
+      "bytes": 467416
+    },
+    {
+      "path": "fin_pred_data/data/market/3034.csv",
+      "bytes": 466734
+    },
+    {
+      "path": "fin_pred_data/data/market/3036.csv",
+      "bytes": 459284
+    },
+    {
+      "path": "fin_pred_data/data/market/3037.csv",
+      "bytes": 473210
+    },
+    {
+      "path": "fin_pred_data/data/market/3044.csv",
+      "bytes": 460750
+    },
+    {
+      "path": "fin_pred_data/data/market/3045.csv",
+      "bytes": 468120
+    },
+    {
+      "path": "fin_pred_data/data/market/3231.csv",
+      "bytes": 471674
+    },
+    {
+      "path": "fin_pred_data/data/market/3293.csv",
+      "bytes": 458951
+    },
+    {
+      "path": "fin_pred_data/data/market/3443.csv",
+      "bytes": 461536
+    },
+    {
+      "path": "fin_pred_data/data/market/3529.csv",
+      "bytes": 458293
+    },
+    {
+      "path": "fin_pred_data/data/market/3533.csv",
+      "bytes": 459466
+    },
+    {
+      "path": "fin_pred_data/data/market/3653.csv",
+      "bytes": 458318
+    },
+    {
+      "path": "fin_pred_data/data/market/3661.csv",
+      "bytes": 461390
+    },
+    {
+      "path": "fin_pred_data/data/market/3665.csv",
+      "bytes": 458643
+    },
+    {
+      "path": "fin_pred_data/data/market/3702.csv",
+      "bytes": 469220
+    },
+    {
+      "path": "fin_pred_data/data/market/3711.csv",
+      "bytes": 471587
+    },
+    {
+      "path": "fin_pred_data/data/market/4904.csv",
+      "bytes": 468742
+    },
+    {
+      "path": "fin_pred_data/data/market/4938.csv",
+      "bytes": 471260
+    },
+    {
+      "path": "fin_pred_data/data/market/4958.csv",
+      "bytes": 468589
+    },
+    {
+      "path": "fin_pred_data/data/market/5269.csv",
+      "bytes": 459653
+    },
+    {
+      "path": "fin_pred_data/data/market/5274.csv",
+      "bytes": 452373
+    },
+    {
+      "path": "fin_pred_data/data/market/5347.csv",
+      "bytes": 469234
+    },
+    {
+      "path": "fin_pred_data/data/market/5871.csv",
+      "bytes": 461420
+    },
+    {
+      "path": "fin_pred_data/data/market/5876.csv",
+      "bytes": 462675
+    },
+    {
+      "path": "fin_pred_data/data/market/5880.csv",
+      "bytes": 462731
+    },
+    {
+      "path": "fin_pred_data/data/market/6223.csv",
+      "bytes": 459802
+    },
+    {
+      "path": "fin_pred_data/data/market/6274.csv",
+      "bytes": 464970
+    },
+    {
+      "path": "fin_pred_data/data/market/6409.csv",
+      "bytes": 447216
+    },
+    {
+      "path": "fin_pred_data/data/market/6415.csv",
+      "bytes": 457560
+    },
+    {
+      "path": "fin_pred_data/data/market/6446.csv",
+      "bytes": 372860
+    },
+    {
+      "path": "fin_pred_data/data/market/6488.csv",
+      "bytes": 459414
+    },
+    {
+      "path": "fin_pred_data/data/market/6505.csv",
+      "bytes": 463071
+    },
+    {
+      "path": "fin_pred_data/data/market/6669.csv",
+      "bytes": 458483
+    },
+    {
+      "path": "fin_pred_data/data/market/8046.csv",
+      "bytes": 464349
+    },
+    {
+      "path": "fin_pred_data/data/market/8069.csv",
+      "bytes": 466187
+    },
+    {
+      "path": "fin_pred_data/data/market/8299.csv",
+      "bytes": 463016
+    },
+    {
+      "path": "fin_pred_data/data/market/8464.csv",
+      "bytes": 448979
+    },
+    {
+      "path": "fin_pred_data/data/market/9910.csv",
+      "bytes": 449630
+    },
+    {
+      "path": "submissions/submission_2026-11-17.csv",
+      "bytes": 367
+    },
+    {
+      "path": "submissions/submission_2026-11-17.json",
+      "bytes": 124395
+    }
+  ],
+  "note": ".gitignore does not untrack already committed datasets or remove history. No remote/push/history rewrite/deletion was performed. A separately reviewed source-only export is required."
+}

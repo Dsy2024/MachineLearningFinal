@@ -1,0 +1,14 @@
+{
+  "models": 24,
+  "ml_models": 20,
+  "all_models_same_rows": true,
+  "bucket_contributions_reconcile": true,
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "days": 683,
+  "independent_historical_final_test": false,
+  "prospective_test_scored": false
+}

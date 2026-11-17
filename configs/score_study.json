@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "sources": [
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data",
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/data/data"
+  ],
+  "incoming": "data/incoming",
+  "info": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data/info.json",
+  "template": "sample_submission.csv",
+  "artifacts": "artifacts",
+  "reports": "reports",
+  "submission_dir": "submissions",
+  "availability": {
+    "price_days": 2,
+    "volume_days": 2,
+    "institutional_days": 4,
+    "technical_days": 2,
+    "global_days": 3,
+    "label_days": 4,
+    "max_staleness_days": 14
+  },
+  "windows": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "folds": [
+    {
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+    },
+    {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    {
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+    }
+  ],
+  "holdout_start": "2026-09-01",
+  "training_days": 504,
+  "inner_days": 60,
+  "trials": 2,
+  "n_jobs": 8,
+  "models": [
+    "logistic",
+    "weighted_logistic",
+    "rf_classifier",
+    "extra_classifier",
+    "xgb_classifier",
+    "lgb_classifier",
+    "ridge",
+    "elastic",
+    "huber",
+    "rf_regressor",
+    "extra_regressor",
+    "xgb_regressor",
+    "lgb_regressor",
+    "cat_classifier",
+    "cat_regressor",
+    "weighted_cat_classifier",
+    "weighted_extra_classifier",
+    "weighted_lgb_classifier",
+    "weighted_rf_classifier",
+    "weighted_xgb_classifier"
+  ],
+  "feature_set": "F",
+  "research_models": [
+    "ridge",
+    "weighted_logistic",
+    "extra_regressor",
+    "lgb_regressor"
+  ],
+  "bootstrap_samples": 2000
+}

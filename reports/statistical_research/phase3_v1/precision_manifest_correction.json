@@ -1,0 +1,6 @@
+{
+  "original_manifest_sha256": "ba1ecededf9c40c7e6119d6e7ecc5c0f6ec50db7866f2aef980144c4ee53b379",
+  "original_manifest_preserved": true,
+  "correction": "Original descriptive text said all fitters use float64. Actual: cache is float32; fitting dtype depends on preprocessing/estimator. Ridge+onehot is float64; market Ridge, OLS and Bayesian examples are float32. Targets and score arithmetic are float64. No cached values, estimators, predictions or scores changed.",
+  "audit": "model_numeric_dtypes.csv"
+}

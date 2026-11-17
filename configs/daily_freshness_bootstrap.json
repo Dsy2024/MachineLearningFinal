@@ -1,0 +1,98 @@
+{
+  "seed": 42,
+  "sources": [
+    "fin_pred_data/data",
+    "data/data"
+  ],
+  "incoming": "data/incoming",
+  "info": "fin_pred_data/data/info.json",
+  "template": "sample_submission.csv",
+  "artifacts": "artifacts",
+  "reports": "reports",
+  "submission_dir": "submissions",
+  "availability": {
+    "price_days": 2,
+    "volume_days": 2,
+    "institutional_days": 4,
+    "technical_days": 2,
+    "global_days": 3,
+    "label_days": 4,
+    "max_staleness_days": 14
+  },
+  "windows": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "folds": [
+    {
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+    },
+    {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    {
+      "start": "2026-01-01",
+      "end": "2026-11-16"
+    }
+  ],
+  "holdout_start": "2026-09-01",
+  "training_days": 504,
+  "inner_days": 60,
+  "trials": 2,
+  "n_jobs": 8,
+  "models": [
+    "elastic",
+    "ridge",
+    "lgb_regressor"
+  ],
+  "feature_set": "F",
+  "research_models": [
+    "ridge",
+    "weighted_logistic",
+    "extra_regressor",
+    "lgb_regressor"
+  ],
+  "bootstrap_samples": 2000,
+  "data_root": "data",
+  "version_store": {
+    "enabled": true,
+    "field_rules": {}
+  },
+  "feature_freshness": {
+    "enabled": true,
+    "variant": "C",
+    "max_age_trading_days": {
+      "price": 5,
+      "volume": 3,
+      "institutional": 5,
+      "technical": 3,
+      "global": 3
+    },
+    "max_age_overrides": {
+      "technical__RSI_latest_valid": 3,
+      "global__TX_OI*": 2
+    },
+    "max_calendar_age_days": {
+      "price": 10,
+      "volume": 7,
+      "institutional": 14,
+      "technical": 7,
+      "global": 7
+    }
+  },
+  "quality": {
+    "max_missing_feature_fraction": 0.65,
+    "required_features": [
+      "price__intraday",
+      "price__ret_1"
+    ]
+  }
+}

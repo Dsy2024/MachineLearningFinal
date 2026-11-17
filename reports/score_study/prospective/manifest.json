@@ -1,0 +1,94 @@
+{
+  "final_test_start": "2026-11-17",
+  "final_test_end": "2027-02-26",
+  "policy": "inner_selected, frozen at start; no re-selection during final test",
+  "model": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_final/models/20261117T014234569478.joblib",
+  "model_sha256": "98f59f160af9e4e96e3bc6896ae3a3d5a2a43753d824d40384e9769ab76cc25b",
+  "initial_predictions": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/score_study/prospective/predictions/submission_2026-11-17.csv",
+  "prediction_sha256": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+  "study_lock_sha256": "ddc210a7a92bec9c9b99044565b544f1629bbf429ef56674810f6c038b455651",
+  "test_scored": false,
+  "note": "Local saved prediction timestamp is not independent evidence of pre-open submission.",
+  "config": {
+    "seed": 42,
+    "sources": [
+      "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data",
+      "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/data/data"
+    ],
+    "incoming": "data/incoming",
+    "info": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data/info.json",
+    "template": "sample_submission.csv",
+    "artifacts": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_final",
+    "reports": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/score_study/prospective",
+    "submission_dir": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/score_study/prospective/predictions",
+    "availability": {
+      "price_days": 2,
+      "volume_days": 2,
+      "institutional_days": 4,
+      "technical_days": 2,
+      "global_days": 3,
+      "label_days": 4,
+      "max_staleness_days": 14
+    },
+    "windows": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      40,
+      60
+    ],
+    "folds": [
+      {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-11-16"
+      }
+    ],
+    "holdout_start": "2026-09-01",
+    "training_days": 504,
+    "inner_days": 60,
+    "trials": 2,
+    "n_jobs": 8,
+    "models": [
+      "logistic",
+      "weighted_logistic",
+      "rf_classifier",
+      "extra_classifier",
+      "xgb_classifier",
+      "lgb_classifier",
+      "ridge",
+      "elastic",
+      "huber",
+      "rf_regressor",
+      "extra_regressor",
+      "xgb_regressor",
+      "lgb_regressor",
+      "cat_classifier",
+      "cat_regressor",
+      "weighted_cat_classifier",
+      "weighted_extra_classifier",
+      "weighted_lgb_classifier",
+      "weighted_rf_classifier",
+      "weighted_xgb_classifier"
+    ],
+    "feature_set": "F",
+    "research_models": [
+      "ridge",
+      "weighted_logistic",
+      "extra_regressor",
+      "lgb_regressor"
+    ],
+    "bootstrap_samples": 2000,
+    "_config_path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/configs/score_study.json"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-11-17T01:26:17.884444+08:00",
+  "git_commit": "e66000a3d8d21ed1103799a768ab4622ce361f31",
+  "config": {
+    "seed": 42,
+    "sources": [
+      "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data",
+      "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/data/data"
+    ],
+    "incoming": "data/incoming",
+    "info": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_inputs/fin_pred_data/data/info.json",
+    "template": "sample_submission.csv",
+    "artifacts": "artifacts",
+    "reports": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/score_study",
+    "submission_dir": "submissions",
+    "availability": {
+      "price_days": 2,
+      "volume_days": 2,
+      "institutional_days": 4,
+      "technical_days": 2,
+      "global_days": 3,
+      "label_days": 4,
+      "max_staleness_days": 14
+    },
+    "windows": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      40,
+      60
+    ],
+    "folds": [
+      {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-11-16"
+      }
+    ],
+    "holdout_start": "2026-09-01",
+    "training_days": 504,
+    "inner_days": 60,
+    "trials": 2,
+    "n_jobs": 8,
+    "models": [
+      "logistic",
+      "weighted_logistic",
+      "rf_classifier",
+      "extra_classifier",
+      "xgb_classifier",
+      "lgb_classifier",
+      "ridge",
+      "elastic",
+      "huber",
+      "rf_regressor",
+      "extra_regressor",
+      "xgb_regressor",
+      "lgb_regressor",
+      "cat_classifier",
+      "cat_regressor",
+      "weighted_cat_classifier",
+      "weighted_extra_classifier",
+      "weighted_lgb_classifier",
+      "weighted_rf_classifier",
+      "weighted_xgb_classifier"
+    ],
+    "feature_set": "F",
+    "research_models": [
+      "ridge",
+      "weighted_logistic",
+      "extra_regressor",
+      "lgb_regressor"
+    ],
+    "bootstrap_samples": 2000,
+    "_config_path": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/configs/score_study.json"
+  },
+  "lock_sha256": "9a6d0646f07c2a5b4deb0d5ad29511dc4f71ed333cf331a7c9281ad38d1f52c2",
+  "historical_holdout_exposed": true,
+  "final_test_start": "2026-11-17",
+  "final_test_end": "2027-02-26",
+  "policy": "Existing inner_selected; fixed at test start, no final labels in selection",
+  "implementation": {
+    "/Users/pro/Desktop/ML_Project/MachineLearningFinal/src/validation/score_study.py": "06284dbd9c602ea581c051a9a052cb87c98e63a7dcf60344052285ee6c1d2e73",
+    "src/models/registry.py": "b4f7ee16d8ae6311799cfac8ac2d9ac6e55d890c8768249a633f0ecc4a3cebc5",
+    "src/validation/backtest.py": "e0d3b72ce59459ec3d27829167c8f421fc7cc7ee64ff310f16a93d1e50d517b7"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "optuna": "5.1.0"
+  }
+}

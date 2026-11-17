@@ -1,0 +1,12 @@
+{
+  "model": "ridge_statistical",
+  "inner": 1,
+  "trial": 0,
+  "params": {
+    "alpha": 10.0
+  },
+  "score": 0.0001481322241399338,
+  "train_end": "2026-07-16 00:00:00",
+  "validation_start": "2026-07-20 00:00:00",
+  "validation_end": "2026-09-11 00:00:00"
+}

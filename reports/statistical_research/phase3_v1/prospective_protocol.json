@@ -1,0 +1,27 @@
+{
+  "frozen_shadow_families": [
+    "ridge_finance",
+    "elastic_finance_l1_0.6_ratio_0.1",
+    "logistic_return_raw",
+    "market_arx",
+    "two_stage_panel_partial"
+  ],
+  "selection": "Three chronological inner windows, mean official score; no outer ranking used",
+  "future_start": "Next trading date AFTER this protocol is actually recorded, excluding 2026-11-17",
+  "snapshots": [
+    "early actual acquisition",
+    "post-US update actual acquisition",
+    "08:30 actual acquisition before 09:00 Asia/Taipei"
+  ],
+  "missing_pair": "Do not impute, interpolate or reconstruct missing snapshot versions; paired comparison requires both actual inputs",
+  "date_pairing": "Same official 50 stocks, same released labels, one daily score per model/snapshot, evaluate paired date differences",
+  "evaluation": "Freeze protocol first. One predeclared analysis after at least 120 complete paired future trading dates; 10-day moving-block bootstrap, 10000 replicates; BY correction across candidates against both controls.",
+  "deployment_requirements": [
+    "Verified provider timestamp semantics and publication availability",
+    "No quality-gate failures and stable replay hashes",
+    "Paired excess-score lower bound > 0 against Always-Down AND frozen Current ElasticNet, BY q<0.05",
+    "Positive mean excess in both nonoverlapping 60-date halves; report every day and failed snapshots",
+    "Manual deployment review; never auto-change production"
+  ],
+  "status": "No future paired outcomes yet. Existing same-day shadows are retrospective pipeline checks, not fresh test evidence."
+}

@@ -1,0 +1,4 @@
+# Install into the existing project venv; these are research-only additions.
+statsmodels==0.15.0
+arch==9.0.0
+psutil==7.2.2

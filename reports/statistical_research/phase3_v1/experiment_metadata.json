@@ -1,0 +1,185 @@
+{
+  "created_at": "2026-11-17T18:32:30.780577+08:00",
+  "research_config": {
+    "experiment_id": "phase3_v1",
+    "reports": "reports/statistical_research/phase3_v1",
+    "artifacts": "artifacts/statistical_research/phase3_v1",
+    "seed": 42,
+    "n_jobs": 4,
+    "feature_policy": "C",
+    "source_manifest": "reports/freshness_study/C/backtest/manifest.json",
+    "reference_oof": "reports/freshness_study/C/backtest/oof_predictions.csv",
+    "source_snapshot_protocol": "reports/freshness_study/protocol.json",
+    "outer_folds": [
+      {
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-11-16"
+      }
+    ],
+    "inner_windows": 3,
+    "inner_days": 40,
+    "training_days": 504,
+    "bootstrap_samples": 1000,
+    "bootstrap_block": 10,
+    "feature_max": 40,
+    "mi_max_dates": 400,
+    "alpha_ratios": [
+      1.0,
+      0.1,
+      0.01
+    ],
+    "l1_ratios": [
+      0.2,
+      0.6,
+      1.0
+    ],
+    "training_windows": [
+      126,
+      252,
+      504,
+      756,
+      0
+    ],
+    "recency_half_life": 126,
+    "shadow_date": "2026-11-17",
+    "protect_production": true,
+    "_config_file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/configs/statistical_research.json"
+  },
+  "production_hashes": {
+    "artifacts/models/current.json": "0e76247931ac734ce8e128b1f2d7a34018d4b987eb09bf5ddf1bd7cc9b113bbf",
+    "artifacts/models/20261117T030517766789.joblib": "60a4dc44e17de06f737cc498044e67d333391906f10928c6f4f714113299355b",
+    "artifacts/models/20261117T030517766789.json": "637a257bb997830d7bcb069c8934f077cde36a04a3242a1f32581180f9fed669",
+    "submissions/submission_2026-11-17.csv": "0cbe39740d7bc921663e3e201c46911cec42dd8ec94c9058af59250f0fec680b",
+    "submissions/submission_2026-11-17.json": "e796ef05c6277d4fc6636a8fa555d1deaface04e4185f81c60bd2074dc6456ec"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "arch": "9.0.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1"
+  },
+  "cpu_count": 10,
+  "total_ram_bytes": 17179869184,
+  "inference": "Exposed historical outer folds are development diagnostics, never an independent final test.",
+  "universe_limitation": "Current fixed Top50/Top100 membership; historical constituent lists unavailable, survivorship bias not identified.",
+  "stages": {
+    "A": {
+      "stage": "A",
+      "started_at": "2026-11-17T19:13:29.296770+08:00",
+      "status": "complete",
+      "details": {
+        "target_rows": 166800,
+        "time_series_tests": 606,
+        "regime_threshold_training_end": "2023-12-31"
+      },
+      "seconds": 5.897956333006732,
+      "code_sha256": "335b347e5f60c2980782b1d1d8922f6288a8f79bfda52b7ed0d38351a749ea8d",
+      "rss_bytes": 906739712,
+      "process_peak_rss_bytes": 906723328
+    },
+    "B": {
+      "stage": "B",
+      "started_at": "2026-11-17T18:39:46.150459+08:00",
+      "status": "complete",
+      "details": {
+        "features": 906,
+        "reference_nonconstant": 555,
+        "dedup_features": 199,
+        "effective_rank": 18.955214924569233,
+        "mi_rows": 4000,
+        "quantile_rows": 678
+      },
+      "seconds": 27.296500082942657,
+      "code_sha256": "f1828170102a370669cfbe911e0077fc0cce4b153e3591d52b613756c2deeadf",
+      "rss_bytes": 1466236928
+    },
+    "C": {
+      "stage": "C",
+      "started_at": "2026-11-17T18:40:15.318069+08:00",
+      "status": "complete",
+      "details": {
+        "feature_set_rows": 4143,
+        "profiles": "{(0, 'dedup'): 199, (0, 'finance'): 43, (0, 'full'): 906, (0, 'pca'): 199, (0, 'statistical'): 30, (1, 'dedup'): 195, (1, 'finance'): 43, (1, 'full'): 906, (1, 'pca'): 195, (1, 'statistical'): 40, (2, 'dedup'): 199, (2, 'finance'): 43, (2, 'full'): 906, (2, 'pca'): 199, (2, 'statistical'): 40}"
+      },
+      "seconds": 21.053506250027567,
+      "code_sha256": "f1828170102a370669cfbe911e0077fc0cce4b153e3591d52b613756c2deeadf",
+      "rss_bytes": 754614272
+    },
+    "D": {
+      "stage": "D",
+      "started_at": "2026-11-17T18:46:41.482066+08:00",
+      "status": "complete",
+      "details": {
+        "candidate_recipes": 36,
+        "inner_fits": 450,
+        "outer_rows": 108,
+        "failed_inner": 0,
+        "failed_outer": 0
+      },
+      "seconds": 605.9832604160765,
+      "code_sha256": "33605c0802881911662b2593c93d55e3f7117b0aa8b0ef01e08fb097b6e91f2d",
+      "rss_bytes": 1178091520
+    },
+    "E": {
+      "stage": "E",
+      "started_at": "2026-11-17T18:58:48.779529+08:00",
+      "status": "complete",
+      "details": {
+        "candidate_recipes": 17,
+        "inner_fits": 270,
+        "outer_rows": 51,
+        "failed_inner": 0,
+        "failed_outer": 0
+      },
+      "seconds": 68.78519966697786,
+      "code_sha256": "b29fba71a64ce8ae7c1055534fb723c418a1c14ca37631b69c9a0bba647dc61c",
+      "rss_bytes": 1254539264,
+      "process_peak_rss_bytes": 1719795712
+    },
+    "F": {
+      "stage": "F",
+      "started_at": "2026-11-17T19:00:09.283045+08:00",
+      "status": "complete",
+      "details": {
+        "candidate_recipes": 6,
+        "inner_fits": 108,
+        "outer_rows": 18,
+        "failed_inner": 0,
+        "failed_outer": 0
+      },
+      "seconds": 21.850840458995663,
+      "code_sha256": "b29fba71a64ce8ae7c1055534fb723c418a1c14ca37631b69c9a0bba647dc61c",
+      "rss_bytes": 1358282752,
+      "process_peak_rss_bytes": 1906786304
+    },
+    "G": {
+      "stage": "G",
+      "started_at": "2026-11-17T19:20:59.866651+08:00",
+      "status": "complete",
+      "details": {
+        "complete_models": 61,
+        "fold_rows": 177,
+        "historically_robust": [],
+        "best_point_estimate": "ridge_statistical",
+        "report": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/statistical_research/phase3_v1/REPORT.md",
+        "shadow_metadata_files": 2
+      },
+      "seconds": 8.638048249995336,
+      "code_sha256": "cdd6cc004103ebcbf4c6f190470224e560eada07718af5ffda39b0801bb674b1",
+      "rss_bytes": 767377408,
+      "process_peak_rss_bytes": 916340736
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "logistic_return_raw",
+  "inner": 0,
+  "trial": 1,
+  "params": {
+    "C": 100.0
+  },
+  "score": 0.0011413648498476746,
+  "train_end": "2026-05-15 00:00:00",
+  "validation_start": "2026-05-21 00:00:00",
+  "validation_end": "2026-07-17 00:00:00"
+}

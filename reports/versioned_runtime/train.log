@@ -1,0 +1,4 @@
+train elastic inner_score=-0.00040746
+train ridge inner_score=-0.00026862
+train lgb_regressor inner_score=-0.00032536
+Saved model elastic: /Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/models/20261117T030517766789.joblib

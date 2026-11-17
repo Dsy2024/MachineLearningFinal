@@ -1,0 +1,10 @@
+{
+  "model": "elastic_finance_l1_0.6_ratio_0.1",
+  "inner": 2,
+  "trial": 0,
+  "params": {},
+  "score": -0.0021287968414457417,
+  "train_end": "2026-09-10 00:00:00",
+  "validation_start": "2026-09-14 00:00:00",
+  "validation_end": "2026-11-13 00:00:00"
+}

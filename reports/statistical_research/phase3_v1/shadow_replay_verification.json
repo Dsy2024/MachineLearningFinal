@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "models": 7,
+  "rows": 350,
+  "records": [
+    {
+      "model": "ridge_finance",
+      "cohort": "primary",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "elastic_finance_l1_0.6_ratio_0.1",
+      "cohort": "primary",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "logistic_return_raw",
+      "cohort": "primary",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "market_arx",
+      "cohort": "primary",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "two_stage_panel_partial",
+      "cohort": "primary",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "ridge_statistical",
+      "cohort": "exploratory",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    },
+    {
+      "model": "gam_spline",
+      "cohort": "exploratory",
+      "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+      "rows": 50,
+      "max_signal_error": 0.0,
+      "repeat_predict_bitwise_equal": true
+    }
+  ],
+  "note": "Frozen native artifacts replayed only; no refit and no labels. CSV comparisons use 1e-12 tolerance; repeated native calls are bitwise equal."
+}

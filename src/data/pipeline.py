@@ -15,6 +15,9 @@ VOLUME = ['price:成交股數', 'price:成交金額', 'price:成交筆數']
 
 
 def universe(cfg):
+    if cfg.get('version_store', {}).get('enabled', False):
+        from src.data.versioned import selected_info
+        return selected_info(cfg)
     file = path(cfg, 'info')
     if not file.exists():
         raise FileNotFoundError(f'Missing {file}; put teacher info.json here.')
@@ -120,6 +123,9 @@ def ingest_zips(cfg):
 
 
 def load(cfg):
+    if cfg.get('version_store', {}).get('enabled', False):
+        from src.data.versioned import load_versioned
+        return load_versioned(cfg)
     info = universe(cfg)
     roots = [ROOT / p for p in cfg['sources']]
     imports = ingest_zips(cfg)

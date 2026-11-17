@@ -7,11 +7,18 @@ from sklearn.linear_model import ElasticNet, HuberRegressor, LogisticRegression,
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-CLASSIFIERS = {'logistic', 'weighted_logistic', 'rf_classifier', 'extra_classifier',
-               'xgb_classifier', 'lgb_classifier', 'cat_classifier'}
+BASE_CLASSIFIERS = {'logistic', 'rf_classifier', 'extra_classifier',
+                    'xgb_classifier', 'lgb_classifier', 'cat_classifier'}
+WEIGHTED_CLASSIFIERS = {'weighted_' + name for name in BASE_CLASSIFIERS}
+CLASSIFIERS = BASE_CLASSIFIERS | WEIGHTED_CLASSIFIERS
+
+
+def base_name(name):
+    return name.removeprefix('weighted_')
 
 
 def parameters(name, trial):
+    name = base_name(name)
     if name in ['logistic', 'weighted_logistic']:
         return {'C': trial.suggest_float('C', 0.01, 10, log=True)}
     if name == 'ridge':
@@ -38,6 +45,7 @@ def parameters(name, trial):
 
 
 def estimator(name, cfg, params=None):
+    name = base_name(name)
     p = dict(params or {})
     seed, jobs = cfg['seed'], cfg['n_jobs']
     if name in ['logistic', 'weighted_logistic']:
@@ -81,10 +89,10 @@ def make_model(name, features, cfg, params=None):
 def fit(model, name, train, features):
     y = train.y if name in CLASSIFIERS else train.realized_return
     kw = {}
-    if name == 'weighted_logistic':
+    if name in WEIGHTED_CLASSIFIERS:
         # Weighted Bernoulli loss targets magnitude-aware direction; mean-normalized.
         w = train.realized_return.abs().to_numpy()
-        kw['model__sample_weight'] = np.maximum(w / max(w.mean(), 1e-12), 1e-6)
+        kw['model__sample_weight'] = w / max(w.mean(), 1e-12)
     model.fit(train[features+['stock_id']], y, **kw)
     return model
 

@@ -1,0 +1,19 @@
+{
+  "logs": {
+    "backtest": {
+      "convergence_warnings": 9,
+      "traceback_present": false
+    },
+    "prospective": {
+      "convergence_warnings": 3,
+      "traceback_present": false
+    },
+    "tests": {
+      "convergence_warnings": 0,
+      "traceback_present": false
+    }
+  },
+  "tests_passed": 36,
+  "final_policy": "cat_classifier",
+  "independent_final_test_scored": false
+}

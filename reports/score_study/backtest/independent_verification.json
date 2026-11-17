@@ -1,0 +1,13 @@
+{
+  "models": 24,
+  "model_folds": 60,
+  "inner_trials": 120,
+  "original_validation_data_and_dates_identical": true,
+  "raw_adjusted_ohlc_returns_match": true,
+  "input_snapshot_hashes_valid": true,
+  "all_official_metrics_independently_recomputed": true,
+  "all_outer_and_inner_label_cutoffs_valid": true,
+  "bucket_contributions_reconcile": true,
+  "frozen_implementation_hashes_valid": true,
+  "independent_historical_final_test": false
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "name": "market_ols",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {}
+    ],
+    "method": "ols"
+  },
+  {
+    "name": "market_ridge",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "method": "ridge"
+  },
+  {
+    "name": "market_elastic",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {
+        "alpha_ratio": 0.1
+      },
+      {
+        "alpha_ratio": 0.01
+      }
+    ],
+    "method": "elastic"
+  },
+  {
+    "name": "market_logistic",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 100.0
+      }
+    ],
+    "method": "logistic"
+  },
+  {
+    "name": "market_huber",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {}
+    ],
+    "method": "huber"
+  },
+  {
+    "name": "market_bayesian",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {}
+    ],
+    "method": "bayesian"
+  },
+  {
+    "name": "market_arx",
+    "stage": "E",
+    "kind": "market",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "method": "ridge",
+    "arx": true
+  },
+  {
+    "name": "market_var",
+    "stage": "E",
+    "kind": "var",
+    "grid": [
+      {}
+    ]
+  },
+  {
+    "name": "two_stage_ols",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "ols",
+    "arx": true
+  },
+  {
+    "name": "two_stage_ridge",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "ridge",
+    "arx": true
+  },
+  {
+    "name": "two_stage_elastic",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "elastic",
+    "arx": true
+  },
+  {
+    "name": "two_stage_panel_fixed",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "panel_fixed",
+    "arx": true
+  },
+  {
+    "name": "two_stage_panel_partial",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "panel_partial",
+    "arx": true
+  },
+  {
+    "name": "two_stage_factor",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "factor",
+    "arx": true
+  },
+  {
+    "name": "panel_fixed_direct",
+    "stage": "E",
+    "kind": "panel_fixed",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "panel_partial_direct",
+    "stage": "E",
+    "kind": "panel_partial",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "profile": "finance"
+  },
+  {
+    "name": "two_stage_garch",
+    "stage": "E",
+    "kind": "two_stage",
+    "grid": [
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 1000.0
+      }
+    ],
+    "market_method": "ridge",
+    "residual_method": "ridge",
+    "arx": true,
+    "garch": true
+  }
+]

@@ -1,0 +1,13 @@
+kind,period,field,cells
+global,historical_before_11_17,TX_OI,10
+global,prediction_date_features_only,TX_OI,1
+market,historical_before_11_17,MACD,1000
+market,historical_before_11_17,institutional_investors_trading_summary:外陸資買賣超股數(不含外資自營商),1000
+market,historical_before_11_17,institutional_investors_trading_summary:投信買賣超股數,1006
+market,historical_before_11_17,institutional_investors_trading_summary:自營商買賣超股數(自行買賣),1041
+market,historical_before_11_17,institutional_investors_trading_summary:自營商買賣超股數(避險),1036
+market,prediction_date_features_only,MACD,100
+market,prediction_date_features_only,institutional_investors_trading_summary:外陸資買賣超股數(不含外資自營商),100
+market,prediction_date_features_only,institutional_investors_trading_summary:投信買賣超股數,100
+market,prediction_date_features_only,institutional_investors_trading_summary:自營商買賣超股數(自行買賣),100
+market,prediction_date_features_only,institutional_investors_trading_summary:自營商買賣超股數(避險),100

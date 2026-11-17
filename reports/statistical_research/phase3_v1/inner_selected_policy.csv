@@ -1,0 +1,4 @@
+fold,selected_model,inner_score,params
+0,two_stage_garch,0.0009016403561210778,{'alpha': 1000.0}
+1,ridge_recency_126,0.0008730088042446315,{'alpha': 1000.0}
+2,logistic_return_raw,0.000952412562490919,{'C': 1.0}

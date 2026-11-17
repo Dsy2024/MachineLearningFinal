@@ -1,0 +1,5 @@
+{
+  "refused_partial_final_test": true,
+  "reason": "Future final interval labels unavailable",
+  "no_final_score_written": true
+}

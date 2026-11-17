@@ -1,0 +1,53 @@
+train logistic inner_score=-0.00160132
+train weighted_logistic inner_score=0.00036848
+train rf_classifier inner_score=-0.00047889
+train extra_classifier inner_score=0.00003803
+train xgb_classifier inner_score=-0.00044568
+train lgb_classifier inner_score=-0.00016668
+train ridge inner_score=-0.00044752
+train elastic inner_score=-0.00014302
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+/Users/pro/Desktop/ML_Project/MachineLearningFinal/.venv/lib/python3.13/site-packages/sklearn/linear_model/_huber.py:348: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+train huber inner_score=-0.00082572
+train rf_regressor inner_score=0.00051582
+train extra_regressor inner_score=-0.00013923
+train xgb_regressor inner_score=0.00019503
+train lgb_regressor inner_score=0.00000155
+train cat_classifier inner_score=0.00051128
+train cat_regressor inner_score=-0.00000638
+train weighted_cat_classifier inner_score=-0.00069977
+train weighted_extra_classifier inner_score=0.00010419
+train weighted_lgb_classifier inner_score=0.00015945
+train weighted_rf_classifier inner_score=-0.00060858
+train weighted_xgb_classifier inner_score=0.00052363
+Saved model cat_classifier: /Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_final/models/20261117T014234569478.joblib
+{
+  "file": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/reports/score_study/prospective/predictions/submission_2026-11-17.csv",
+  "rows": 50,
+  "up": 0,
+  "down": 50,
+  "model_choice": "cat_classifier",
+  "training_end": "2026-11-13",
+  "label_cutoff": "2026-11-17",
+  "latest_feature_source": "2026-11-13",
+  "snapshot": "/Users/pro/Desktop/ML_Project/MachineLearningFinal/artifacts/score_study_final/predictions/2026-11-17/20261117T014236829454"
+}

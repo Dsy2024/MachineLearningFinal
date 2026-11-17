@@ -1,0 +1,14 @@
+{
+  "snapshot_id": "533ad8192148544161eb0ebfadb5e9ba5cf1d54abbd4462809aeb99c9a6db6e0",
+  "feature_sha256": "c18e4db81224c15e10415a591d594ed501ab0403fbe938b4b182407618ec9bf8",
+  "training_cache_sha256": "177c7d7984539ba8c53e7168b8ba16c77969341f4120973dae92e7364279a3d1",
+  "models_sha256": "6a53c31af23cb2b95c021bb33cf851ad5ca43da8d25b27a083ec72b546582c6d",
+  "selectors_sha256": "631e62f65b861cc72d20bf785c8d23f8b4bd350389e914ef5f89c651a6f74ac9",
+  "families": [
+    "ridge_finance",
+    "elastic_finance_l1_0.6_ratio_0.1",
+    "logistic_return_raw",
+    "market_arx",
+    "two_stage_panel_partial"
+  ]
+}

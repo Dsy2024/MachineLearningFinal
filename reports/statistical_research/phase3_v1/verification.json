@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "complete_models_or_policies": 61,
+  "outer_fits": 177,
+  "inner_fits": 828,
+  "scored_days_each": 683,
+  "stock_rows_each": 34150,
+  "shadow_models": 7,
+  "shadow_rows": 350,
+  "production": "unchanged",
+  "no_11_17_outcome_used": true
+}
