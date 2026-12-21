@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def allowed_sources(root=ROOT):
     paths=[]
-    for folder,pattern in [('src','*.py'),('tests','*.py'),('configs','*.json'),('requirements','*.txt'),('scripts','*.py')]:
+    for folder,pattern in [('src','*.py'),('tests','*.py'),('configs','*.json'),('requirements','*.txt'),('scripts','*.py'),('docs','*.md')]:
         paths.extend(p for p in (root/folder).rglob(pattern) if '__pycache__' not in p.parts)
     for name in ['pyproject.toml','uv.lock','.python-version','README.md','.gitignore','docs/STATISTICAL_RESEARCH.md','docs/DATA_MANAGEMENT.md','scripts/export_research_source.py']:
         p=root/name

@@ -10,7 +10,7 @@ wheels/
 .venv
 
 # Regenerable / local market artifacts
-artifacts/
+/artifacts/
 reports/**/*.png
 .pytest_cache/
 

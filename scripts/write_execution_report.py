@@ -28,8 +28,9 @@ def main():
     retraining = pd.read_csv(root/'research/retraining_policies.csv')
     sensitivity = pd.read_csv(root/'research/hyperparameter_sensitivity.csv')
     excess = pd.read_csv(root/'backtest/paired_excess_ci.csv')
-    pointer = json.loads((path(cfg,'artifacts')/'models/current.json').read_text())
-    meta = json.loads(Path(pointer['file']).with_suffix('.json').read_text())
+    from src.artifacts.paths import model_path
+    model_file, pointer = model_path(path(cfg,'artifacts')/'models/current.json')
+    meta = json.loads(model_file.with_suffix('.json').read_text())
     submission = json.loads((path(cfg,'submission_dir')/f'submission_{meta["trained_for"]}.json').read_text())
     test = ET.parse(root/'tests.xml').getroot()
     suites = list(test.iter('testsuite'))

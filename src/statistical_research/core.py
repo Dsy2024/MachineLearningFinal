@@ -30,9 +30,13 @@ def load_config(file):
 
 
 def protected_files():
-    files=[ROOT/'artifacts/models/current.json']
-    pointer=json.loads(files[0].read_text());model=Path(pointer['file'])
-    files += [model,model.with_suffix('.json')]
+    from src.artifacts.paths import model_path
+    pointers=[ROOT/'artifacts/models/current.json']
+    files=[]
+    for pointer in pointers:
+        if not pointer.exists(): continue
+        model,_=model_path(pointer)
+        files += [pointer,model,model.with_suffix('.json')]
     files += list((ROOT/'submissions').glob('*'))
     # Raw and historical snapshots are never traversed for writes by this package.
     return {str(p.relative_to(ROOT)):digest(p) for p in files if p.is_file()}

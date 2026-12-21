@@ -98,7 +98,7 @@ def train(cfg, date):
     from src.monitoring.drift import reference_statistics
     training_reference = reference_statistics(train_data, features)
     bundle = dict(models=selected_models, training_reference=training_reference, choice=choice, calibration=calibration, features=features,
-                  source_archive=str(archive),source_archive_sha256=digest(archive),
+                  source_archive=archive.name,source_archive_sha256=digest(archive),
                   version=version, trained_for=str(date.date()),
                   training_start=str(train_data.date.min().date()), training_end=str(train_data.date.max().date()),
                   label_cutoff=str(train_data.label_available_date.max().date()),
@@ -113,7 +113,7 @@ def train(cfg, date):
     joblib.dump(bundle, target)
     # Advance pointer only after the complete artifact has been successfully read.
     joblib.load(target)
-    json_write(folder/'current.json', dict(file=str(target), version=version))
+    json_write(folder/'current.json', dict(file=target.name, version=version, sha256=digest(target)))
     json_write(folder/f'{version}.json', {k: v for k, v in bundle.items() if k not in ['models', 'training_reference']})
     json_write(folder/f'{version}_selection.json', dict(details=details, selection_scores=choices))
     pd.concat([x.assign(model=n) for n, x in inner.items()]).to_csv(folder/f'{version}_inner_predictions.csv', index=False)
@@ -122,11 +122,8 @@ def train(cfg, date):
 
 
 def load_bundle(cfg):
-    pointer = path(cfg, 'artifacts')/'models/current.json'
-    if not pointer.exists():
-        raise FileNotFoundError('No trained model. Run python -m src.cli train --date YYYY-MM-DD first.')
-    file = json.loads(pointer.read_text())['file']
-    return joblib.load(file), file
+    from src.artifacts.paths import load_model
+    return load_model(cfg)
 
 
 def predict(cfg, date):

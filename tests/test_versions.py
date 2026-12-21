@@ -215,7 +215,7 @@ def test_daily_full_pipeline_replays_50_predictions_without_training(vcfg,monkey
         data_code_sha256=digest(__import__('src.data.pipeline',fromlist=['']).__file__),model_code_sha256=digest(registry.__file__),
         lock_sha256=digest(ROOT/'uv.lock'),trained_for=day,label_cutoff=day,training_start=day,training_end=str((today-pd.Timedelta(days=1)).date()),
         top100=ids,features=names,models={'ridge':model},choice='ridge',version='synthetic-test-only',calibration={})
-    joblib.dump(bundle,model_file);json_write(folder/'current.json',dict(file=str(model_file)))
+    joblib.dump(bundle,model_file);json_write(folder/'current.json',dict(file=model_file.name,version=bundle['version'],sha256=digest(model_file)))
     def forbidden(*args,**kwargs): raise AssertionError('Inference must never fit')
     monkeypatch.setattr(submission,'fit',forbidden)
     one=submission.predict(vcfg,day);sha=digest(one)

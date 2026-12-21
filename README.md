@@ -6,6 +6,36 @@
 
 本專案以官方 `mean((2*prediction-1)*intraday_return)` 為模型比較目標，入口是 `python -m src.cli`。原有探索程式與舊結果已移除，保留資料集、官方規則與模板，以及目前的系統、模型和報告。歷史資料曾被探索使用，仍不能視為完全未看過的最終測試資料。
 
+## 團隊協作：共用最後模型，跑出相同結果
+
+**你們只需要同一份最終模型、同一份輸入 features、相同套件版本與轉換規則；不需要原始 version_store。** 模型包內已包含 fitted scaler／imputer／encoder、欄位清單、當日 50 檔 features、股票順序與參考結果。`git pull` 取得程式與 lock，模型 ZIP 另行分享。
+
+本次可直接分享 `artifacts/team_shares/final_model_2026-11-17.zip`，SHA256 為：
+
+```text
+abca58e3af90a15469933371bd1c432da68cc04fa49d531483f4f2a387a7c303
+```
+
+隊友 pull 後，從專案根目錄執行（以實際下載位置替換 /path/to）：
+
+```bash
+uv sync --frozen
+.venv/bin/python scripts/team_artifacts.py import --file /path/to/final_model_2026-11-17.zip --sha256 abca58e3af90a15469933371bd1c432da68cc04fa49d531483f4f2a387a7c303
+.venv/bin/python scripts/predict_shared.py --release artifacts/team/releases/abca58e3af90a15469933371bd1c432da68cc04fa49d531483f4f2a387a7c303 --date 2026-11-17 --output submissions/reproduced_2026-11-17.csv
+```
+
+不用 activate、不用 status ready、不用重新訓練。輸出 `exact_csv_match: true` 表示已實際重跑模型，且 CSV 與包內參考結果逐 byte 相同；另保存 raw signals 與 verification JSON。重跑時換一個 output 檔名，避免覆寫已保存結果。
+
+**相同模型但不同資料版本，仍可能得到不同結果。** 每天由一位成員產生當日 features／保存 snapshot，再用以下命令分享同一份模型＋輸入包，兩邊各自執行 `predict_shared.py` 即可核對：
+
+```bash
+.venv/bin/python scripts/team_artifacts.py export --metadata submissions/submission_YYYY-MM-DD.json --output artifacts/team_shares/final_model_YYYY-MM-DD.zip
+```
+
+這個命令不訓練也不改正式模型，只封裝 metadata 指定的模型與該次 features。新的預測日期必須有新的輸入包；11/17 的包只重現 11/17，不會推算出 11/18 的 features。只接受可信隊友的模型包，ZIP 與輸出的 SHA256 另外分享。程式與 README 變更需先 commit/push，另一人才能 pull；根目錄 /artifacts/ 仍排除在 Git 外，src/artifacts/ 程式碼則須提交。
+
+完整操作見 [TEAM_ARTIFACTS.md](docs/TEAM_ARTIFACTS.md)。團隊共享只保留匯出、匯入與執行同一模型的流程。原有 version_store 仍供每日資料管理使用，詳見 [DATA_MANAGEMENT.md](docs/DATA_MANAGEMENT.md)。
+
 ## 安裝與操作
 
 需要 Python 3.13 與 uv。在專案根目錄執行：
@@ -168,3 +198,11 @@ uv sync --frozen
 完整設定、checkpoint、shadow 與 Linux/H200 遷移方式見
 [STATISTICAL_RESEARCH.md](docs/STATISTICAL_RESEARCH.md)，結果位於
 [Phase 3 REPORT](reports/statistical_research/phase3_v1/REPORT.md)。
+
+### 每日全 0／全 1 診斷
+
+```bash
+.venv/bin/python scripts/check_daily_signals.py --date YYYY-MM-DD
+```
+
+使用該次 submission metadata 固定的模型與 features 重算 raw signal，核對 threshold、方向與 CSV，輸出逐股票 debug、訓練尺度漂移及來源新鮮度；不重訓、不改提交檔。完整說明與搬移後 artifact 限制見 [PREDICTION_DIAGNOSTICS.md](docs/PREDICTION_DIAGNOSTICS.md)。
